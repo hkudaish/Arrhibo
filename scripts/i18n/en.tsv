@@ -1,0 +1,2729 @@
+اكتب رقم جوال صحيحاً (مثال: 05xxxxxxxx) أو بريداً إلكترونياً صحيحاً	Enter a valid mobile number (e.g. 05xxxxxxxx) or a valid email
+رمز التحقق {} — arrhiboo	Verification code {} — arrhiboo
+رمز التحقق الخاص بك: {}	Your verification code: {}
+صالح لمدة {} دقائق. لا تشاركه مع أحد.	Valid for {} minutes. Do not share it with anyone.
+رمز التحقق الخاص بك في arrhiboo:	Your arrhiboo verification code:
+صالح لمدة {} دقائق. لا تشاركه مع أحد، وإن لم تطلبه فتجاهل هذه الرسالة.	Valid for {} minutes. Do not share it with anyone; if you did not request it, ignore this message.
+سجّل الدخول أولاً	Please sign in first
+غير مصرح	Not authorized
+مدير	Admin
+مدير تجريبي	Demo admin
+يجب تسجيل الدخول	You need to sign in
+سجّل دخول الشريك	Sign in as a partner
+طلب غير مسموح	Request not allowed
+تسجيل الدخول غير مهيأ على الخادم	Sign-in is not configured on the server
+انتظر {} ثانية قبل طلب رمز جديد	Wait {} seconds before requesting a new code
+تجاوزت عدد المحاولات المسموح بها، حاول بعد ساعة	Too many attempts, try again in an hour
+طلبات كثيرة من جهازك، حاول لاحقاً	Too many requests from your device, try later
+تعذر إرسال رمز التحقق حالياً، حاول لاحقاً	Could not send the verification code right now, try later
+اكتب الرمز المكوّن من 6 أرقام	Enter the 6-digit code
+الرمز منتهي أو غير صحيح، اطلب رمزاً جديداً	The code is expired or wrong, request a new one
+تجاوزت عدد المحاولات، اطلب رمزاً جديداً	Too many attempts, request a new code
+الرمز غير صحيح (متبقي {} محاولات)	Wrong code ({} attempts left)
+طلب غير صحيح	Invalid request
+غير متاح	Not available
+التسجيل مغلق حالياً	Registration is currently closed
+هذا البريد غير مسجّل كمدير	This email is not registered as an admin
+تعذر الاتصال بـ Google، حاول لاحقاً	Could not reach Google, try later
+تعذر التحقق من حساب Google، أعد المحاولة	Could not verify the Google account, try again
+استخدم حساب Gmail، أو سجّل الدخول برمز التحقق على بريدك	Use a Gmail account, or sign in with an email code
+لحسابك بريد إلكتروني مرتبط بالفعل	Your account already has an email
+لحسابك رقم جوال مرتبط بالفعل	Your account already has a mobile number
+هذا البريد مرتبط بحساب آخر	This email belongs to another account
+هذا الرقم مرتبط بحساب آخر	This number belongs to another account
+مرتبط بحساب آخر	Linked to another account
+اكتب رقم جوال صحيحاً أو بريداً إلكترونياً صحيحاً	Enter a valid mobile number or email
+الجوال والبريد يخصّان مديرَين مختلفين	The mobile and email belong to two different admins
+لا يمكنك تغيير دور حسابك الحالي	You cannot change the role of your own account
+لا يمكنك حذف حسابك الحالي	You cannot delete your own account
+يجب أن يبقى مدير واحد على الأقل	At least one admin must remain
+احسب تكلفة الزفة	Calculate the zaffa cost
+الزفة الأساسية (دخول العروس)	Basic zaffa (bride's entrance)
+نوع الزفة	Zaffa type
+زفة مسجّلة	Recorded zaffa
+فرقة حيّة	Live band
+مسجّلة + فرقة حيّة	Recorded + live band
+ساعات الإحياء بعد الزفة	Performance hours after the zaffa
+ساعة	hour
+سعر الساعة	Price per hour
+شيلة أو زفة باسم العروسين	Custom song with the couple's names
+أجهزة صوت وإضاءة	Sound and lighting equipment
+تصوير الزفة فيديو	Video of the zaffa
+احسب تكلفة تجهيز الحفل	Calculate the venue setup cost
+عدد الضيوف	Number of guests
+ضيف	guest
+سعر التجهيز لكل ضيف	Setup price per guest
+مستوى التجهيز	Setup level
+كلاسيكي	Classic
+فاخر	Luxury
+ملكي	Royal
+كوشة العروسين	Bridal stage (kosha)
+ممر ومدخل القاعة	Aisle and hall entrance
+إضاءة وتأثيرات	Lighting and effects
+ضيافة (قهوة وتمر وحلا)	Hospitality (coffee, dates and sweets)
+لكل ضيف	per guest
+احسب تكلفة الكروت	Calculate the cards cost
+عدد الكروت	Number of cards
+كرت	card
+سعر الكرت الواحد	Price per card
+نوع الكرت	Card type
+إضافة لكل كرت	Extra per card
+ورق فاخر	Premium paper
+مخمل	Velvet
+أكريليك	Acrylic
+طباعة اسم الضيف على الكرت	Guest name printed on the card
+لكل كرت	per card
+ظرف بختم الشمع	Envelope with wax seal
+تصميم خاص بالعروسين	Custom design for the couple
+احسب تكلفة الدعوة	Calculate the invitation cost
+نوع التصميم	Design type
+بطاقة ثابتة	Static card
+بطاقة متحركة	Animated card
+فيديو دعوة	Invitation video
+نسخ بأسماء الضيوف	Copies with guest names
+اسم	name
+سعر النسخة بالاسم	Price per named copy
+نسخة باللغة الإنجليزية	English version
+جولة تعديلات إضافية	Extra revision round
+تسليم مستعجل	Rush delivery
+احسب تكلفة الورود	Calculate the flowers cost
+مسكة العروس	Bridal bouquet
+تنسيقات الطاولات	Table arrangements
+طاولة	table
+سعر تنسيق الطاولة	Price per table arrangement
+ورود الصدر (بوتونيير)	Boutonnieres
+قطعة	piece
+سعر القطعة	Price per piece
+ورود الكوشة	Stage flowers
+تزيين سيارة العروس	Bridal car decoration
+احسب تكلفة التوزيعات	Calculate the giveaways cost
+عدد التوزيعات	Number of giveaways
+نوع التغليف	Packaging type
+إضافة لكل قطعة	Extra per piece
+علبة	Box
+كيس قماش	Fabric bag
+برطمان زجاجي	Glass jar
+طباعة الأسماء والتاريخ	Names and date printing
+لكل قطعة	per piece
+صواني وطاولة عرض	Trays and display table
+التوصيل إلى القاعة	Delivery to the venue
+احسب تكلفة الفستان	Calculate the dress cost
+نوع الخدمة	Service type
+تأجير	Rental
+شراء	Purchase
+تفصيل	Tailoring
+تعديلات القياس	Size alterations
+طرحة وإكسسوارات	Veil and accessories
+فستان سهرة إضافي	Extra evening dress
+التوصيل	Delivery
+احسب تكلفة الخدمة	Calculate the service cost
+سعر الخدمة الأساسي	Base service price
+الكمية	Quantity
+وحدة	unit
+سعر الوحدة	Unit price
+فرق زفات بنماذج صوتية وأسعار وباقات واضحة.	Zaffa bands with audio samples, clear prices and packages.
+زفات حفلات الزواج	Wedding zaffas
+زفة تليق بليلة العمر ..	A zaffa worthy of the night of a lifetime ..
+أجمل الفرق والزفات	The finest bands and zaffas
+بنماذج صوتية وأسعار واضحة	with audio samples and clear prices
+تصفحوا فرق الزفات المعتمدة، واستمعوا إلى نماذج من أعمالها، وقارنوا الأسعار ومدد الحجز، ثم احسبوا تكلفة زفتكم وراسلوا الفرقة مباشرة عبر الواتساب.	Browse approved zaffa bands, listen to samples of their work, compare prices and booking durations, then calculate your zaffa cost and message the band directly on WhatsApp.
+نماذج صوتية قبل الحجز	Audio samples before booking
+باقات وأسعار معلنة	Published packages and prices
+حجز مباشر عبر واتساب	Direct booking on WhatsApp
+استمع قبل أن تحجز	Listen before you book
+فرق معتمدة	Approved bands
+نماذج صوتية ومقاطع مصورة من حفلات سابقة لكل فرقة، لتختار ما يناسب ذوقكم.	Audio samples and video clips from previous parties for every band, so you can choose what suits your taste.
+أسعار تقارنها بسهولة	Prices that are easy to compare
+باقات ومدد تجهيز ونسبة عربون معلنة في صفحة كل فرقة دون مفاجآت.	Packages, preparation time and deposit percentage are shown on each band's page, with no surprises.
+لا تظهر أي فرقة في الدليل قبل مراجعة الإدارة لبياناتها واعتمادها.	No band appears in the directory before our team reviews and approves its details.
+تجهيز كامل للحفل من الكوشة والإضاءة إلى الضيافة.	Complete party setup, from stage and lighting to hospitality.
+تجهيز حفلات الزواج	Wedding setup
+حفل متكامل التفاصيل ..	A celebration complete in every detail ..
+تجهيز وتنسيق احترافي	Professional setup and styling
+من الكوشة حتى الضيافة	From the stage to hospitality
+قارنوا شركات تجهيز الحفلات واطلعوا على أعمالها وباقاتها، وحددوا عدد الضيوف ومستوى التجهيز لتعرفوا التكلفة التقديرية قبل التواصل مع الشركة.	Compare event setup companies, see their work and packages, and set the guest count and setup level to know the estimated cost before contacting them.
+أعمال حقيقية بالصور	Real work in photos
+تكلفة تقديرية فورية	Instant cost estimate
+مدة تجهيز واضحة	Clear preparation time
+كوشة وإضاءة وضيافة	Stage, lighting and hospitality
+تنفيذ حتى آخر لحظة	Execution until the last moment
+احسب تكلفة التجهيز	Calculate the setup cost
+أعمال تراها بعينك	Work you can see
+معرض صور وفيديو لتجهيزات سابقة يعينك على تخيّل حفلك.	A photo and video gallery of previous setups to help you picture your party.
+ميزانية واضحة	A clear budget
+الحاسبة تربط عدد الضيوف ومستوى التجهيز والإضافات بسعر الشركة نفسها.	The calculator ties guest count, setup level and add-ons to the company's own price.
+مدة تجهيز معلنة	Published preparation time
+تعرف مسبقاً كم يلزم من الأيام بين الحجز والحفل.	Know in advance how many days are needed between booking and the party.
+كروت أفراح فاخرة بطباعة وتصاميم مميزة.	Luxury wedding cards with distinctive printing and designs.
+كروت الأفراح	Wedding cards
+كرت يحمل هيبة مناسبتكم ..	A card that carries the prestige of your occasion ..
+كروت أفراح فاخرة	Luxury wedding cards
+بطباعة وتصاميم مميزة	with distinctive printing and designs
+اختاروا المطبعة أو المصمم المناسب، وحددوا عدد الكروت ونوع الورق والإضافات كالطباعة بالاسم وختم الشمع، وستظهر التكلفة التقديرية فوراً.	Choose the right printer or designer, set the number of cards, paper type and add-ons such as name printing and wax seals, and the estimate appears instantly.
+أنواع ورق وإضافات متعددة	Many paper types and add-ons
+سعر الكرت معلن	Published price per card
+توصيل لمدن المملكة	Delivery to cities across the Kingdom
+طباعة بالاسم	Name printing
+تصميم حصري	Exclusive design
+جودة تليق بالمناسبة	Quality worthy of the occasion
+ورق فاخر ومخمل وأكريليك وطباعة ذهبية وحفر ليزر.	Premium paper, velvet, acrylic, gold printing and laser engraving.
+تصميم باسمكم	A design in your name
+مصممون يجهّزون كرتاً خاصاً بالعروسين مع جولات تعديل واضحة.	Designers prepare a card just for the couple with clear revision rounds.
+توصيل ومدة معلنة	Published delivery and timing
+يعلن كل شريك مدة التجهيز وخيارات التوصيل قبل الحجز.	Every partner states preparation time and delivery options before booking.
+دعوات إلكترونية بالواتساب والباركود وتأكيد الحضور.	Electronic invitations by WhatsApp with QR codes and RSVP.
+دعوات إلكترونية	E-invitations
+فخامة تليق بأفراحكم ..	Elegance worthy of your celebrations ..
+دعوات رسمية فاخرة	Luxurious formal invitations
+بلمسة راقية وباركود ذكي	with a refined touch and a smart QR code
+أرسلوا الدعوات مباشرة عبر الواتساب باسم كل مدعو، وتابعوا تأكيدات الحضور والاعتذار لحظة بلحظة، ونظّموا دخول الضيوف عند البوابة باستخدام باركود فريد وآمن لكل ضيف.	Send invitations directly on WhatsApp in each guest's name, follow confirmations and apologies live, and manage guest entry at the gate with a unique, secure QR code for each guest.
+باركود ذكي مانع للتكرار	Smart QR code that prevents reuse
+تأكيد الحضور (سأحضر / أعتذر)	RSVP (I will attend / I apologize)
+ماسح بوابة بلا تطبيق	Gate scanner with no app
+تم تأكيد الحضور	Attendance confirmed
+باركود الدخول جاهز	Entry QR code ready
+احسب تكلفة الباقة	Calculate the package cost
+باركود وحماية من التكرار	QR code with duplicate protection
+لكل ضيف باركود فريد، وأي مسح ثانٍ يُنبّه مشرف البوابة فوراً بوقت الدخول الأول.	Each guest gets a unique QR code; any second scan instantly alerts the gate supervisor with the first entry time.
+إرسال بالاسم وسهل	Easy sending by name
+رسائل مخصصة لكل ضيف من واتسابك مباشرة دون حفظ الأرقام.	Personalized messages to each guest from your own WhatsApp without saving numbers.
+لوحة تحكم خفيفة للجوال	Light mobile dashboard
+تابع الحاضرين والمعتذرين وأضف الضيوف من جوالك في أي وقت.	Track attendees and apologies and add guests from your phone anytime.
+ورود طبيعية ومسكات وتنسيقات للكوش والطاولات.	Fresh flowers, bouquets and arrangements for stages and tables.
+محلات الورود	Flower shops
+ورد يزيّن فرحتكم ..	Flowers that adorn your joy ..
+مسكات وكوش وتنسيقات	Bouquets, stages and arrangements
+بورد طازج يوم الحفل	with fresh flowers on the day
+اطلعوا على أعمال محلات الورود وأسعارها، وحددوا عدد تنسيقات الطاولات والإضافات كمسكة العروس وورد الكوشة لتعرفوا التكلفة التقديرية.	See flower shops' work and prices, set the number of table arrangements and add-ons such as the bridal bouquet and stage flowers to know the estimate.
+ورد طبيعي ومستورد	Fresh and imported flowers
+أسعار الباقات معلنة	Published package prices
+حجز قبل الحفل بأيام	Book days before the party
+طزاجة مضمونة	Guaranteed freshness
+تنسيق مخصص	Custom arrangements
+طزاجة يوم الحفل	Fresh on the day
+يحدد كل محل موعد التوريد ومدة الحجز المطلوبة قبل المناسبة.	Each shop sets the delivery time and required booking lead time before the occasion.
+ألوان تناسب الثيم	Colours that match your theme
+تنسيقات مخصصة تتوافق مع ألوان القاعة والكوشة.	Custom arrangements matching the hall and stage colours.
+سعر لكل بند	A price for each item
+مسكة العروس والطاولات والكوشة وتزيين السيارة بأسعار منفصلة.	Bridal bouquet, tables, stage and car decoration priced separately.
+توزيعات شوكولاتة وحلويات بتغليف وطباعة مخصصة.	Chocolate and sweet giveaways with custom packaging and printing.
+الشوكولاتة والتوزيعات	Chocolate and giveaways
+توزيعات تُذكر بحلاوتها ..	Giveaways remembered for their sweetness ..
+شوكولاتة وحلويات فاخرة	Fine chocolates and sweets
+بتغليف باسم العروسين	packaged in the couple's names
+قارنوا محلات الشوكولاتة والتوزيعات، وحددوا عدد القطع ونوع التغليف وطباعة الأسماء، وستظهر التكلفة التقديرية للتوزيعات كاملة.	Compare chocolate and giveaway shops, set the number of pieces, packaging type and name printing, and the full estimate appears.
+تغليف وطباعة مخصصة	Custom packaging and printing
+سعر القطعة معلن	Published price per piece
+توصيل إلى القاعة	Delivery to the venue
+باسم العروسين	In the couple's names
+خصومات للكميات	Volume discounts
+أصناف وتغليف متنوع	A variety of items and packaging
+علب وأكياس قماش وبرطمانات بأحجام تناسب كل ميزانية.	Boxes, fabric bags and jars in sizes for every budget.
+خيار مضاف يحوّل كل قطعة إلى ذكرى باسم العروسين.	An add-on that turns every piece into a keepsake with the couple's names.
+يعلن بعض الشركاء خصومات خاصة لعملاء المنصة والكميات الكبيرة.	Some partners offer special discounts for platform customers and large quantities.
+فساتين زواج وسهرة: تفصيل وتأجير وبيع.	Wedding and evening dresses: tailoring, rental and sale.
+فساتين الزواج والسهرات	Wedding and evening dresses
+إطلالة تليق بليلتك ..	A look worthy of your night ..
+فساتين زواج وسهرات	Wedding and evening dresses
+تفصيل وتأجير وبيع	Tailoring, rental and sale
+اطلعوا على تصاميم المشاغل ومحلات الفساتين وأسعارها، واختاروا بين التفصيل والتأجير والشراء، وأضيفوا الطرحة والتعديلات لتعرفوا التكلفة التقديرية.	See the designs and prices of ateliers and dress shops, choose tailoring, rental or purchase, and add the veil and alterations to know the estimate.
+تعديلات المقاس	Size alterations
+أسعار معلنة	Published prices
+تصاميم حصرية	Exclusive designs
+تعديلات مجانية	Free alterations
+تصاميم متنوعة	Varied designs
+فساتين زواج وسهرة بأقمشة وموديلات يعرضها كل شريك بالصور.	Wedding and evening dresses in fabrics and styles each partner shows in photos.
+قياس يناسبك	A fit that suits you
+تعديلات المقاس وتواريخ التجهيز معلنة قبل الحجز.	Alterations and preparation dates are stated before booking.
+تأجير أو شراء	Rent or buy
+قارن تكلفة كل خيار قبل أن تتواصل مع المشغل.	Compare the cost of each option before contacting the atelier.
+مزودو خدمة «{}» المعتمدون بأسعار ومدد تجهيز واضحة.	Approved “{}” providers with clear prices and preparation times.
+خدمة تليق بفرحتكم ..	A service worthy of your joy ..
+من شركاء معتمدين	From approved partners
+تصفحوا شركاءنا في «{}»، وقارنوا الأعمال والأسعار ومدد التجهيز، ثم احسبوا التكلفة التقديرية وتواصلوا مع الشريك مباشرة عبر الواتساب.	Browse our “{}” partners, compare work, prices and preparation times, then calculate the estimate and contact the partner directly on WhatsApp.
+شركاء معتمدون	Approved partners
+أسعار واضحة	Clear prices
+احسب التكلفة	Calculate the cost
+أعمال حقيقية	Real work
+صور وفيديو لأعمال سابقة لكل شريك.	Photos and videos of each partner's previous work.
+الأسعار ومدد التجهيز والعربون واضحة قبل الحجز.	Prices, preparation times and deposits are clear before booking.
+يراجع فريقنا كل شريك قبل ظهوره في الدليل.	Our team reviews every partner before they appear in the directory.
+اختر الشريك	Choose a partner
+تصفح الأعمال والباقات وقارن الأسعار ومدد التجهيز.	Browse work and packages, and compare prices and preparation times.
+حدّد ما تحتاجه في الحاسبة الذكية وشاهد الإجمالي فوراً.	Set what you need in the smart calculator and see the total instantly.
+تواصل واحجز	Contact and book
+أرسل التفاصيل للشريك عبر واتساب بضغطة واحدة.	Send the details to the partner on WhatsApp with one tap.
+خدمات المنصة	Platform services
+بطاقة دعوة رقمية بباركود خاص لكل ضيف	A digital invitation card with a private QR code for each guest
+بطاقة فاخرة باسم الضيف وعدد مرافقيه، وباركود فريد يمنع تكرار الدخول ويحفظ هيبة الحفل.	A luxurious card with the guest's name and number of companions, and a unique QR code that prevents repeat entry and preserves the dignity of the party.
+بطاقة تحمل اسم ضيفك	A card that carries your guest's name
+يصل كل مدعو رابط بطاقة خاصة به، يظهر عليها اسمه وعدد المرافقين المسموح بهم وتفاصيل الحفل وموقع القاعة على الخريطة، مع باركود فريد لا يصلح إلا لصاحبه.	Every invitee receives a link to a card of their own showing their name, permitted companions, party details and the venue on the map, with a unique QR code valid only for them.
+دخول منظم دون إحراج	Organized entry without awkwardness
+عند البوابة يكفي مسح الباركود ليظهر الاسم وعدد من دخلوا ومن بقي من مرافقيه. وإن حاول أحدهم استخدام البطاقة مرة ثانية ظهر للمشرف تنبيه بوقت الدخول الأول، فلا حاجة لقوائم ورقية ولا لمراجعة الأسماء بالعين.	At the gate, one scan shows the name, how many entered and how many companions remain. A second use of the card alerts the supervisor with the first entry time, so no paper lists or checking names by eye.
+باركود فريد لكل ضيف	A unique QR code per guest
+عدد المرافقين محدد مسبقاً	Companion count set in advance
+تنبيه فوري عند محاولة التكرار	Instant alert on repeat attempts
+هل يحتاج مشرف البوابة إلى تطبيق؟	Does the gate supervisor need an app?
+لا. الماسح يعمل من متصفح أي جوال عبر الكاميرا، ويُفتح برابط خاص بمناسبتك.	No. The scanner runs in any phone browser using the camera, and opens with a private link for your occasion.
+هل يمكن طباعة البطاقات؟	Can the cards be printed?
+نعم، تتوفر صفحة طباعة تجمع بطاقات الضيوف بالباركود لمن يفضّل التسليم باليد.	Yes, a print page gathers guest cards with QR codes for those who prefer hand delivery.
+جهّز دعوتك الآن	Prepare your invitation now
+إرسال الدعوات عبر واتساب ومتابعة تأكيد الحضور	Sending invitations on WhatsApp and following RSVPs
+أرسلوا الدعوة باسم كل مدعو، وتابعوا من أكّد حضوره ومن اعتذر قبل ليلة الحفل بوقت كافٍ.	Send the invitation in each guest's name, and see who confirmed and who apologized well before the night of the party.
+دعوة تصل بالاسم	An invitation that arrives by name
+تُصاغ الرسالة مرة واحدة ثم تُرسل لكل ضيف باسمه ومعها رابط بطاقته. يمكنك الإرسال من واتسابك الشخصي بنقرة واحدة أمام كل اسم، أو تفعيل الإرسال التلقائي عبر واجهة واتساب الرسمية (Meta) لإرسال الدفعة كاملة.	The message is written once and sent to each guest by name with their card link. Send from your own WhatsApp with one tap per name, or enable automatic sending through the official WhatsApp (Meta) API to send the whole batch.
+تأكيد حضور واضح	A clear RSVP
+يضغط الضيف «سأحضر» أو «أعتذر» ويكتب تهنئته إن شاء، وتظهر الردود مباشرة في لوحتك: عدد المؤكدين والمعتذرين ومن لم يردّ بعد، لتعرف أعداد القاعة والضيافة بدقة.	The guest taps “I will attend” or “I apologize” and may write a greeting; replies appear in your dashboard at once: confirmed, apologized and not yet replied, so you know hall and hospitality numbers precisely.
+هل أحتاج إلى حفظ أرقام الضيوف؟	Do I need to save guest numbers?
+لا، الرابط يفتح المحادثة مباشرة دون حفظ الرقم في جوالك.	No, the link opens the chat directly without saving the number on your phone.
+متى أرسل الدعوات؟	When should I send invitations?
+يُفضّل قبل الموعد بعشرة أيام إلى أسبوعين، مع تذكير قبل الحفل بثلاثة أيام.	Preferably ten days to two weeks before the date, with a reminder three days before the party.
+احسب تكلفة باقتك	Calculate your package cost
+ماسح البوابة وإدارة دخول الضيوف	Gate scanner and guest entry management
+ماسح يعمل من المتصفح، يدعم دخول المرافقين على دفعات ويكشف البطاقات المكررة لحظياً.	A browser-based scanner that supports companions entering in groups and detects duplicate cards instantly.
+استقبال منظم	Organized reception
+شارك رابط الماسح مع مشرفي البوابة ليفتحوه من جوالاتهم. يظهر اسم الضيف وعدد مرافقيه والمتبقي منهم فور المسح، ويُسجَّل كل دخول بالوقت.	Share the scanner link with gate supervisors to open on their phones. Each scan shows the guest's name, companions and remaining count, and every entry is time-stamped.
+أكثر من بوابة وأكثر من مشرف	More than one gate and supervisor
+يمكن فتح الرابط من عدة أجهزة في وقت واحد دون تعارض، ويحسب النظام الدخول بدقة حتى لو مُسح الباركود من جهازين معاً.	The link can be opened on several devices at once without conflict, and entries are counted accurately even if a code is scanned on two devices together.
+هل يدعم أكثر من مشرف؟	Does it support several supervisors?
+نعم، يمكن فتح الرابط من عدة أجهزة في الوقت نفسه.	Yes, the link can be opened on several devices at the same time.
+ابدأ الآن	Start now
+دليل الشركاء: كل خدمات الفرح في مكان واحد	Partner directory: every wedding service in one place
+زفات، تجهيز حفلات، كروت، ورود، شوكولاتة وتوزيعات، وفساتين، بصور وأسعار ومدد تجهيز واضحة.	Zaffas, party setup, cards, flowers, chocolate and giveaways, and dresses, with photos, prices and clear preparation times.
+اختر بثقة	Choose with confidence
+يعرض كل شريك أعماله بالصور والفيديو والصوت، مع أسعاره وباقاته ومدة التجهيز من تاريخ الحجز وعربون الحجز وسياسته، فتقارن بين الخيارات قبل أن تتواصل.	Each partner shows their work in photos, video and audio, with prices, packages, preparation time from booking, deposit and policy, so you can compare before contacting.
+خصومات حصرية	Exclusive discounts
+يقدّم عدد من شركائنا خصومات لعملاء المنصة، وتتواصل معهم مباشرة عبر واتساب. وإن كنت تقدّم خدمة للأفراح فيمكنك الانضمام كشريك وعرض أعمالك مجاناً.	Several partners offer discounts to platform customers, and you contact them directly on WhatsApp. If you provide a wedding service you can join as a partner and show your work for free.
+كيف أنضم كشريك؟	How do I join as a partner?
+سجّل من بوابة الشركاء، وارفع صورك وتفاصيل خدمتك، وتظهر في الدليل بعد اعتماد الإدارة.	Register through the partner portal, upload your photos and service details, and you appear in the directory after admin approval.
+تصفح الشركاء	Browse partners
+ارفع تصميم بطاقتك الخاص	Upload your own card design
+لديك تصميم جاهز من مصمم أو مطبعة؟ ارفعه ليظهر في بطاقة كل ضيف مع بياناته وباركوده.	Have a ready design from a designer or printer? Upload it and it appears on every guest's card with their details and QR code.
+تصميمك أنت	Your own design
+ارفع صورة دعوتك بصيغة PNG أو JPG أو WebP لتظهر في أعلى بطاقة كل ضيف، وتُرسل معها عبر واتساب. يمكنك استبدال التصميم أو حذفه في أي وقت.	Upload your invitation image as PNG, JPG or WebP to appear at the top of every guest card and be sent with it on WhatsApp. You can replace or delete it anytime.
+ما الحجم الأقصى للصورة؟	What is the maximum image size?
+3 ميجابايت.	3 MB.
+ابدأ بدعوتك الآن	Start your invitation now
+الدعوة الورقية أم الرقمية؟ مقارنة في التكلفة والوقت والأثر	Paper or digital invitation? A comparison of cost, time and impact
+دليل التجهيز	Planning guide
+مقارنة عملية بين الطباعة والتوزيع اليدوي والدعوة الرقمية، لتختار ما يناسب ميزانيتك ووقتك.	A practical comparison between printing with hand delivery and a digital invitation, so you can choose what suits your budget and time.
+تتفاوت تكلفة الدعوة الورقية بحسب جودة الورق والطباعة وأجرة التوزيع، وتستغرق أياماً بين التصميم والمراجعة والتسليم. أما الدعوة الرقمية فتصل في دقائق، وتُعدَّل عند الحاجة دون إعادة طباعة.	The cost of paper invitations varies with paper, printing and delivery, and takes days between design, review and handover. A digital invitation arrives in minutes and can be edited without reprinting.
+متى تناسبك الورقية؟	When does paper suit you?
+للضيوف المقرّبين وكبار السن، فالبطاقة الورقية تحمل قيمة معنوية خاصة.	For close guests and elders, as a paper card carries special sentimental value.
+متى تناسبك الرقمية؟	When does digital suit you?
+للأعداد الكبيرة والمواعيد القريبة، ولمن يريد معرفة المؤكدين وتنظيم الدخول بالباركود.	For large numbers and near dates, and when you want to know who confirmed and organize entry with QR codes.
+والحل الأمثل لدى كثيرين: بطاقات ورقية للمقرّبين ودعوة رقمية لبقية المدعوين.	For many the best solution is paper cards for close ones and a digital invitation for the rest.
+هل تغني الدعوة الرقمية عن الورقية تماماً؟	Does a digital invitation fully replace paper?
+يختار بعض الأسر الجمع بينهما: ورقية للمقرّبين ورقمية للبقية.	Some families combine both: paper for close ones and digital for the others.
+كيف تنظّم دخول المدعوين دون إحراج؟	How do you organize guest entry without awkwardness?
+تنظيم الحفل	Party organization
+خطوات عملية لتجنب الزحام ومنع دخول غير المدعوين بأسلوب لبق.	Practical steps to avoid crowding and keep uninvited people out, tactfully.
+الإحراج عند البوابة يأتي غالباً من غياب القوائم الواضحة. حدّد مسبقاً عدد المرافقين لكل ضيف، واستخدم باركوداً فريداً، وخصّص مشرفة أو مشرفاً للتعامل مع الحالات الاستثنائية بهدوء.	Awkwardness at the gate usually comes from unclear lists. Set each guest's companion count in advance, use a unique QR code, and assign a supervisor to handle exceptions calmly.
+جهّز بوابة منفصلة للضيوف المتأخرين	Prepare a separate gate for late guests
+درّب المشرفين على عبارة لبقة للحالات المكررة	Train supervisors on a polite phrase for repeated cases
+أبقِ قائمة احتياطية للحالات الطارئة	Keep a backup list for emergencies
+أجمل عبارات دعوات الزواج لرسائل واتساب	The loveliest wedding invitation phrases for WhatsApp
+عبارات ورسائل	Phrases and messages
+نماذج جاهزة للنسخ بأسلوب رسمي وودّي، مع نصائح لصياغة رسالة قصيرة مؤثرة.	Ready-to-copy formal and friendly samples, with tips for writing a short, moving message.
+«يسعدنا ويشرّفنا حضوركم حفل زفافنا، ولكم منا جزيل الشكر والتقدير».	“We are delighted and honoured by your presence at our wedding, with our sincere thanks and appreciation.”
+«بقلوب يملؤها الفرح ندعوكم لمشاركتنا ليلة العمر».	“With hearts full of joy we invite you to share the night of our lives.”
+نصائح للصياغة	Writing tips
+اجعل الرسالة قصيرة وواضحة	Keep the message short and clear
+اذكر اسم الضيف في أولها	Mention the guest's name at the start
+ضع رابط البطاقة في آخرها	Put the card link at the end
+قائمة تجهيزات الزفاف: ما تحتاجه من التخطيط إلى الليلة الكبرى	Wedding checklist: what you need from planning to the big night
+جدول زمني مرتب بالأشهر والأسابيع يساعدك على ألّا يفوتك شيء.	A timeline by months and weeks to help you miss nothing.
+قبل الحفل بستة أشهر	Six months before
+حدّد الميزانية وعدد المدعوين، واحجز القاعة والتصوير والزفّة.	Set the budget and guest count, and book the hall, photography and zaffa.
+قبل ثلاثة أشهر	Three months before
+اختر الفستان والتجهيزات وكروت الدعوة، وابدأ بطلب التوزيعات.	Choose the dress, setup and invitation cards, and start ordering giveaways.
+قبل شهر	One month before
+أرسل الدعوات وراجع الموردين، وثبّت قائمة الضيوف.	Send invitations, review suppliers and finalize the guest list.
+الأسبوع الأخير	The final week
+تأكد من تأكيدات الحضور، وجهّز خطة البوابة والضيافة.	Check RSVPs and prepare the gate and hospitality plan.
+متى أحجز القاعة؟	When should I book the hall?
+يُفضّل قبل الموعد بستة إلى اثني عشر شهراً، خاصة في مواسم الأفراح.	Preferably six to twelve months ahead, especially in wedding season.
+كيف تقسّم ميزانية حفل الزفاف بحكمة؟	How to split your wedding budget wisely
+نسب مقترحة لتوزيع الميزانية على القاعة والضيافة والتصوير والفستان والدعوات.	Suggested shares for hall, hospitality, photography, dress and invitations.
+تذهب القاعة والضيافة عادةً بالنصيب الأكبر، ويليهما التصوير والزفّة والفستان. خصّص نسبة للطوارئ، ولا تنسَ الدعوات والتوزيعات.	Hall and hospitality usually take the largest share, followed by photography, zaffa and dress. Keep a reserve for emergencies, and do not forget invitations and giveaways.
+القاعة والضيافة: نحو 45%	Hall and hospitality: about 45%
+الفستان والتجهيز: نحو 15%	Dress and styling: about 15%
+التصوير والزفّة: نحو 15%	Photography and zaffa: about 15%
+الورد والديكور: نحو 10%	Flowers and décor: about 10%
+الدعوات والتوزيعات: نحو 5%	Invitations and giveaways: about 5%
+احتياطي: نحو 10%	Reserve: about 10%
+هذه نسب استرشادية، عدّلها بحسب أولوياتك.	These are guideline shares; adjust them to your priorities.
+كيف تختارين الزفّة والفقرات المناسبة لحفلك؟	How to choose the zaffa and segments for your party
+ترفيه الأفراح	Wedding entertainment
+أسئلة تطرحينها على فرقة الزفّة قبل الحجز، وكيف تقارنين بين العروض.	Questions to ask a zaffa band before booking, and how to compare offers.
+استمعي إلى نماذج صوتية ومقاطع مصوّرة من حفلات سابقة، واسألي عن مدة الفقرة وعدد أفراد الفرقة والأجهزة التي يجلبونها، وعن العربون وسياسة الإلغاء.	Listen to audio samples and videos from previous parties, ask about segment length, number of members and equipment, and about the deposit and cancellation policy.
+في دليل الشركاء تجدين نماذج صوتية ومقاطع فيديو لكل فرقة، مع الأسعار ومدة التجهيز.	In the partner directory you will find audio samples and videos for each band, with prices and preparation time.
+متى ترسل الدعوات؟ الجدول الزمني الأمثل للتذكير والتأكيد	When to send invitations? The ideal reminder and confirmation timeline
+ثلاث رسائل في ثلاثة مواعيد تضمن حضوراً مؤكداً وعدداً دقيقاً.	Three messages at three times secure confirmed attendance and an accurate count.
+أرسل الدعوة الأولى قبل الحفل بعشرة أيام إلى أسبوعين، ثم تذكيراً لمن لم يردّ قبل أسبوع، ثم رسالة أخيرة قبل الحفل بثلاثة أيام تتضمن الموقع ومواعيد الدخول.	Send the first invitation ten days to two weeks before the party, a reminder to non-responders a week before, and a final message three days before with the location and entry times.
+متابعة من لم يؤكد حضوره بلباقة	Following up politely with guests who have not confirmed
+صيغ مهذبة لتذكير الضيوف دون إحراجهم، وكيف تستفيد من لوحة التأكيدات.	Polite wordings to remind guests without embarrassing them, and how to use the RSVP dashboard.
+راجع لوحتك لتعرف من لم يردّ، وأرسل له تذكيراً ودوداً مثل: «نتشرف بتأكيدكم حضور حفلنا ليتسنى لنا تجهيز مقعدكم».	Check your dashboard to see who has not replied and send a friendly reminder such as: “We would be honoured if you confirm your attendance so we can reserve your seat.”
+تجنّب الإلحاح، واكتفِ بتذكير واحد مع تقدير ظروف الضيف.	Avoid insisting; one reminder is enough, respecting the guest's circumstances.
+الطلب يتطلب دفعة قبل التأكيد	The order requires a payment before confirmation
+لم تكتمل الدفعة المطلوبة بعد	The required payment is not complete yet
+لم تكتمل جميع بنود الطلب بعد	Not all order items are complete yet
+التسوية المالية لم تكتمل (مدفوع / مسترجع / قيمة المنفّذ)	Financial settlement is incomplete (paid / refunded / value delivered)
+لم تكتمل جميع البنود	Not all items are complete
+سجّل عملية الاسترجاع أولاً	Record the refund first
+ما زال هناك مبلغ مستحق للاسترجاع	There is still an amount due for refund
+(تجريبي)	(demo)
+تنسيق دخول العروس	Bride entrance choreography
+أجهزة صوت احترافية	Professional sound equipment
+مهندس صوت	Sound engineer
+تصوير فيديو	Videography
+تصميم وتنفيذ الكوشة	Stage design and build
+مشرف حفل	Party supervisor
+ضيافة	Hospitality
+طباعة ذهبية	Gold printing
+تصميم خاص	Custom design
+توصيل مجاني	Free delivery
+ورد طبيعي طازج	Fresh natural flowers
+تركيب في القاعة	Installation in the hall
+ضمان الاستبدال	Replacement guarantee
+تغليف مخصص	Custom packaging
+طباعة الأسماء	Name printing
+توصيل للقاعة	Delivery to the hall
+إلغاء مجاني قبل 14 يوماً من الموعد، وبعدها يُخصم العربون.	Free cancellation up to 14 days before the date; after that the deposit is kept.
+تجهيز ملكي شامل	Complete royal setup
+زفة اقتصادية	Economy zaffa
+باقة الكوشة الفاخرة	Luxury stage package
+عرض مستقل بمواصفات وأسعار مختلفة عن العرض الأساسي لنفس المقدّم.	A separate offer with specifications and prices different from the provider's main offer.
+لا يُسترد العربون بعد بدء التنفيذ.	The deposit is non-refundable once work starts.
+تجهيز حفلات من المنصة	Party setup by the platform
+تنفيذ مباشر من فريق ارحبوا بإشراف كامل حتى نهاية الحفل.	Delivered directly by the arrhiboo team with full supervision until the end of the party.
+إلغاء مجاني قبل 21 يوماً.	Free cancellation up to 21 days before.
+جدة	Jeddah
+الدمام	Dammam
+موسم الصيف	Summer season
+اليوم الوطني	National Day
+زفات من المنصة	Zaffas by the platform
+فرقة معتمدة من المنصة بنماذج صوتية مضمونة.	A platform-approved band with guaranteed audio samples.
+إلغاء مجاني قبل 10 أيام.	Free cancellation up to 10 days before.
+ورود وتنسيقات من المنصة	Flowers and arrangements by the platform
+ورد طازج وتنسيقات حسب ثيم الحفل.	Fresh flowers and arrangements to match the party theme.
+إلغاء مجاني قبل 7 أيام.	Free cancellation up to 7 days before.
+كروت أفراح من المنصة	Wedding cards by the platform
+طباعة فاخرة وتوصيل لجميع المدن.	Luxury printing and delivery to all cities.
+لا إلغاء بعد الموافقة على التصميم.	No cancellation after the design is approved.
+باقة الحفل المتكاملة	Complete party package
+تجهيز القاعة من المنصة مع زفة وورود من شركائنا بخصم واحد على الباقة.	Hall setup by the platform with zaffa and flowers from our partners at a single package discount.
+الرياض	Riyadh
+لولوة الدوسري (تجريبي)	Lulwa Al-Dosari (demo)
+سعود المالكي (تجريبي)	Saud Al-Malki (demo)
+هدى الشهري (تجريبي)	Huda Al-Shehri (demo)
+فرقة الأصالة للزفات	Al-Asala Zaffa Band
+فرقة زفات نسائية بأداء تراثي وعصري، خبرة تتجاوز 12 عاماً في حفلات الرياض والمنطقة الوسطى. نقدّم الزفة الافتتاحية وزفة الدخول وفقرات الرقص الشعبي.	A women's zaffa band performing heritage and modern styles, with over 12 years of experience at parties in Riyadh and the central region. We offer the opening zaffa, entrance zaffa and folk dance segments.
+للحفل	per party
+الرياض والقصيم	Riyadh and Qassim
+خصم 10% لعملاء المنصة	10% off for platform customers
+زفة الدخول	Entrance zaffa
+زفة واحدة 20 دقيقة مع 4 أفراد	One 20-minute zaffa with 4 members
+الباقة الكاملة	Full package
+زفة دخول + فقرة رقص + ختام	Entrance zaffa + dance segment + finale
+8 أفراد وإضاءة خاصة وصوتيات	8 members with special lighting and sound
+العربون 30% غير مسترد قبل الموعد بأقل من 72 ساعة.	30% deposit, non-refundable less than 72 hours before the date.
+زفات ليالي الخليج	Gulf Nights Zaffas
+زفات خليجية وحجازية بصوتيات احترافية وتنسيق كامل مع منظمة الحفل. نوفّر نماذج صوتية قبل الحجز.	Gulf and Hijazi zaffas with professional sound and full coordination with your planner. Audio samples before booking.
+المنطقة الشرقية	Eastern Province
+زفة بسيطة	Simple zaffa
+فرقة من 3 أفراد	3-member band
+زفة مميزة	Special zaffa
+فرقة من 6 أفراد + إضاءة	6-member band + lighting
+يُحجز الموعد بعد دفع العربون.	The date is reserved after paying the deposit.
+لمسة فرح لتجهيز الحفلات	Lamsat Farah Party Setup
+تجهيز كامل للحفل: الكوشة والإضاءة والتنسيق والضيافة. نصمّم حفلك بثيم يعبّر عن ذوقكم ونتولى التنفيذ حتى آخر لحظة.	Complete party setup: stage, lighting, styling and hospitality. We design your party around a theme that reflects your taste and execute until the last moment.
+جدة ومكة والطائف	Jeddah, Makkah and Taif
+خصم 5% لعملاء المنصة	5% off for platform customers
+كوشة وإضاءة	Stage and lighting
+كوشة + إنارة القاعة	Stage + hall lighting
+تجهيز متكامل	Complete setup
+كوشة + ضيافة + ورد + تنسيق	Stage + hospitality + flowers + styling
+فخامة كاملة	Full luxury
+كل التفاصيل + مشرفة طوال الحفل	Every detail + a supervisor throughout the party
+العربون 40%، والباقي قبل الحفل بأسبوع.	40% deposit, balance one week before the party.
+قصر الأحلام للتنظيم	Dream Palace Events
+منظمو أفراح بخبرة طويلة، ندير الحفل من الاستقبال إلى الختام ونتنسق مع القاعة والموردين نيابةً عنكم.	Experienced wedding planners who manage the party from reception to close and coordinate with the hall and suppliers for you.
+إدارة حفل	Event management
+تنسيق يوم الحفل فقط	Day-of coordination only
+تنظيم شامل	Full planning
+من التخطيط حتى الختام	From planning to the finale
+يُرجى الحجز قبل 3 أسابيع على الأقل.	Please book at least 3 weeks ahead.
+مطبعة الورقة الذهبية	Golden Leaf Press
+كروت أفراح فاخرة بطباعة ذهبية وحفر ليزر وأظرف مبطّنة. نصمّم الكرت حسب هويتكم ونسلّمه جاهزاً.	Luxury wedding cards with gold printing, laser engraving and lined envelopes. Designed around your identity and delivered ready.
+للكرت	per card
+التوصيل لكل مدن المملكة	Delivery to every city in the Kingdom
+خصم 8% على الطلبات فوق 200 كرت	8% off orders over 200 cards
+كرت عادي	Standard card
+طباعة ملونة ورق 300 جم	Colour printing on 300 gsm paper
+كرت ذهبي	Gold card
+طباعة ذهبية + ظرف	Gold printing + envelope
+كرت فاخر	Luxury card
+حفر ليزر + صندوق هدية	Laser engraving + gift box
+الحد الأدنى للطلب 100 كرت.	Minimum order 100 cards.
+تصاميم وهمسة	Designs & Whisper
+تصميم وطباعة كروت الأفراح والمناسبات بأسلوب عصري، مع تصاميم حصرية لا تتكرر.	Modern design and printing of wedding and occasion cards, with exclusive one-off designs.
+جدة وتوصيل للمملكة	Jeddah, delivery across the Kingdom
+تصميم فقط دون طباعة	Design only, no printing
+تصميم + طباعة 150 كرت	Design + 150 printed cards
+تصميم وطباعة وتسليم	Design, printing and delivery
+التعديلات: ثلاث جولات مجانية.	Revisions: three free rounds.
+دعوة نت	Daawa Net
+دعوات إلكترونية متحركة بفيديو قصير وموسيقى، تُرسل عبر واتساب. نصمّم الدعوة خلال يومين فقط.	Animated e-invitations with a short video and music, sent on WhatsApp. Designed within two days.
+للدعوة	per invitation
+عن بُعد لكل المملكة	Remote, all of the Kingdom
+خصم 15% لعملاء المنصة	15% off for platform customers
+دعوة صورة	Image invitation
+تصميم ثابت	Static design
+دعوة فيديو	Video invitation
+فيديو 20 ثانية مع موسيقى	20-second video with music
+دعوة تفاعلية	Interactive invitation
+صفحة دعوة مع خريطة وتأكيد حضور	Invitation page with map and RSVP
+تُسلَّم الملفات خلال 48 ساعة من اعتماد التصميم.	Files delivered within 48 hours of design approval.
+استوديو النقش الرقمي	Digital Engraving Studio
+الخبر	Khobar
+دعوات رقمية فاخرة بتصاميم مستوحاة من الفن الإسلامي والخط العربي.	Luxury digital invitations with designs inspired by Islamic art and Arabic calligraphy.
+عن بُعد	Remote
+دعوة مخصصة	Custom invitation
+تصميم باسم العروسين	Design in the couple's names
+دعوة + شعار	Invitation + logo
+مع تصميم شعار للعروسين	With a logo designed for the couple
+يُدفع المبلغ كاملاً قبل البدء.	Paid in full before starting.
+ورود الربيع	Spring Flowers
+باقات وكوش ورد طبيعي ومستورد، وتنسيق مداخل القاعات والطاولات. نضمن طزاجة الورد يوم الحفل.	Bouquets, stages with fresh and imported flowers, and styling of hall entrances and tables. Freshness guaranteed on the day.
+للباقة / للكوشة	per bouquet / stage
+باقة العروس	Bridal bouquet
+باقة يدوية 12 وردة	Hand-tied bouquet of 12 roses
+تنسيق طاولات	Table styling
+10 طاولات بتنسيق موحّد	10 tables in a unified style
+كوشة ورد	Flower stage
+كوشة كاملة بورد طبيعي	A full stage with fresh flowers
+يُحجز الورد قبل الحفل بثلاثة أيام على الأقل.	Flowers are booked at least three days before the party.
+بتلات الفرح	Joy Petals
+ورد مجفّف وطبيعي وتنسيقات فاخرة للمناسبات.	Dried and fresh flowers and luxury arrangements for occasions.
+للتنسيق	per arrangement
+باقة صغيرة	Small bouquet
+باقة يدوية	Hand bouquet
+تنسيق ممر	Aisle styling
+ممر الدخول بالورد	Flower-lined entrance aisle
+لا يُسترد العربون بعد توريد الورد.	The deposit is non-refundable once flowers are supplied.
+شوكولاتة الدار	Al-Dar Chocolate
+توزيعات شوكولاتة فاخرة بعلب مخصصة باسم العروسين وشعار الحفل. نصنع الشوكولاتة يدوياً بأجود الأنواع.	Luxury chocolate giveaways in custom boxes with the couple's names and party logo, handmade from the finest ingredients.
+للقطعة	per piece
+التوصيل داخل الرياض	Delivery within Riyadh
+خصم 5% على الكميات الكبيرة	5% off large quantities
+علبة صغيرة	Small box
+3 قطع	3 pieces
+علبة متوسطة	Medium box
+6 قطع	6 pieces
+علبة فاخرة	Luxury box
+12 قطعة مع شريط وبطاقة	12 pieces with ribbon and card
+الحد الأدنى 50 علبة.	Minimum 50 boxes.
+حلوى العروسين	Couple's Sweets
+توزيعات حلويات وتمور مغلّفة بأناقة، وبوفيهات حلى للحفلات.	Elegantly wrapped sweet and date giveaways, and dessert buffets for parties.
+الدمام والخبر	Dammam and Khobar
+توزيعة تمر	Date giveaway
+علبة تمر فاخر	Luxury date box
+بوفيه حلى	Dessert buffet
+ركن حلى للضيوف	Sweet corner for guests
+تُسلَّم الطلبات قبل الحفل بيوم.	Orders are delivered one day before the party.
+فساتين لمسة	Lamsa Dresses
+تصميم وتفصيل فساتين الزواج والسهرات بأقمشة مستوردة، وتعديلات المقاس مجانية حتى يوم الحفل.	Design and tailoring of wedding and evening dresses in imported fabrics, with free size alterations until the day.
+للفستان	per dress
+جدة ومكة	Jeddah and Makkah
+فستان سهرة	Evening dress
+تفصيل حسب المقاس	Made to measure
+فستان زواج	Wedding dress
+تصميم خاص مع طرحة	Custom design with veil
+إطلالة كاملة	Complete look
+فستان + فستان سهرة ثانٍ	Dress + second evening dress
+لا يُسترد العربون بعد قص القماش.	The deposit is non-refundable once fabric is cut.
+أزياء الملكة	Queen's Fashion
+أحدث فساتين السهرة والزواج بتصاميم عالمية وخدمة تأجير وبيع.	The latest evening and wedding dresses in international designs, for rent and sale.
+ليوم واحد مع تعديل	One day with alteration
+بيع	Sale
+فستان جاهز بتعديلات مجانية	Ready dress with free alterations
+يتطلب التأجير تأميناً مستردّاً.	Rental requires a refundable security deposit.
+عبدالله الحربي	Abdullah Al-Harbi
+ألف مبروك، الله يتمم لكم على خير	Congratulations, may God complete your joy
+منى السبيعي	Mona Al-Subaie
+مبارك لكم الفرح	Congratulations on your joy
+سلطان الدوسري	Sultan Al-Dosari
+هيفاء القحطاني	Haifa Al-Qahtani
+بالرفاء والبنين	May your union be blessed with harmony and children
+ناصر العتيبي	Nasser Al-Otaibi
+أعتذر لظرف سفر، مبارك لكم	Apologies, I am travelling; congratulations
+ريم الشمري	Reem Al-Shammari
+فهد المطيري	Fahad Al-Mutairi
+لطيفة الزهراني	Latifa Al-Zahrani
+بندر الغامدي	Bandar Al-Ghamdi
+الله يسعدكم	May God make you happy
+أمل العنزي	Amal Al-Anazi
+تركي السهلي	Turki Al-Sahli
+جواهر البقمي	Jawaher Al-Baqami
+تهانينا القلبية	Heartfelt congratulations
+الأسعار قبل ضريبة القيمة المضافة	Prices exclude VAT
+خالد المسوّق (تجريبي)	Khalid the marketer (demo)
+سارة العتيبي (تجريبي)	Sara Al-Otaibi (demo)
+محمد القحطاني (تجريبي)	Mohammed Al-Qahtani (demo)
+نوف الشمري (تجريبي)	Nouf Al-Shammari (demo)
+ريم الدوسري (تجريبي)	Reem Al-Dosari (demo)
+زفاف فيصل ونورة	Faisal & Noura's wedding
+فيصل ونورة	Faisal & Noura
+قاعة الفلل – الرياض	Al-Filal Hall – Riyadh
+يسعدنا حضوركم حفل زفافنا، ولكم جزيل الشكر والتقدير.	We are delighted by your presence at our wedding, with our sincere thanks.
+دخول جزئي	Partial entry
+محاولة تكرار بعد اكتمال الدخول	Repeat attempt after full entry
+باركود غير صالح	Invalid QR code
+حفل تخرّج ريما	Reema's graduation party
+عائلة العتيبي	The Al-Otaibi family
+استراحة الندى – الرياض	Al-Nada Resthouse – Riyadh
+ندعوكم لمشاركتنا فرحة التخرّج.	We invite you to share our graduation joy.
+أم خالد	Umm Khalid
+أبو سعود	Abu Saud
+خالتي مها	Aunt Maha
+عمي راشد	Uncle Rashid
+صديقة ريما	Reema's friend
+زفاف أحمد وليلى	Ahmed & Layla's wedding
+أحمد وليلى	Ahmed & Layla
+قصر الياسمين – جدة	Jasmine Palace – Jeddah
+بكل الحب ندعوكم لحضور حفل زفافنا.	With all our love we invite you to our wedding.
+محمد بن عبدالله القحطاني	Mohammed bin Abdullah Al-Qahtani
+حفل خطوبة نوف	Nouf's engagement party
+نوف وعبدالرحمن	Nouf & Abdulrahman
+فندق الواحة – الخبر	Oasis Hotel – Khobar
+تتشرف عائلة الشمري بدعوتكم لحفل الخطوبة.	The Al-Shammari family is honoured to invite you to the engagement party.
+زفاف عبدالعزيز وهند	Abdulaziz & Hind's wedding
+عبدالعزيز وهند	Abdulaziz & Hind
+قاعة اللؤلؤة – الدمام	Pearl Hall – Dammam
+نسعد بحضوركم ليلة العمر.	We are happy to have you on the night of a lifetime.
+كيف تُرسل الدعوات؟	How are invitations sent?
+تختار التصميم وتضيف المدعوين، ثم تعتمد التصميم وقائمة المدعوين وتفوّض الإرسال. تُرسل الدعوة عبر واتساب، مع إمكانية الإرسال برسالة نصية أو بريد، أو مشاركة الرابط يدوياً.	Choose a design and add guests, then approve the design and guest list and authorize sending. The invitation goes out on WhatsApp, with the option of SMS, email or sharing the link manually.
+هل يمكنني تعديل تصميم الدعوة؟	Can I edit the invitation design?
+نعم. تختار قالباً وتعدّل النصوص والألوان، ويراجعه فريق التصميم، ثم تعتمده بنفسك. لا يُرسل أي شيء قبل اعتمادك.	Yes. Choose a template and edit texts and colours; our design team reviews it, then you approve it yourself. Nothing is sent before your approval.
+كيف أعرف أن الدعوة وصلت؟	How do I know the invitation arrived?
+تعرض لوحة الإرسال حالة كل مدعو: أُرسلت، سُلّمت، فُتحت، أو فشلت مع السبب. الرسائل التي تشاركها يدوياً لا تُحتسب «مُسلّمة» لأن التسليم لا يمكن إثباته.	The sending dashboard shows each invitee's status: sent, delivered, opened, or failed with the reason. Messages you share manually are not counted as delivered because delivery cannot be proven.
+هل يمكن تذكير من لم يردّ؟	Can I remind those who have not replied?
+نعم. ترسل تذكيراً بضغطة واحدة لمن لم يردّ ولم يحضر، أو تفعّل تذكيراً تلقائياً قبل مهلة الرد بعدد ساعات تحدده. الحد الأقصى ثلاثة تذكيرات لكل مدعو، ولا يُرسل تذكير بعد انتهاء المهلة.	Yes. Send a reminder with one tap to those who have neither replied nor attended, or enable an automatic reminder a set number of hours before the reply deadline. Maximum three reminders per invitee, none after the deadline.
+كيف يعمل الباركود وماسح البوابة؟	How do the QR code and gate scanner work?
+يصل كل ضيف ببطاقة دخول خاصة به. تمسحها عند البوابة من أي جوال بلا تطبيق، ولا تقبل البطاقة الدخول مرتين إلا إذا سمحت بذلك.	Each guest receives a personal entry card. Scan it at the gate from any phone with no app; the card does not admit twice unless you allow it.
+كم مرافقاً يمكن إضافته لكل ضيف؟	How many companions can be added per guest?
+تحدد أنت الحد الأقصى للمرافقين لكل ضيف حتى 10، ويحدد الضيف عدد من سيرافقه عند الرد. تُحتسب الباقة بعدد الدعوات وليس بعدد الحضور.	You set the companion limit per guest, up to 10, and the guest states how many will come when replying. Packages are priced by number of invitations, not attendees.
+ما الحد الأدنى لعدد الدعوات وكيف أدفع؟	What is the minimum number of invitations and how do I pay?
+الحد الأدنى {} دعوة. تظهر التكلفة النهائية في الحاسبة قبل الطلب، ويتم الدفع بالتحويل البنكي أو بالدفع الإلكتروني حسب المتاح عند إتمام الطلب.	The minimum is {} invitations. The final cost appears in the calculator before ordering; pay by bank transfer or online payment, as available at checkout.
+الأسئلة الشائعة	Frequently asked questions
+نوفمبر ٢٠٢٦	November 2026
+الشروط والأحكام	Terms and conditions
+تنظّم هذه الشروط استخدامك لمنصة «{B}» (المنصة)، وتشمل تصميم الدعوات الإلكترونية وإرسالها وإدارة الضيوف والحضور ودليل الشركاء. باستخدامك المنصة أو إنشاء حساب أو إتمام طلب، فإنك تقرّ بأنك قرأت هذه الشروط ووافقت عليها.	These terms govern your use of the “{B}” platform (the Platform), including e-invitation design and sending, guest and attendance management, and the partner directory. By using the Platform, creating an account or completing an order, you acknowledge that you have read and accepted these terms.
+١. التعريفات	1. Definitions
+المنصة: الموقع وما يرتبط به من أدوات وخدمات.	Platform: the website and its related tools and services.
+المضيف أو العميل: كل من ينشئ مناسبة أو فعالية ويرسل دعوات عبر المنصة.	Host or customer: anyone who creates an occasion or event and sends invitations through the Platform.
+الضيف: المدعو الذي تصله الدعوة.	Guest: the invitee who receives the invitation.
+الشريك: مقدّم خدمة معتمد يعرض خدماته في دليل الشركاء.	Partner: an approved service provider listing services in the partner directory.
+٢. الحساب والدخول	2. Account and sign-in
+يتم الدخول برمز تحقق يُرسل إلى رقم جوالك (واتساب) أو بريدك الإلكتروني. أنت مسؤول عن سرية الرمز وعن كل نشاط يتم عبر حسابك، ويجب أن تكون بياناتك صحيحة ومحدّثة.	You sign in with a verification code sent to your mobile (WhatsApp) or email. You are responsible for keeping the code secret and for all activity on your account, and your details must be correct and up to date.
+يحق لنا إيقاف الحساب أو تقييده عند الاشتباه بإساءة الاستخدام أو مخالفة هذه الشروط.	We may suspend or restrict an account on suspected misuse or breach of these terms.
+٣. الخدمات والباقات	3. Services and packages
+نقدّم باقات لإرسال الدعوات (واتساب، باركود دخول، تأكيد حضور، ماسح بوابة) تُسعَّر بحسب عدد الدعوات ونوع الباقة المعلن في الموقع وقت الطلب. الأسعار والمزايا المعروضة لحظة تأكيد الطلب هي المعتمدة لذلك الطلب.	We offer invitation packages (WhatsApp, entry QR code, RSVP, gate scanner) priced by the number of invitations and package type published on the site at the time of ordering. Prices and features shown when the order is confirmed apply to that order.
+قد نعدّل الباقات والأسعار مستقبلاً، ولا يؤثر ذلك على الطلبات المؤكدة سابقاً.	We may change packages and prices in future; previously confirmed orders are not affected.
+٤. تصميم الدعوة واعتمادها	4. Invitation design and approval
+تُرسل الدعوة إلى الضيوف بعد اعتمادك للتصميم. بعد الاعتماد يُحفظ التصميم كما وافقت عليه ولا يُعدَّل، وأي تغيير لاحق يتطلب نسخة جديدة واعتماداً جديداً.	The invitation is sent to guests after you approve the design. After approval the design is stored as you accepted it and is not edited; any later change requires a new version and a new approval.
+أنت المسؤول عن صحة بيانات الدعوة (الأسماء، التاريخ، المكان، الروابط) وعن مراجعتها قبل الاعتماد.	You are responsible for the accuracy of the invitation details (names, date, venue, links) and for reviewing them before approval.
+٥. الاستخدام المقبول	5. Acceptable use
+إرسال الدعوات إلى أشخاص تعرفهم ولمناسبات مشروعة فقط.	Send invitations only to people you know and for lawful occasions.
+عدم إرسال رسائل مزعجة أو دعائية غير مرغوبة أو محتوى مخالف للأنظمة أو الآداب العامة.	Do not send spam, unwanted advertising, or content that violates laws or public morals.
+عدم رفع أرقام أو بيانات أشخاص دون علمهم، وعدم انتحال صفة أي جهة أو شخص.	Do not upload other people's numbers or data without their knowledge, and do not impersonate any entity or person.
+عدم محاولة اختراق المنصة أو تعطيلها أو إساءة استخدام روابطها.	Do not attempt to breach or disrupt the Platform or misuse its links.
+٦. الدفع	6. Payment
+تتم المدفوعات بالريال السعودي عبر وسائل الدفع المتاحة وقت الطلب (بطاقات / مدى / Apple Pay أو التحويل البنكي). لا تُفعَّل الباقة إلا بعد تأكيد استلام المبلغ. وفي حال التحويل البنكي يتم التفعيل بعد مراجعة الحوالة.	Payments are made in Saudi riyals using the methods available at ordering (cards / mada / Apple Pay or bank transfer). The package is activated only after receipt is confirmed. For bank transfers, activation follows review of the transfer.
+تخضع الأسعار للضريبة المقررة نظاماً إن انطبقت، وتُوضَّح عند الدفع.	Prices are subject to statutory tax where applicable, shown at payment.
+٧. الإرسال عبر واتساب والخدمات الخارجية	7. WhatsApp sending and external services
+يعتمد الإرسال على خدمات مزوّدين خارجيين (مثل واتساب والرسائل النصية والبريد). نبذل العناية المعقولة لإيصال الدعوات، لكننا لا نضمن وصول كل رسالة أو توقيت وصولها لأسباب خارجة عن إرادتنا مثل سياسات المزوّد أو حالة رقم المستلم.	Sending relies on third-party providers (such as WhatsApp, SMS and email). We take reasonable care to deliver invitations but cannot guarantee that every message arrives, or when, for reasons beyond our control such as provider policies or the recipient's number status.
+٨. دليل الشركاء	8. Partner directory
+يعرض الدليل خدمات شركاء مستقلين. الاتفاق على الخدمة والسعر والتنفيذ يتم بينك وبين الشريك، وتقتصر مسؤوليتنا على إتاحة المنصة وتنظيم الطلب، ولا نتحمل مسؤولية جودة الخدمة التي ينفذها الشريك. نراجع الشركاء قبل ظهورهم في الدليل دون أن يشكل ذلك ضماناً لعملهم.	The directory lists services of independent partners. Service, price and delivery are agreed between you and the partner; our responsibility is limited to providing the Platform and organizing the request, and we are not liable for the quality of the partner's service. We review partners before listing them, which is not a guarantee of their work.
+٩. الملكية الفكرية	9. Intellectual property
+المنصة وشعارها وقوالب التصميم وبرمجياتها مملوكة لنا أو مرخّصة لنا، ويُمنع نسخها أو إعادة بيعها. تبقى لك ملكية المحتوى الذي ترفعه (نصوص، أسماء، صور)، وتمنحنا ترخيصاً محدوداً لاستخدامه لغرض تقديم الخدمة لك فقط.	The Platform, its logo, design templates and software are owned by or licensed to us and may not be copied or resold. You keep ownership of content you upload (texts, names, images) and grant us a limited licence to use it solely to provide the service to you.
+١٠. حدود المسؤولية	10. Limitation of liability
+تُقدَّم الخدمة بحسب المتاح. لا نتحمل المسؤولية عن أضرار غير مباشرة أو تبعية، ولا عن أخطاء ناتجة عن بيانات أدخلها المستخدم، ولا عن انقطاع الخدمة لأسباب خارجة عن إرادتنا. وفي كل الأحوال لا تتجاوز مسؤوليتنا قيمة المبلغ الذي دفعته عن الطلب محل النزاع.	The service is provided as available. We are not liable for indirect or consequential damages, errors from user-entered data, or outages beyond our control. In all cases our liability does not exceed the amount you paid for the disputed order.
+١١. إنهاء الخدمة	11. Termination
+يمكنك التوقف عن استخدام المنصة وطلب حذف حسابك في أي وقت. ويحق لنا إنهاء الخدمة أو تعليقها عند مخالفة الشروط، مع مراعاة سياسة الاسترجاع في الحالات التي يثبت فيها عدم استخدام الخدمة.	You may stop using the Platform and request account deletion at any time. We may end or suspend service for breach of the terms, respecting the refund policy where the service was demonstrably unused.
+١٢. التعديلات والنظام الحاكم	12. Changes and governing law
+قد نحدّث هذه الشروط من وقت لآخر، ويُعدّ استمرارك في الاستخدام بعد نشر التعديل موافقة عليه. تخضع هذه الشروط لأنظمة المملكة العربية السعودية، وتختص الجهات المختصة فيها بالنظر في أي نزاع، بعد محاولة الحل الودي أولاً.	We may update these terms; continued use after publication means acceptance. These terms are governed by the laws of the Kingdom of Saudi Arabia, whose competent authorities hear any dispute after an attempt at amicable resolution.
+١٣. التواصل	13. Contact
+لأي استفسار عن هذه الشروط تواصل معنا عبر وسائل التواصل المعلنة في الموقع.	For any question about these terms, contact us through the channels published on the site.
+سياسة الخصوصية	Privacy policy
+نحترم خصوصيتك وخصوصية ضيوفك. توضح هذه السياسة أي بيانات نجمعها وكيف نستخدمها ونحميها، وفق ما يقتضيه نظام حماية البيانات الشخصية في المملكة العربية السعودية.	We respect your privacy and your guests' privacy. This policy explains what data we collect and how we use and protect it, as required by the Saudi Personal Data Protection Law.
+١. البيانات التي نجمعها	1. Data we collect
+بيانات الحساب: الاسم ورقم الجوال و/أو البريد الإلكتروني. عند الدخول بحساب Google نستلم اسمك وبريدك الإلكتروني فقط.	Account data: name, mobile number and/or email. When you sign in with Google we receive only your name and email.
+بيانات المناسبة: اسمها وتاريخها ومكانها ورابط الموقع ونص الدعوة وتفاصيلها.	Occasion data: name, date, venue, location link, invitation text and details.
+بيانات الضيوف التي تدخلها: الأسماء وأرقام الجوال وعدد المرافقين وردود الحضور.	Guest data you enter: names, mobile numbers, companion counts and RSVP replies.
+بيانات الاستخدام الفني: عنوان الشبكة ونوع المتصفح وسجلات التشغيل لأغراض الأمان والدعم.	Technical usage data: network address, browser type and operation logs for security and support.
+بيانات الدفع: نحتفظ بحالة الدفع ومرجع العملية فقط، ولا نخزّن أرقام البطاقات التي تُعالج لدى مزوّد الدفع.	Payment data: we keep only payment status and transaction reference; card numbers are processed by the payment provider and not stored by us.
+٢. كيف نستخدم البيانات	2. How we use data
+تقديم الخدمة: تصميم الدعوات وإرسالها وتأكيد الحضور وتسجيل الدخول عند البوابة.	Providing the service: designing and sending invitations, RSVP and recording entry at the gate.
+التحقق من هويتك عبر رمز يُرسل إلى جوالك.	Verifying your identity with a code sent to your mobile.
+إرسال إشعارات تخص طلباتك ومناسباتك.	Sending notifications about your orders and occasions.
+الأمان ومنع إساءة الاستخدام وتحسين جودة المنصة.	Security, preventing misuse and improving the Platform.
+٣. بيانات الضيوف	3. Guest data
+أنت المسؤول عن حصولك على حق مراسلة ضيوفك. نستخدم بياناتهم لغرض الدعوة والحضور فقط، ولا نستخدمها للتسويق ولا نبيعها ولا نؤجّرها لأي جهة. يمكن لأي ضيف طلب التوقف عن استلام الرسائل، ونحترم ذلك فوراً.	You are responsible for having the right to message your guests. We use their data only for invitation and attendance, never for marketing, and never sell or rent it. Any guest may ask to stop receiving messages and we honour that immediately.
+٤. مشاركة البيانات	4. Data sharing
+لا نشارك بياناتك إلا مع: مزوّدي الخدمات الذين يلزمون لتشغيل المنصة (الإرسال، الدفع، الاستضافة) ضمن حدود الحاجة، أو الشريك الذي تختار طلب خدمته من الدليل، أو الجهات الرسمية عند وجود إلزام نظامي.	We share your data only with: service providers needed to run the Platform (sending, payment, hosting) as necessary, the partner whose service you request from the directory, or official authorities where legally required.
+٥. مدة الاحتفاظ	5. Retention
+نحتفظ ببيانات المناسبة والضيوف طوال استخدامك للخدمة وللمدة اللازمة نظاماً أو لحل النزاعات، ثم تُحذف أو تُجهَّل هويتها. يمكنك طلب حذفها قبل ذلك.	We keep occasion and guest data while you use the service and for the period required by law or to resolve disputes, then delete or anonymize it. You may request deletion earlier.
+٦. حماية البيانات	6. Data protection
+نطبّق إجراءات تقنية وتنظيمية معقولة تشمل التشفير أثناء النقل، وتقييد الصلاحيات، وتسجيل العمليات الحساسة. ومع ذلك لا توجد وسيلة نقل أو تخزين آمنة بالكامل، ونلتزم بإبلاغك عند وقوع حادث يمس بياناتك بحسب ما يقتضيه النظام.	We apply reasonable technical and organizational measures including encryption in transit, access restriction and logging of sensitive operations. No method is completely secure, and we will notify you of an incident affecting your data as the law requires.
+٧. ملفات تعريف الارتباط والتخزين المحلي	7. Cookies and local storage
+نستخدم ملفات الارتباط والتخزين المحلي في المتصفح للإبقاء على جلسة الدخول وتفضيلاتك (مثل المظهر الفاتح أو الداكن ونوع المناسبة). لا نستخدمها لتتبعك على مواقع أخرى.	We use cookies and browser local storage to keep you signed in and remember preferences (such as light or dark theme, language and occasion type). We do not use them to track you on other sites.
+٨. حقوقك	8. Your rights
+الاطلاع على بياناتك الشخصية وطلب نسخة منها.	Access your personal data and request a copy.
+تصحيح البيانات غير الدقيقة.	Correct inaccurate data.
+طلب حذف بياناتك أو إتلافها.	Request deletion or destruction of your data.
+الاعتراض على معالجة معينة أو سحب موافقتك متى كانت المعالجة قائمة عليها.	Object to certain processing or withdraw consent where processing is based on it.
+لممارسة هذه الحقوق تواصل معنا عبر وسائل التواصل المعلنة في الموقع، وسنرد خلال مدة معقولة.	To exercise these rights, contact us through the channels published on the site and we will respond within a reasonable time.
+٩. الأطفال	9. Children
+المنصة موجهة للبالغين، ولا نجمع عمداً بيانات من هم دون السن النظامية.	The Platform is for adults, and we do not knowingly collect data of minors.
+١٠. التعديلات	10. Changes
+قد نحدّث هذه السياسة، وننشر تاريخ آخر تحديث أعلاها. في حال كان التعديل جوهرياً سننبهك داخل المنصة.	We may update this policy and publish the last update date above. If the change is material we will alert you within the Platform.
+سياسة الاسترجاع	Refund policy
+نريدك راضياً عن الخدمة. توضح هذه السياسة متى يمكنك استرجاع المبلغ وكيف يتم ذلك.	We want you to be satisfied. This policy explains when and how you can get a refund.
+١. الحالات المؤهلة للاسترجاع الكامل	1. Eligible for a full refund
+طلب الاسترجاع قبل إرسال أي دعوة من المناسبة، ما لم تكن قد بدأت خدمة تصميم خاصة بطلبك.	A refund requested before any invitation of the occasion is sent, unless a custom design service for your order has started.
+خطأ تقني من جهتنا منع تفعيل الباقة أو إرسال الدعوات ولم نتمكن من إصلاحه خلال مدة معقولة.	A technical error on our side that prevented activating the package or sending invitations and that we could not fix in reasonable time.
+خصم المبلغ أكثر من مرة عن الطلب نفسه.	Being charged more than once for the same order.
+٢. الاسترجاع الجزئي	2. Partial refund
+بعد البدء بالإرسال لا يُسترجع المبلغ المقابل للدعوات التي أُرسلت فعلاً، ويمكن استرجاع قيمة الدعوات المتبقية غير المستخدمة، مع خصم أي رسوم مزوّد دفع غير قابلة للاسترداد إن وُجدت.	Once sending starts, the amount for invitations actually sent is not refunded; unused invitations can be refunded, less any non-refundable payment provider fees.
+٣. الحالات غير المؤهلة	3. Not eligible
+الدعوات التي أُرسلت وانتهت المناسبة المرتبطة بها.	Invitations that were sent and whose occasion has ended.
+عدم وصول رسالة لأسباب خارجة عن إرادتنا كرقم غير صحيح أو إيقاف المستلم لاستقبال الرسائل.	A message not arriving for reasons beyond our control, such as a wrong number or the recipient blocking messages.
+تغيير الرأي بعد استهلاك الخدمة.	Change of mind after the service is consumed.
+خدمات الشركاء في الدليل؛ فهي تخضع لاتفاقك مع الشريك وشروطه.	Services of directory partners; these follow your agreement with the partner and their terms.
+٤. التصاميم الخاصة	4. Custom designs
+إذا طلبت تصميماً مخصصاً واعتمدته فلا يُسترجع مقابل التصميم. وقبل الاعتماد يمكنك طلب التعديل أو إلغاء الطلب بحسب ما أُنجز منه.	If you request and approve a custom design, the design fee is not refunded. Before approval you may request changes or cancel according to the work done.
+٥. طريقة طلب الاسترجاع	5. How to request a refund
+تواصل معنا عبر وسائل التواصل المعلنة في الموقع مع ذكر رقم الطلب ورقم الجوال المسجل. نراجع الطلب ونرد عليك خلال ٣ أيام عمل.	Contact us through the published channels with your order number and registered mobile. We review and reply within 3 business days.
+٦. مدة وصول المبلغ	6. How long it takes
+عند الموافقة يُرد المبلغ بالوسيلة نفسها التي دفعت بها: البطاقات خلال مدة تتراوح عادةً بين ٥ و١٤ يوم عمل بحسب البنك المُصدر، والتحويل البنكي خلال ٧ أيام عمل إلى الحساب الذي حوّلت منه.	Approved refunds go back to the same payment method: cards usually within 5 to 14 business days depending on the issuing bank, and bank transfers within 7 business days to the sending account.
+٧. إلغاء الاعتماد	7. Revoking approval
+إلغاء اعتماد تصميم سبق اعتماده لا يُعد استرجاعاً للمبلغ، ويمكنك بدلاً من ذلك إنشاء نسخة جديدة من التصميم.	Revoking a previously approved design is not a refund; you can create a new version of the design instead.
+آخر تحديث: {}	Last updated: {}
+غير مسموح أثناء العرض كعميل	Not allowed while viewing as a customer
+غادر الضيف ولا يُسمح بإعادة الدخول	The guest left and re-entry is not allowed
+إعادة دخول	Re-entry
+تمت إعادة الدخول	Re-entry recorded
+تم استخدام البطاقة مسبقاً	The card has already been used
+وصول متأخر بعد انتهاء المهلة	Late arrival after the deadline
+تم الدخول	Entry recorded
+بطاقة غير صالحة لهذه المناسبة	This card is not valid for this occasion
+تسجيل الخروج غير مفعّل لهذه المناسبة	Check-out is not enabled for this occasion
+تسجيل الخروج متاح للدعوات المرسلة عبر المنصة فقط	Check-out is available only for invitations sent through the Platform
+سُجّل خروجه مسبقاً	Already checked out
+الضيف لم يدخل بعد	The guest has not entered yet
+تم تسجيل الخروج	Check-out recorded
+اكتب سبب الإدخال اليدوي	Write the reason for manual entry
+غير موجود	Not found
+هذه الحالة تحتاج إلى مشرف البوابة أو الإدارة	This case needs the gate supervisor or management
+مقترح جديد	New suggestion
+استفسار جديد	New inquiry
+اكتب اسمك	Enter your name
+اكتب رقم جوال أو بريداً إلكترونياً صحيحاً	Enter a valid mobile number or email
+اكتب رسالتك	Write your message
+أرسلت عدة رسائل، حاول مرة أخرى بعد ساعة	You have sent several messages, try again in an hour
+تفويض الإرسال لم يعد ساريًا	The sending authorization is no longer valid
+هذه الدعوة ليست جاهزة للمشاركة	This invitation is not ready to be shared
+بتاريخ	on
+{}، تذكير بدعوتك إلى {}{}. نأمل تأكيد حضورك: {}	{}, a reminder of your invitation to {}{}. We hope you confirm your attendance: {}
+{}، تمت دعوتك إلى {}{}. تفاصيل الدعوة: {}	{}, you are invited to {}{}. Invitation details: {}
+تذكير بدعوتك إلى	Reminder of your invitation to
+تمت دعوتك إلى	You are invited to
+تأكيد الحضور	RSVP
+عرض الدعوة والرد عليها	View the invitation and reply
+تذكير	Reminder
+دعوة	Invitation
+غير مصرح لك بهذا الإجراء	You are not allowed to do this
+اكتب السبب	Write the reason
+أكمل الدفع لتفعيل المناسبة	Complete the payment to activate the occasion
+لا يوجد مستلمون مؤهلون للإرسال	No eligible recipients to send to
+تقديري — رسائل SMS الاحتياطية تُرسل فقط لمن تفشل رسالة واتساب له، فالتكلفة الفعلية قد تكون أقل	Estimate — backup SMS messages are sent only to those whose WhatsApp message fails, so the actual cost may be lower
+تقديري — يُحسب على الرسائل المؤهلة للإرسال	Estimate — based on messages eligible for sending
+اعتمد تصميم الدعوة أولاً	Approve the invitation design first
+اعتمد قائمة المدعوين أولاً	Approve the guest list first
+تغيّرت القائمة بعد اعتمادها — اعتمدها من جديد	The list changed after approval — approve it again
+اختر قناة إرسال واحدة على الأقل	Choose at least one sending channel
+اختر موعداً صالحاً في المستقبل	Choose a valid future time
+لا يوجد تصميم معتمد ساري	There is no valid approved design
+تغيّر التصميم المعتمد بعد مراجعتك — أعد المراجعة	The approved design changed after your review — review again
+تغيّرت قائمة المدعوين بعد اعتمادها — اعتمدها من جديد	The guest list changed after approval — approve it again
+لا يوجد مستلمون مؤهلون للإرسال (قد تكون الدعوات أُرسلت مسبقاً أو تنقص وسائل التواصل)	No eligible recipients (invitations may already be sent, or contact details are missing)
+اكتب ما يجب تعديله	Write what needs changing
+اكتب سبب الإلغاء	Write the cancellation reason
+تم إلغاء اعتماد التصميم	The design approval was revoked
+أُوقف تفويض الإرسال: {}	Sending authorization stopped: {}
+بلغت الحد الأقصى للضيوف	Guest limit reached
+بيانات غير صالحة	Invalid data
+مكرر	Duplicate
+لبعض الضيوف دعوات قيد الإرسال	Some guests have invitations being sent
+تغيّرت القائمة بعد مراجعتها	The list changed after your review
+أضف ضيوفاً أولاً	Add guests first
+ملف غير صالح	Invalid file
+الملف كبير جداً	The file is too large
+الملف ليس ملف Excel صالحاً	The file is not a valid Excel file
+ملف Excel غير صالح	Invalid Excel file
+ملف Excel تالف	Corrupt Excel file
+ملف Excel كبير أو تالف	Excel file is large or corrupt
+ملف Excel غير مدعوم	Unsupported Excel file
+ملف Excel كبير جداً	Excel file is too large
+لا توجد ورقة بيانات في الملف	No data sheet in the file
+الاسم مطلوب	Name is required
+رقم الجوال غير صالح	Invalid mobile number
+البريد الإلكتروني غير صالح	Invalid email
+لا توجد وسيلة تواصل (جوال أو بريد)	No contact method (mobile or email)
+خُفّض عدد المرافقين إلى الحد الأقصى ({})	Companions reduced to the maximum ({})
+بلغت الحد الأقصى للضيوف ({})	Guest limit reached ({})
+هذا الجوال/البريد مسجّل مسبقاً للضيف «{}»	This mobile/email is already registered for the guest “{}”
+اختر ضيفاً واحداً على الأقل	Select at least one guest
+لبعض الضيوف دعوات قيد الإرسال — ألغِ التفويض أولاً	Some guests have invitations being sent — cancel the authorization first
+إجراء غير معروف	Unknown action
+اسم المجموعة مطلوب	Group name is required
+يوجد مجموعة بنفس الاسم	A group with this name exists
+الملف فارغ أو كبير جداً (الحد 900 كيلوبايت)	The file is empty or too large (limit 900 KB)
+لم يصل ملف	No file received
+لا توجد صفوف في الملف	The file has no rows
+الحد الأقصى {} صف	Maximum {} rows
+لا توجد صفوف للاستيراد	No rows to import
+أضف ضيوفاً قبل اعتماد القائمة	Add guests before approving the list
+{} ضيف ببيانات غير صالحة — صحّحها أو احذفها أولاً	{} guests have invalid data — fix or delete them first
+تغيّرت القائمة بعد أن راجعتها — أعد المراجعة ثم اعتمدها	The list changed after you reviewed it — review and approve again
+تعذّر إيصال الدعوة إلى {} من المدعوين — راجع حالة التسليم وأعد الإرسال بوسيلة أخرى	Could not deliver the invitation to {} invitees — check delivery status and resend another way
+أُرسل تذكير تلقائي إلى {} من المدعوين الذين لم يردّوا	An automatic reminder was sent to {} invitees who had not replied
+تصميم دعوة «{}» ينتظر اعتمادك	The invitation design for “{}” awaits your approval
+{} مدعو لم تصلهم الدعوة في «{}»	{} invitees did not receive the invitation for “{}”
+ينتهي الرد على «{}» قريباً وما زال {} بلا رد	Replies for “{}” close soon and {} have not replied
+{} مهمة فشلت نهائياً وتحتاج مراجعة	{} jobs failed permanently and need review
+{} حدث لم يُعالج	{} unprocessed events
+تأخر معالجة الأحداث {} ثانية — تأكد من عمل المجدول	Event processing delayed {} seconds — check the scheduler is running
+مهام مستحقة منذ {} ثانية	Jobs due for {} seconds
+رسائل في الانتظار منذ {} دقيقة — تحقق من إعداد المزوّد	Messages waiting for {} minutes — check the provider setup
+نسبة الإخفاق خلال 7 أيام {}%	Failure rate over 7 days: {}%
+عنوان المناسبة	Occasion title
+التاريخ	Date
+المكان	Venue
+{} مطلوب	{} is required
+لم تُكتب الجهة المنظمة	The organizing body is missing
+لم يُكتب وقت الفعالية	The event time is missing
+لم تُكتب أسماء أصحاب الدعوة	The hosts' names are missing
+لا يوجد رابط خريطة للموقع	No map link for the venue
+لا توجد رسالة ترحيب	No welcome message
+هذا الإجراء غير متاح في الحالة الحالية	This action is not available in the current state
+تم تعديل التصميم من جهة أخرى، أعد التحميل ثم حاول مجدداً	The design was changed elsewhere; reload and try again
+هذه النسخة لا يمكن تعديلها، أنشئ نسخة جديدة	This version cannot be edited; create a new one
+اكتب السبب أو الملاحظات	Write the reason or notes
+تم تنفيذ هذا الإجراء مسبقاً	This action was already performed
+أكمل الحقول المطلوبة أولاً	Complete the required fields first
+توجد نسخة مفتوحة قيد العمل بالفعل	An open version is already in progress
+لا يمكن إنشاء نسخة جديدة قبل انتهاء هذه النسخة	A new version cannot be created before this one is finished
+قرار غير معروف	Unknown decision
+تم تنفيذ طلب مختلف بنفس المعرّف	A different request was executed with the same identifier
+تغيّر التصميم بعد عرضه عليك، راجع النسخة الحالية ثم اعتمدها	The design changed after it was shown to you; review the current version, then approve
+يجب تسجيل الدخول لاعتماد التصميم	You must sign in to approve the design
+الاسم والرمز مطلوبان	Name and code are required
+الرمز مستخدم مسبقاً	The code is already used
+بمشاركة	with
+بسم الله الرحمن الرحيم	In the name of God, the Most Gracious, the Most Merciful
+الزي:	Dress code:
+للاستفسار:	Inquiries:
+اسم المناسبة	Occasion name
+أسماء أصحاب الدعوة	Hosts' names
+الخميس ١٢ رجب	Thursday, 12 Rajab
+٨:٠٠ مساءً	8:00 PM
+قاعة الاحتفالات	Celebration hall
+يسعدنا حضوركم ومشاركتنا الفرحة	We are delighted by your presence and sharing our joy
+اسم الفعالية	Event name
+الجهة المنظمة	Organizer
+شعار الفعالية أو محورها	Event slogan or theme
+المتحدثون والضيوف الرئيسيون	Speakers and keynote guests
+التسجيل والاستقبال؛ الجلسة الافتتاحية؛ الجلسات الحوارية	Registration and reception; opening session; panel sessions
+الأحد ١٥ رجب	Sunday, 15 Rajab
+٩:٠٠ ص – ٤:٠٠ م	9:00 AM – 4:00 PM
+مركز المؤتمرات	Conference centre
+الدخول بالباركود الشخصي	Entry with your personal QR code
+هذا القالب لا يناسب نوع مناسبتك، اختر من قوالب نوعها	This template does not suit your occasion type; choose a template of its type
+تصميم دعوة «{}» (النسخة {}) بانتظار اعتمادك	The invitation design for “{}” (version {}) awaits your approval
+أُلغي اعتماد النسخة {}: {}	Approval of version {} was revoked: {}
+هذا الانتقال غير مسموح من الحالة الحالية	This transition is not allowed from the current state
+غير مسموح لك بهذا الإجراء	You are not allowed to do this
+تغيّر الطلب للتو، أعد المحاولة	The order just changed, try again
+الحالة كما هي	The status is unchanged
+قواعد غير صالحة	Invalid rules
+الطلب غير موجود	Order not found
+اكتب اسم العميل ورقم جوال صحيح	Enter the customer name and a valid mobile number
+اكتب سبب هذا الإجراء (مثل: أكّد العميل عبر واتساب)	Write the reason for this action (e.g. customer confirmed on WhatsApp)
+مسؤول غير صالح	Invalid assignee
+لا أحد	No one
+أُسند الطلب إلى {}	Order assigned to {}
+لا يمكن إضافة بنود لطلب مغلق	Items cannot be added to a closed order
+اكتب وصف البند وسعره	Write the item description and price
+أُضيف بند: {} ({} ر.س)	Item added: {} (SAR {})
+إضافة بند بعد تأكيد الطلب	Adding an item after order confirmation
+المهمة غير موجودة	Task not found
+أُنجزت المهمة: {}	Task done: {}
+اكتب عنوان المهمة	Write the task title
+مهمة جديدة: {}	New task: {}
+البند غير موجود	Item not found
+لم يُسلَّم هذا البند بعد	This item has not been delivered yet
+اجتاز فحص الجودة عند قبول العميل	Passed quality check on customer acceptance
+قبِل العميل الخدمة	The customer accepted the service
+لا يوجد طلب بهذه البيانات	No order matches these details
+لا يوجد نشاط مرتبط بحسابك	No business is linked to your account
+حالة غير مسموحة للمورّد	Status not allowed for the supplier
+أعاد العميل محاولة الدفع	The customer retried payment
+أُلغي الطلب من الإدارة	Order cancelled by management
+اعتماد من الإدارة	Approved by management
+إلغاء من الإدارة	Cancelled by management
+لا يمكن إغلاق الحجز قبل قبول جميع البنود واكتمال التسوية المالية	The booking cannot be closed before all items are accepted and financial settlement is complete
+باقة	Package
+حجز مؤكد سابقاً من الإدارة	Booking previously confirmed by management
+تنبيه تأخر	Delay alert
+تصعيد للمشرف	Escalated to supervisor
+تصعيد لمدير العمليات	Escalated to operations manager
+تجاوز مهلة المرحلة (SLA)	Stage deadline (SLA) exceeded
+— الإجراء المطلوب:	— Required action:
+{}: «{}» تجاوزت مهلتها{}	{}: “{}” exceeded its deadline{}
+{}: {} متأخر في «{}»	{}: {} late on “{}”
+{}: «{}» — «{}» تجاوزت مهلتها	{}: “{}” — “{}” exceeded its deadline
+{}: «{}» متأخر	{}: “{}” is late
+مهمة متأخرة: {}	Overdue task: {}
+سلة مهجورة لم تكتمل بعد التذكيرات	Abandoned cart not completed after reminders
+انتهت مهلة الدفع	Payment window expired
+لا يوجد رقم للمستلم	No number for the recipient
+قناة الرسائل النصية غير مفعّلة	The SMS channel is not enabled
+قالب واتساب لتحديثات الطلبات غير مضبوط	The WhatsApp order-update template is not set
+لا يوجد عنوان بريد للمستلم	No email address for the recipient
+الطلب موقوف مؤقتاً	The order is temporarily on hold
+تحصيل الرصيد المتبقي ({} ر.س)	Collect the remaining balance (SAR {})
+استرجاع المبلغ المستحق للعميل ({} ر.س)	Refund the amount due to the customer (SAR {})
+استرجاع {} ر.س للعميل	Refund SAR {} to the customer
+إسناد تلقائي بعد تأكيد الطلب	Auto-assigned after order confirmation
+لا يمكن تنفيذ البند قبل تأكيد الطلب واستلام الدفعة المطلوبة	The item cannot start before the order is confirmed and the required payment received
+الطلب مغلق	The order is closed
+هذا البند غير مسند إليك	This item is not assigned to you
+بدأ تنفيذ أول بند	First item started
+أُلغيت جميع البنود	All items cancelled
+اكتملت جميع البنود وقُبلت	All items completed and accepted
+تم التقييم واكتملت التسوية المالية	Rated and financially settled
+اكتملت التسوية المالية	Financial settlement complete
+مزامنة مع مسار التصميم	Synced with the design track
+اعتمد العميل التصميم	The customer approved the design
+رفض العميل التصميم	The customer rejected the design
+أُلغي اعتماد التصميم	Design approval revoked
+طلب العميل تعديلات على التصميم	The customer requested design changes
+مزامنة مع حالة الإرسال	Synced with the sending status
+مرّ موعد المناسبة بلا اعتراض	The occasion date passed without objection
+الموقع	Website
+واتساب	WhatsApp
+بوابة العميل	Customer portal
+لوحة الإدارة	Admin panel
+بدأ الطلب ({})	Order started ({})
+تصميم دعوة «{}»	Invitation design for “{}”
+إرسال {} دعوة	Sending {} invitations
+بيانات الطلب والسعر مؤكدة من نموذج الطلب	Order details and price confirmed from the order form
+تحقق النظام من التوفر والسعر وأكّد العميل الحجز	The system checked availability and price and the customer confirmed the booking
+المبلغ غير صحيح	Wrong amount
+المبلغ أكبر من المتاح للاسترجاع	The amount exceeds what is available to refund
+دفعة مقدّمة	Advance payment
+دفعة	Payment
+استرجاع	Refund
+مؤكدة	Confirmed
+بانتظار المطابقة	Awaiting reconciliation
+فاشلة	Failed
+{} {} ر.س — {}	{} SAR {} — {}
+مطابقة الحوالة ({} ر.س) واعتمادها	Match and approve the transfer (SAR {})
+فشلت عملية الدفع	Payment failed
+وصلت دفعة جديدة	A new payment arrived
+اكتملت الدفعة المطلوبة	The required payment is complete
+تم استرجاع المبلغ المستحق	The amount due was refunded
+الدفعة ليست بانتظار المطابقة	The payment is not awaiting reconciliation
+لا يمكن إلغاء الطلب بعد بدء التنفيذ. افتح نزاعاً أو تواصل مع فريق الدعم.	The order cannot be cancelled after work has started. Open a dispute or contact support.
+التقييم من 1 إلى 5	Rating from 1 to 5
+يمكن التقييم بعد اكتمال تنفيذ الطلب	You can rate after the order is completed
+قيّم العميل الخدمة {}/5{}	The customer rated the service {}/5{}
+متابعة تقييم منخفض ({}/5) مع العميل	Follow up a low rating ({}/5) with the customer
+اكتب سبب الإيقاف المؤقت	Write the reason for the hold
+أُوقف الطلب مؤقتاً — {}	Order put on hold — {}
+استُؤنف الطلب	Order resumed
+اختر تاريخاً صحيحاً في المستقبل	Choose a valid future date
+اكتب سبب إعادة الجدولة	Write the reason for rescheduling
+لا يمكن إعادة جدولة بند منتهٍ	A finished item cannot be rescheduled
+أُعيدت جدولة «{}» إلى {} — {}	“{}” rescheduled to {} — {}
+تمت إعادة جدولة «{}» ضمن الطلب {} إلى {}.	“{}” in order {} was rescheduled to {}.
+المورّد غير موجود	Supplier not found
+أُعيد الإسناد لمورّد جديد	Reassigned to a new supplier
+أُسند «{}» إلى مورّد آخر	“{}” assigned to another supplier
+اكتب النص	Write the text
+مرفق واتساب ({}{})	WhatsApp attachment ({}{})
+الرد على رسالة العميل في واتساب	Reply to the customer's WhatsApp message
+رمز السلة غير صالح	Invalid cart code
+أضاف العميل خدمات إلى السلة	The customer added services to the cart
+بدء الطلب	Order start
+مراجعة الطلب الجديد وتأكيد استلامه	Review the new order and confirm receipt
+جمع المتطلبات	Gathering requirements
+استكمال بيانات الطلب ومتطلباته	Complete the order details and requirements
+التحقق من التوفر والجدوى	Availability and feasibility check
+التحقق من توفر المورّد والموعد	Check supplier and date availability
+التسعير وعرض السعر	Pricing and quotation
+مراجعة عرض السعر وتأكيده	Review and confirm the quotation
+تأكيد العميل	Customer confirmation
+ترتيب الدفع	Arrange payment
+بانتظار الدفع	Awaiting payment
+إتمام الدفع	Complete payment
+تعثّر الدفع	Payment problem
+إعادة محاولة الدفع	Retry payment
+تأكيد الطلب	Order confirmation
+إسناد الطلب للموردين وجدولته	Assign the order to suppliers and schedule it
+قيد التنفيذ	In progress
+متابعة تنفيذ بنود الطلب	Follow up order items
+تقييم رضا العميل	Customer satisfaction rating
+تقييم الخدمة	Rate the service
+مكتمل ومغلق	Completed and closed
+ملغي	Cancelled
+تسوية المبالغ المستحقة للعميل إن وُجدت	Settle any amounts due to the customer
+تم الاسترجاع	Refunded
+نزاع	Dispute
+معالجة النزاع مع العميل	Handle the dispute with the customer
+بانتظار تأكيد الطلب	Awaiting order confirmation
+أُسند للمورّد	Assigned to supplier
+قبول الطلب وتأكيد الجدولة	Accept the order and confirm scheduling
+أكّد المورّد	Supplier confirmed
+بدء التحضير	Start preparation
+قيد التحضير	Preparing
+تنفيذ الخدمة وتسليمها أو إرسالها للمراجعة	Deliver the service or send it for review
+بانتظار المراجعة والاعتماد	Awaiting review and approval
+مراجعة الناتج واعتماده	Review and approve the output
+قيد التعديل	Under revision
+تنفيذ التعديلات المطلوبة	Make the requested changes
+تسليم جزئي	Partial delivery
+استكمال التسليم	Complete delivery
+تم التسليم	Delivered
+فحص الجودة	Quality check
+اجتاز فحص الجودة	Passed quality check
+قبول الخدمة	Service acceptance
+مقبول	Accepted
+المورّد غير متاح	Supplier unavailable
+إعادة إسناد البند لمورّد آخر	Reassign the item to another supplier
+اختيار تصميم الدعوة وتعبئة بياناتها	Choose the invitation design and fill in its details
+إكمال بيانات الدعوة وإرسالها للمراجعة	Complete the invitation details and send for review
+مراجعة التصميم واعتماده	Review and approve the design
+تنفيذ تعديلات العميل على التصميم	Apply the customer's design changes
+تجهيز قائمة الضيوف وتفويض إرسال الدعوات	Prepare the guest list and authorize sending
+إرسال الدعوات ومتابعة حالة التسليم	Send invitations and follow delivery status
+مراجعة نتائج الإرسال	Review sending results
+متابعة الردود والحضور حتى يوم المناسبة	Follow replies and attendance until the occasion day
+تم استلام طلبك رقم {ref} وبدأنا متابعته.	We received your order {ref} and started following it.
+طلبك رقم {ref} لم يكتمل بعد، يمكنك إكماله متى شئت.	Your order {ref} is not complete yet; you can finish it anytime.
+عرض السعر للطلب {ref} جاهز للمراجعة والتأكيد.	The quotation for order {ref} is ready to review and confirm.
+طلبك {ref} بانتظار الدفع لتأكيده.	Your order {ref} awaits payment to be confirmed.
+تعذّرت عملية الدفع للطلب {ref}، يمكنك إعادة المحاولة.	Payment for order {ref} failed; you can try again.
+استلمنا دفعتك للطلب {ref}. شكراً لك.	We received your payment for order {ref}. Thank you.
+تم تأكيد طلبك {ref} وبدأ التنفيذ.	Your order {ref} is confirmed and work has started.
+بند جديد مسند إليك ضمن الطلب {ref}: {item}.	A new item is assigned to you in order {ref}: {item}.
+المورّد غير متاح للبند «{item}» في الطلب {ref}، سنعيد إسناده.	The supplier is unavailable for “{item}” in order {ref}; we will reassign it.
+الطلب {ref} بانتظار اعتمادك.	Order {ref} awaits your approval.
+اقتربت مهلة المرحلة «{stage}» للطلب {ref}.	The deadline for stage “{stage}” of order {ref} is near.
+تأخّر الطلب {ref} في مرحلة «{stage}».	Order {ref} is late at stage “{stage}”.
+تصعيد: الطلب {ref} متأخر في مرحلة «{stage}» ولم يُعالج.	Escalation: order {ref} is late at stage “{stage}” and unresolved.
+تم تسليم «{item}» ضمن الطلب {ref}.	“{item}” in order {ref} was delivered.
+كيف كانت تجربتك مع الطلب {ref}؟ قيّم الخدمة.	How was your experience with order {ref}? Rate the service.
+اكتمل طلبك {ref}. شكراً لثقتك بنا.	Your order {ref} is complete. Thank you for your trust.
+تم إلغاء الطلب {ref}.	Order {ref} was cancelled.
+تم استرجاع مبلغ الطلب {ref}.	The amount for order {ref} was refunded.
+رسالة واتساب جديدة من العميل على الطلب {ref}.	New WhatsApp message from the customer on order {ref}.
+تمت إعادة جدولة «{item}» ضمن الطلب {ref}.	“{item}” in order {ref} was rescheduled.
+انتهت مهلة الرد — لا فائدة من التذكير	The reply deadline passed — no point in reminding
+لا يوجد تفويض إرسال ساري — التذكير يتطلب تفويضاً قائماً	No valid sending authorization — reminders require one
+لا يوجد مدعوون يحتاجون تذكيراً الآن	No invitees need a reminder now
+انتهت مهلة الرد على الدعوة	The invitation reply deadline has passed
+الرد «ربما» غير مفعّل لهذه المناسبة	“Maybe” replies are not enabled for this occasion
+إجابة غير صالحة	Invalid answer
+اكتب سبب التسجيل نيابةً عن الضيف	Write the reason for recording on the guest's behalf
+ساعات التذكير بين 1 و720	Reminder hours between 1 and 720
+تاريخ غير صالح	Invalid date
+محلات الشوكولاتة والتوزيعات	Chocolate and giveaway shops
+إنفايتلاين (المنصة)	InviteLine (the platform)
+زفاف كلاسيكي	Classic wedding
+يتشرف أهل العروسين بدعوتكم لحضور حفل زفاف	The families of the bride and groom are honoured to invite you to the wedding of
+بحضوركم تكتمل فرحتنا	Your presence completes our joy
+زفاف عصري	Modern wedding
+يسعدنا دعوتكم لمشاركتنا فرحة	We are delighted to invite you to share the joy of
+نتشرف بحضوركم	We are honoured by your presence
+حفل تخرج	Graduation party
+يسرنا دعوتكم لحضور حفل تخرج	We are pleased to invite you to the graduation party of
+فرحتنا لا تكتمل إلا بكم	Our joy is only complete with you
+استقبال مولود	New baby reception
+بكل الحب نشارككم فرحة قدوم	With all our love we share the joy of welcoming
+بحضوركم ودعواتكم	With your presence and prayers
+بمناسبة اليوم الوطني ندعوكم لحضور	On the occasion of National Day we invite you to
+عزنا بوطننا	Proud of our nation
+مناسبة عامة	General occasion
+يسعدنا دعوتكم لحضور	We are delighted to invite you to
+باقة مجانية حتى 50 ضيفاً	Free package up to 50 guests
+باقات ارحبوا للدعوات	arrhiboo invitation packages
+باقات إنفايتلاين للدعوات	InviteLine invitation packages
+زفاف ملكي	Royal wedding
+بكل الحب والسرور يتشرف أهل العروسين بدعوتكم لحضور حفل زفاف	With love and joy the families of the bride and groom are honoured to invite you to the wedding of
+زفاف قوس الورد	Rose arch wedding
+يسعدنا دعوتكم لمشاركتنا أجمل لحظات العمر في حفل زفاف	We are delighted to invite you to share life's most beautiful moments at the wedding of
+زفاف بسيط	Simple wedding
+ندعوكم لحضور حفل زفاف	We invite you to the wedding of
+بحضوركم نكتمل	Your presence completes us
+حفل خطوبة	Engagement party
+يتشرف أهل العروسين بدعوتكم لحضور حفل خطوبة	The families are honoured to invite you to the engagement party of
+سعادتنا بحضوركم	Our happiness is in your presence
+تخرج عصري	Modern graduation
+بكل فخر ندعوكم لحضور حفل تخرج	With great pride we invite you to the graduation party of
+فرحتنا بكم أكبر	Our joy is greater with you
+عيد ميلاد	Birthday
+يسعدنا دعوتكم لحضور حفل عيد ميلاد	We are delighted to invite you to the birthday party of
+ننتظركم لنحتفل معاً	We await you to celebrate together
+استقبال مولودة	Baby girl reception
+بقلوب ممتلئة بالسعادة نستقبل قدوم مولودتنا ونتشرف بدعوتكم	With hearts full of happiness we welcome our baby girl and are honoured to invite you
+تجمع عائلي	Family gathering
+يسرنا دعوتكم إلى لقاء عائلي	We are pleased to invite you to a family gathering
+في انتظاركم	Waiting for you
+مؤتمر مؤسسي	Corporate conference
+يسرنا دعوتكم لحضور	We are pleased to invite you to
+نتطلع إلى مشاركتكم	We look forward to your participation
+قمة وملتقى	Summit and forum
+تتشرف الجهة المنظمة بدعوتكم لحضور	The organizers are honoured to invite you to
+سجّل حضورك مسبقاً	Register your attendance in advance
+ملتقى تقني	Tech meetup
+انضموا إلينا في	Join us at
+المقاعد محدودة	Seats are limited
+حفل عشاء رسمي	Formal dinner
+يتشرف مجلس الإدارة بدعوتكم إلى	The board of directors is honoured to invite you to
+الحضور بالدعوة الشخصية فقط	Entry by personal invitation only
+منتدى وورشة عمل	Forum and workshop
+ندعوكم للمشاركة في	We invite you to take part in
+نرحب بمشاركتكم	We welcome your participation
+إطلاق منتج أو مشروع	Product or project launch
+كونوا أول من يشهد إطلاق	Be the first to witness the launch of
+معرض	Exhibition
+يسرنا دعوتكم لزيارة	We are pleased to invite you to visit
+نسعد باستقبالكم	We look forward to receiving you
+فعالية رسمية	Official event
+ارحبوا (المنصة)	arrhiboo (platform)
+إرسال واتساب بالاسم، تأكيد حضور، باركود ذكي وماسح بوابة — بتسعيرة المنصة المعلنة.	WhatsApp sending by name, RSVP, smart QR code and gate scanner — at the platform's published prices.
+إرسال الدعوات عبر واتساب باسم كل مدعو	Send invitations on WhatsApp in each invitee's name
+باركود فريد مانع للتكرار وماسح بوابة	Unique anti-duplicate QR code and gate scanner
+ابتداءً من {} دعوة	From {} invitations
+الخدمة غير موجودة	Service not found
+العرض غير متاح	The offer is not available
+لم يعد العرض متاحاً	The offer is no longer available
+اكتب الاسم ورقم جوال صحيح	Enter a name and a valid mobile number
+يجب الموافقة على شروط الحجز	You must accept the booking terms
+الباقة غير متاحة	The package is not available
+الباقة غير متاحة حالياً	The package is currently unavailable
+تغيّر سعر الباقة، راجع السعر الجديد ووافق عليه	The package price changed; review the new price and accept it
+السلة فارغة	The cart is empty
+أحد العروض لم يعد متاحاً	One of the offers is no longer available
+«{}» لا يُحجز من هنا	“{}” cannot be booked from here
+غير متاح بهذه المواصفات	Not available with these specifications
+تغيّرت الأسعار، راجع المبالغ الجديدة ووافق عليها قبل التأكيد	Prices changed; review the new amounts and accept them before confirming
+• {} — {}: {} — {} ر.س	• {} — {}: {} — SAR {}
+تاريخ المناسبة:	Occasion date:
+المدينة:	City:
+السلام عليكم، حجز رقم {} عبر ارحبوا باسم {} ({}):	Hello, booking no. {} via arrhiboo in the name of {} ({}):
+اسم الخدمة مطلوب	Service name is required
+المعرّف بالإنجليزية (حروف صغيرة وأرقام وشرطة)	English identifier (lowercase letters, numbers and hyphen)
+التصنيف غير موجود	Category not found
+المعرّف مستخدم مسبقاً	The identifier is already used
+للخدمة عروض — أرشفها (إيقاف) بدل الحذف	The service has offers — archive it instead of deleting
+الخدمة والمقدّم والعنوان مطلوبة	Service, provider and title are required
+للمقدّم عرض بالعنوان نفسه في هذه الخدمة	The provider already has an offer with this title in this service
+العنوان مطلوب	Title is required
+حالة غير صحيحة	Invalid status
+عرض أساسي يتبع صفحة المورد — أوقفه بدل الحذف	A main offer follows the supplier page — disable it instead of deleting
+للعرض حجوزات سابقة — أوقفه بدل الحذف	The offer has previous bookings — disable it instead of deleting
+العرض ضمن باقة — أزله من الباقة أولاً	The offer is part of a package — remove it from the package first
+اسم الباقة وعرض واحد على الأقل	Package name and at least one offer
+اختر الخدمة واكتب عنوان العرض	Choose the service and write the offer title
+لديك عرض بالعنوان نفسه في هذه الخدمة	You have an offer with this title in this service
+غير مسموح	Not allowed
+العرض الأساسي يتبع صفحتك — أوقفه بدل الحذف	The main offer follows your page — disable it instead of deleting
+للعرض حجوزات أو باقات مرتبطة — أوقفه بدل الحذف	The offer has bookings or linked packages — disable it instead of deleting
+مزود غير معروف	Unknown provider
+عيّن APP_SECRET لحفظ المفاتيح السرية من اللوحة، أو استخدم متغيرات البيئة.	Set APP_SECRET to save secret keys from the panel, or use environment variables.
+بوابة الدفع غير مفعّلة بعد	The payment gateway is not enabled yet
+طلب رقم {}	Order no. {}
+السعر بطلب عرض سعر	Price on request for quotation
+يُحدَّد السعر بعد طلب عرض سعر	Price is set after requesting a quotation
+لم يحدد مقدم الخدمة أسعاره بعد	The provider has not set prices yet
+غير متاح في	Not available in
+غير متاح في هذا التاريخ	Not available on this date
+الحد الأدنى {} {}	Minimum {} {}
+الحد الأقصى {} {}	Maximum {} {}
+«{}» غير متاح بهذه المواصفات	“{}” is not available with these specifications
+لا توجد بنود مسعّرة	No priced items
+رسوم الموقع والنقل:	Location and transport fees:
+موسم ذروة	Peak season
+تكملة للحد الأدنى للطلب	Top-up to the minimum order
+معتمد	Approved
+بانتظار الاعتماد	Awaiting approval
+معاد للتعديل	Returned for changes
+موقوف	Suspended
+مسودة	Draft
+اقتصادي	Economy
+قياسي	Standard
+مميز	Premium
+الخدمات والعروض	Services and offers
+الباقات	Packages
+الحجوزات	Bookings
+سجل التدقيق	Audit log
+قواعد التسعير والحوكمة	Pricing and governance rules
+مؤرشفة	Archived
+{} بانتظار الاعتماد	{} awaiting approval
+{} عرض	{} offers
+فتح	Open
+تعديل	Edit
++ خدمة جديدة	+ New service
+الخدمة تُعرَّف مرة واحدة، ولكل مقدّم (المنصة أو مورد) عرضه المستقل داخلها.	A service is defined once, and each provider (platform or supplier) has its own offer inside it.
+المعرّف (إنجليزي)	Identifier (English)
+الاسم بالعربية	Arabic name
+الاسم بالإنجليزية	English name
+الترتيب	Order
+مثل wedding-prep	e.g. wedding-prep
+التصنيف	Category
+قالب الحاسبة (اختياري)	Calculator template (optional)
+المدن المدعومة (فارغ = الكل)	Supported cities (empty = all)
+الوصف	Description
+الخدمة ظاهرة ومفعّلة	The service is visible and active
+حفظ	Save
+خدمة جديدة	New service
+أُضيفت الخدمة	Service added
+تعديل الخدمة	Edit service
+تم الحفظ	Saved
+المعلومات الأساسية	Basic information
+مقدمو الخدمة	Service providers
+العروض والأسعار	Offers and prices
+سجل التعديلات	Change history
+← الخدمات	← Services
+تعديل: {}	Edit: {}
+عرض جديد — {}	New offer — {}
+حفظ العرض	Save offer
+تم إصدار نسخة تسعير جديدة	A new pricing version was issued
+أُضيف العرض	Offer added
+قالب الحاسبة	Calculator template
+المدن المدعومة	Supported cities
+مفعّلة وظاهرة في الدليل	Active and visible in the directory
+الأرشفة تخفي الخدمة دون حذف عروضها أو حجوزاتها	Archiving hides the service without deleting its offers or bookings
+المنصة	Platform
+مورد	Supplier
+كل المدن	All cities
++ عرض في هذه الخدمة	+ Offer in this service
+المنصة تظهر أولاً. اربط أي مقدّم بالخدمة بإنشاء عرض له — دون تكرار الخدمة.	The platform appears first. Link any provider to the service by creating an offer for them — without duplicating the service.
+مقدّم الخدمة	Service provider
+النوع	Type
+الحالة	Status
+عروضه هنا	Offers here
+مدن التغطية	Coverage cities
+مدن تغطية	Coverage cities
+المدن (مفصولة بفاصلة؛ فارغ = كل المدن)	Cities (comma separated; empty = all cities)
+(أساسي)	(main)
+عرض سعر	Quotation
+باقات المنصة	Platform packages
+اعتماد	Approve
+إعادة للتعديل	Return for changes
+إيقاف التوافر	Stop availability
+تفعيل	Enable
+إيقاف العرض	Disable offer
+حذف	Delete
+السجل	History
+لا توجد عروض بعد — أضف عرضاً من تبويب «مقدمو الخدمة».	No offers yet — add one from the “Service providers” tab.
+العرض	Offer
+الجودة	Quality
+السعر الابتدائي	Starting price
+نسخة التسعير	Pricing version
+تم	Done
+سبب الإعادة للتعديل (يظهر للمورد):	Reason for returning (shown to the supplier):
+حذف العرض نهائياً؟	Delete the offer permanently?
+تم الحذف	Deleted
+سجل العرض	Offer history
+نسخة {}	Version {}
+الحجوزات المرتبطة:	Linked bookings:
+تغييرات الأسعار	Price changes
+{} — {} ({}، نسخة {})	{} — {} ({}, version {})
+لا توجد حجوزات.	No bookings.
+العميل	Customer
+البنود في هذه الخدمة	Items in this service
+الإجمالي	Total
+لا توجد تعديلات مسجلة.	No changes recorded.
+موقوفة	Suspended
+غير مكتملة التوافر	Incomplete availability
+الإجمالي:	Total:
+ر.س (خصم {}%)	SAR ({}% off)
+لا توجد باقات.	No packages.
++ باقة جديدة	+ New package
+الباقة تجمع عروضاً من عدة مقدّمين؛ خصم الباقة يُحتسب مرة واحدة على أسعار العروض دون خصوماتها الترويجية.	A package combines offers from several providers; the package discount applies once to offer prices without their promotional discounts.
+تعديل باقة	Edit package
+باقة جديدة	New package
+اسم الباقة	Package name
+خصم الباقة %	Package discount %
+الباقة ظاهرة	The package is visible
+العروض ومواصفات كل بند	Offers and each item's specifications
+كل بند: اختر العرض واكتب مواصفاته بصيغة JSON، مثل {"q":{"guests":200},"o":{"level":"lux"},"a":["kosha"]}	Each item: choose the offer and write its specifications as JSON, e.g. {"q":{"guests":200},"o":{"level":"lux"},"a":["kosha"]}
++ بند	+ Item
+JSON غير صالح في أحد البنود	Invalid JSON in one of the items
+حذف الباقة؟	Delete the package?
+(نسخة تسعير {})	(pricing version {})
+طلب جديد	New order
+مؤكد	Confirmed
+مكتمل	Completed
+لا توجد حجوزات بعد.	No bookings yet.
+التاريخ/المدينة	Date / city
+البنود (مقدّم الخدمة · العرض · المبلغ المثبّت)	Items (provider · offer · locked amount)
+الوقت	Time
+المنفّذ	Actor
+الإجراء	Action
+الكيان	Entity
+التفاصيل	Details
+ضريبة القيمة المضافة % (تظهر كسطر مستقل في كل سعر؛ 0 = بدون)	VAT % (shown as a separate line in every price; 0 = none)
+جوال واتساب المنصة (لاستقبال حجوزات عروض المنصة)	Platform WhatsApp number (receives bookings of platform offers)
+مراجعة تعديلات أسعار الموردين	Review supplier price changes
+عند التفعيل يعود العرض المعتمد إلى «بانتظار الاعتماد» ويختفي من النتائج حتى يعتمد الأدمن السعر الجديد. عروض الموردين الجديدة تحتاج اعتماداً دائماً.	When enabled, an approved offer returns to “Awaiting approval” and is hidden until the admin approves the new price. New supplier offers always need approval.
+دعوات	Invitations
+خدمات	Services
+باقة خدمات	Service package
+استفسار	Inquiry
+الإدارة	Management
+فريق العمليات	Operations team
+المورّد	Supplier
+النظام	System
+يوم	day
+د	min
+متأخر {}	{} late
+بعد {}	in {}
+طلبات مفتوحة	Open orders
+متأخرة عن المهلة	Past deadline
+مُصعَّدة	Escalated
+حوالات للمطابقة	Transfers to match
+مبالغ للاسترجاع	Amounts to refund
+مهام مفتوحة / متأخرة	Tasks open / overdue
+اكتملت (30 يوماً)	Completed (30 days)
+س	h
+متوسط مدة الإنجاز	Average completion time
+متوسط التقييم	Average rating
+بحث: رقم الطلب، اسم العميل، الجوال	Search: order number, customer name, mobile
+المفتوحة	Open
+المكتملة	Completed
+الملغاة	Cancelled
+الكل	All
+كل المراحل	All stages
+كل الأنواع	All types
+المتأخرة فقط	Overdue only
+المُصعَّدة	Escalated
++ طلب جديد (واتساب / هاتف)	+ New order (WhatsApp / phone)
+قواعد الإشعارات	Notification rules
+تصعيد	Escalation
+لا توجد طلبات مطابقة.	No matching orders.
+الطلب	Order
+المرحلة	Stage
+التقدم	Progress
+الإجراء التالي	Next action
+المهلة	Deadline
+المالية	Financials
+المسؤول	Owner
+اسم العميل	Customer name
+جوال العميل (05xxxxxxxx)	Customer mobile (05xxxxxxxx)
+ملخص الطلب / ما طلبه العميل (اختياري)	Order summary / what the customer asked for (optional)
+أُنشئ الطلب	Order created
+داخل المنصة	In-app
+بريد	Email
+قواعد الإشعارات (من يُبلَّغ وبأي قناة)	Notification rules (who is notified and how)
+واتساب يتطلب قالباً معتمداً من Meta (اسمه في إعدادات واتساب: «قالب تحديثات الطلبات»). القنوات غير المفعّلة تُسجَّل «متخطّاة» بسببها.	WhatsApp requires a Meta-approved template (named in WhatsApp settings: “Order updates template”). Disabled channels are recorded as “skipped” for that reason.
+الحدث	Event
+حفظ القواعد	Save rules
+سبب التأكيد نيابةً عن العميل (مثل: أكّد عبر واتساب)	Reason for confirming on the customer's behalf (e.g. confirmed on WhatsApp)
+السبب (مطلوب)	Reason (required)
+موقوف:	On hold:
+· طلب دعوات #{}	· Invitations order #{}
+· حجز #{}	· Booking #{}
+سبب التأخير: {}	Delay reason: {}
+استئناف	Resume
+إيقاف مؤقت	Hold
+· أُعيدت جدولته	· Rescheduled
+تصعيد {}	Escalate {}
+إسناد لمورّد…	Assign to supplier…
+{} ر.س{}	SAR {}{}
+إعادة جدولة	Reschedule
+لا بنود بعد.	No items yet.
+الدعوات والضيوف	Invitations and guests
+ضيوف:	Guests:
+· وصلت:	· Arrived:
+· تعذّر:	· Failed:
+· قبول:	· Accepted:
+· اعتذار:	· Declined:
+· حضر:	· Attended:
+إجمالي الطلب	Order total
+قيمة المنفّذ/المطلوب	Delivered / required value
+مطلوب قبل التأكيد	Required before confirmation
+مدفوع	Paid
+مسترجع	Refunded
+متبقٍ على العميل	Due from customer
+مستحق للعميل	Due to customer
+نعم ✓	Yes ✓
+لا	No
+مسوّى مالياً	Financially settled
+رفض	Reject
+لا دفعات بعد.	No payments yet.
+لا مهام.	No tasks.
+· ظاهر للعميل	· Visible to customer
+بند جديد: الوصف	New item: description
+السعر	Price
+دفعة مقدّمة %	Advance payment %
+المبلغ	Amount
+الطريقة (تحويل/نقد/بطاقة)	Method (transfer/cash/card)
+المرجع	Reference
+مهمة جديدة	New task
+خلال (ساعات)	Within (hours)
+ملاحظة أو رسالة للعميل	Note or message to the customer
+إغلاق ✕	Close ✕
+{} · {} · أُنشئ {} · آخر نشاط {} · {}{}{}	{} · {} · Created {} · Last activity {} · {}{}{}
+الإجراء التالي:	Next action:
+تجاوز شرط الدفع (بسبب)	Override payment requirement (with reason)
+إلغاء الطلب	Cancel order
+المسؤول…	Owner…
+المشرف	Supervisor
+مدير العمليات	Operations manager
+البنود والموردون	Items and suppliers
+البند	Item
+الموعد	Date
+مورّد…	Supplier…
++ إضافة بند	+ Add item
+الطريقة / المرجع	Method / reference
+تسجيل	Record
+المهام	Tasks
++ مهمة	+ Task
+السجل الزمني	Timeline
+تظهر للعميل	Visible to customer
+إضافة	Add
+الإشعارات المرسلة ({})	Notifications sent ({})
+سبب تجاوز شرط الدفع	Reason for overriding the payment requirement
+سبب الإيقاف المؤقت	Reason for the hold
+سبب إلغاء الطلب	Reason for cancelling
+أُلغي الطلب	Order cancelled
+تم الإسناد	Assigned
+التاريخ الجديد (YYYY-MM-DD)	New date (YYYY-MM-DD)
+سبب إعادة الجدولة	Reason for rescheduling
+تمت إعادة الجدولة	Rescheduled
+أُعيد الإسناد	Reassigned
+أُضيف البند	Item added
+سُجّلت	Recorded
+أُضيفت	Added
+إسناد	Assign
+تأكيد المورّد	Supplier confirmation
+للمراجعة	For review
+اجتاز الجودة	Passed quality
+قبول	Accept
+إلغاء البند	Cancel item
+مراجعة حوالة	Review transfer
+مجانية	Free
+واتساب + باركود	WhatsApp + QR code
+نظام البوابة	Gate system
+نظرة عامة	Overview
+العمليات والمتابعة	Operations
+المؤشرات والتنبيهات	Metrics and alerts
+الطلبات	Orders
+الدفع	Payments
+الأسعار والميزات	Pricing and features
+رسائل الواتساب	WhatsApp messages
+سجل البوابات	Gate log
+التصاميم	Designs
+الإرسال	Sending
+النمو والشركاء	Growth and partners
+السيو والمحتوى	SEO and content
+الآراء والشعارات	Reviews and logos
+المديرون	Admins
+الرسائل	Messages
+بيانات تجريبية	Demo data
+خروج	Sign out
+جارٍ التحميل…	Loading…
+مقترح	Suggestion
+تمت المعالجة	Handled
+جديدة	New
+إعادة فتح	Reopen
+المرسل	Sender
+الرسالة	Message
+لا توجد رسائل بعد.	No messages yet.
+الرسائل الواردة (اتصل بنا)	Incoming messages (Contact us)
+حذف الرسالة؟	Delete the message?
+يدوي	Manual
+بانتظار المراجعة	Awaiting review
+قيد المراجعة	Under review
+تعديلات داخلية	Internal changes
+بانتظار العميل	Awaiting customer
+العميل طلب تعديلاً	Customer requested a change
+رفضه العميل	Rejected by customer
+اعتماد ملغى	Approval revoked
+غير مهيأ	Not configured
+جاهز	Ready
+مجدول	Scheduled
+في الانتظار	Queued
+قيد الإرسال	Sending
+أُرسلت	Sent
+سُلّمت	Delivered
+فشلت	Failed
+إعادة محاولة	Retrying
+تعذّر الإيصال	Undeliverable
+ملغاة	Cancelled
+منتهية	Expired
+لم يرد	No reply
+سيحضر	Attending
+معتذر	Declined
+ربما	Maybe
+انتهت المهلة	Deadline passed
+لم يصل	Not arrived
+حضر	Attended
+غادر	Left
+لم يحضر	Did not attend
+لا بيانات.	No data.
+تنبيهات تشغيلية	Operational alerts
+عاجل	Urgent
+تنبيه	Alert
+لا توجد تنبيهات — النظام يعمل بشكل طبيعي ✅	No alerts — the system is working normally ✅
+مناسبات	Occasions
+مناسبات مدفوعة	Paid occasions
+تفويضات إرسال سارية	Active sending authorizations
+نجاح الإرسال (7 أيام)	Sending success (7 days)
+أقدم رسالة في الانتظار	Oldest queued message
+مهام فاشلة نهائياً	Permanently failed jobs
+القنوات خلال 7 أيام	Channels over 7 days
+القناة	Channel
+وصلت	Arrived
+سُلّمت بإثبات	Delivered with proof
+النجاح	Success
+أكثر الأخطاء تكراراً	Most frequent errors
+الحالات	Statuses
+اعتماد التصاميم:	Design approvals:
+التسليم:	Delivery:
+الرد:	Replies:
+الحضور:	Attendance:
+البنية التشغيلية	Operational infrastructure
+الأحداث:	Events:
+· أقدم حدث معلّق:	· Oldest pending event:
+ثانية	seconds
+المهام:	Jobs:
+مقاييس للمراقبة الخارجية:	External monitoring metrics:
+(عام) و	(public) and
+(بمفتاح WORKER_SECRET).	(with the WORKER_SECRET key).
+تجريبي — لا يُرسل فعلياً	Sandbox — nothing is actually sent
+غير مُعدّ	Not configured
+لا رسائل بعد.	No messages yet.
+إشعارات مزوّد بانتظار المطابقة: {}	Provider notifications awaiting matching: {}
+آخر الإخفاقات	Latest failures
+مزوّدو الإرسال	Sending providers
+المزوّد	Provider
+واتساب (ريال/رسالة)	WhatsApp (SAR/message)
+SMS (ريال/رسالة)	SMS (SAR/message)
+بريد (ريال/رسالة)	Email (SAR/message)
+ساري	Active
+ملغى	Revoked
+فوري	Immediate
+إلغاء	Cancel
+{} (طابور {} · ملغاة {})	{} (queued {} · cancelled {})
+لا توجد تفويضات.	No authorizations.
+تكلفة الرسائل (للتقدير الذي يراه العميل عند التفويض)	Message cost (for the estimate the customer sees when authorizing)
+تفويضات الإرسال ({})	Sending authorizations ({})
+المناسبة	Occasion
+النمط	Mode
+سبب الإلغاء (يظهر للعميل)	Cancellation reason (shown to the customer)
+أُلغي التفويض	Authorization cancelled
+فعاليات	Events
+مناسبات خاصة	Private occasions
+إيقاف	Disable
+قواعد المراجعة	Review rules
+المراجعة الداخلية	Internal review
+يدوية — يراجع المصمم كل تصميم قبل إرساله للعميل	Manual — the designer reviews every design before sending it to the customer
+تلقائية عند اجتياز الفحوصات الإلزامية	Automatic when mandatory checks pass
+القوالب ({})	Templates ({})
+· النسخة {}	· Version {}
+لا توجد تصاميم قيد العمل.	No designs in progress.
+طابور التصاميم ({})	Design queue ({})
+مقفلة	Locked
+إرسال للمراجعة	Send for review
+بدء المراجعة	Start review
+إرسال للعميل للاعتماد	Send to customer for approval
+ما الذي يجب تعديله؟	What needs changing?
+طلب تعديل داخلي	Internal change request
+طلب تعديل	Request changes
+إلغاء الاعتماد	Revoke approval
+إدارة	Management
+مصمم	Designer
+المصمم المسؤول	Assigned designer
+النسخة {} {}	Version {} {}
+أُرسل للمراجعة	Sent for review
+بدأت المراجعة	Review started
+أُرسل للعميل	Sent to customer
+تم طلب التعديل	Changes requested
+سبب إلغاء الاعتماد (يُرسل للعميل)	Reason for revoking approval (sent to the customer)
+أُلغي الاعتماد	Approval revoked
+تم التعيين	Assigned
+أنت	You
+الاسم	Name
+الجوال 05xxxxxxxx	Mobile 05xxxxxxxx
+البريد name@example.com	Email name@example.com
+يدخل المدير برمز تحقق يصل إلى جواله على واتساب أو إلى بريده الإلكتروني. فقط الجوالات والبريد المسجلة هنا تستطيع فتح لوحة الإدارة.	An admin signs in with a code sent to their mobile on WhatsApp or to their email. Only the numbers and emails registered here can open the admin panel.
+الجوال	Mobile
+البريد	Email
+الدور	Role
+آخر دخول	Last sign-in
+مدير (كل الصلاحيات)	Admin (all permissions)
+مصمم (التصاميم فقط)	Designer (designs only)
+تمت الإضافة	Added
+حذف هذا المدير؟	Delete this admin?
+إيرادات محصّلة (ر.س)	Revenue collected (SAR)
+{} فاتورة مسددة	{} paid invoices
+بانتظار اعتماد حوالة	Awaiting transfer approval
+{} ر.س	SAR {}
+لم يتم الدفع	Not paid
+مناسبة	occasion
+{} عميل	{} customers
+بطاقة ضيف	Guest card
+{} مقعد	{} seats
+حضروا (مسح)	Attended (scanned)
+نسبة الحضور {}%	Attendance rate {}%
+توزيع المناسبات حسب الباقة	Occasions by package
+فعالية	Event
+مناسبة خاصة	Private occasion
+التصميم:	Design:
+حوالة	Transfer
+إلكتروني	Online
+{} دعوة · {} مرافق	{} invitations · {} companions
+حضر {}	Attended {}
+الضيوف	Guests
+دخول كعميل	Sign in as customer
+لا توجد طلبات	No orders
+الباقة	Package
+بحث بالاسم، الجوال، المناسبة، المحوّل، المرجع، رقم الطلب	Search by name, mobile, occasion, sender, reference, order number
+كل الحالات	All statuses
+كل الباقات	All packages
+تصدير CSV	Export CSV
+اعتماد الدفع وتفعيل المناسبة فوراً؟	Approve the payment and activate the occasion now?
+تم الاعتماد والتفعيل	Approved and activated
+حذف الطلب {} نهائياً؟ سيُحذف معه جميع المدعوين وسجلات الحضور والمدفوعات.	Delete order {} permanently? All invitees, attendance records and payments are deleted with it.
+كشف المدعوين — {}	Invitee list — {}
+بالانتظار	Waiting
+اعتذر	Declined
+رابط ماسح البوابة	Gate scanner link
+طباعة البطاقات	Print cards
+مرافقون	Companions
+الحضور	Attendance
+دخل	Entered
+تهنئة	Greeting
+تعديل الطلب {}	Edit order {}
+سعة المدعوين	Invitee capacity
+أقصى مرافقين	Max companions
+المبلغ (ر.س)	Amount (SAR)
+ملاحظة داخلية	Internal note
+كرت الدعوة (التصميم)	Invitation card (design)
+تحويل الحالة إلى «مدفوع» يفعّل المناسبة ويحتسب عمولة الإحالة.	Changing the status to “Paid” activates the occasion and records the referral commission.
+حفظ التعديلات	Save changes
+تم حفظ التعديلات	Changes saved
+Moyasar (مدى / بطاقات)	Moyasar (mada / cards)
+مفعّل: {}	Enabled: {}
+غير مفعّل	Not enabled
+لحفظ المفاتيح السرية هنا عيّن APP_SECRET في البيئة، أو استخدم متغيرات البيئة.	To save secret keys here set APP_SECRET in the environment, or use environment variables.
+✅ جاهز	✅ Ready
+(غير مكتمل)	(incomplete)
+· من البيئة	· from the environment
+•••••• (محفوظ، اتركه فارغاً للإبقاء)	•••••• (saved; leave empty to keep)
+تفعيل التحويل البنكي	Enable bank transfer
+يظهر للعميل خيار الحوالة، ثم تعتمدها أنت يدوياً من جدول الطلبات	The customer sees the transfer option, then you approve it manually from the orders table
+اسم البنك	Bank name
+اسم صاحب الحساب	Account holder name
+رقم الآيبان (IBAN)	IBAN
+رقم الحساب (اختياري)	Account number (optional)
+تعليمات التحويل للعميل	Transfer instructions for the customer
+الدفع الإلكتروني {}	Online payment {}
+رابط الإشعارات (Webhook):	Notification link (Webhook):
+— إيقاف الدفع الإلكتروني —	— Disable online payment —
+بيئة تجريبية (Test)	Test environment
+بيئة حقيقية (Live)	Live environment
+حفظ إعدادات الدفع الإلكتروني	Save online payment settings
+التحويل البنكي المباشر	Direct bank transfer
+حفظ بيانات التحويل البنكي	Save bank transfer details
+تم حفظ إعدادات الدفع	Payment settings saved
+أدخل اسم الحساب والآيبان قبل التفعيل	Enter the account name and IBAN before enabling
+تم حفظ بيانات التحويل	Transfer details saved
+إرسال الواتساب	WhatsApp sending
+إضافة تأكيد الحضور	RSVP add-on
+إضافة الباركود	QR code add-on
+نظام البوابة فقط	Gate system only
+الحد الأدنى للدعوات	Minimum invitations
+تفعيل الباقة المجانية	Enable the free package
+مناسبة واحدة لكل حساب	One occasion per account
+الحد الأقصى للضيوف	Maximum guests
+نص الشارة	Badge text
+وصف الباقة	Package description
+فتح التسجيل وإنشاء الحسابات	Open registration and account creation
+عند الإيقاف لا يستطيع العملاء الجدد التسجيل	When off, new customers cannot register
+قسم الشركاء والخصومات	Partners and discounts section
+يظهر في الصفحة الرئيسية	Shown on the home page
+صفحات الخدمات والدليل الإرشادي	Service pages and guide
+إيقافها يخفي /services و /blog وأقسامها	Turning off hides /services, /blog and their sections
+برنامج الإحالة والعمولات	Referral and commissions program
+عمولة المسوّق %	Marketer commission %
+خصم العميل المُحال %	Referred customer discount %
+أسعار الحاسبة (ر.س لكل دعوة)	Calculator prices (SAR per invitation)
+مثال: {} دعوة «واتساب + باركود» = {} ر.س (يُحدَّث بعد الحفظ)	Example: {} invitations “WhatsApp + QR code” = SAR {} (updates after saving)
+حفظ الأسعار	Save prices
+الباقة المجانية	Free package
+حفظ الباقة المجانية	Save free package
+تشغيل وإيقاف أجزاء الموقع	Turn site sections on and off
+رسالة دعوة الضيف	Guest invitation message
+رسالة ترحيب صاحب المناسبة (للاستخدام مع الإرسال الآلي)	Host welcome message (for automatic sending)
+قوالب رسائل الواتساب اليدوي (واتساب العميل)	Manual WhatsApp message templates (customer's WhatsApp)
+تُستخدم عند الضغط على زر «واتساب» أمام كل ضيف في لوحة العميل. المتغيرات:	Used when the “WhatsApp” button is pressed next to each guest in the customer dashboard. Variables:
+اسم الضيف ·	guest name ·
+المناسبة ·	occasion ·
+التاريخ ·	date ·
+رابط البطاقة.	card link.
+معاينة	Preview
+حفظ القوالب	Save templates
+محمد أحمد	Mohammed Ahmed
+تم حفظ القوالب	Templates saved
+دخول سليم	Valid entry
+محاولة مكررة	Repeat attempt
+بطاقة غير صالحة	Invalid card
+لا توجد عمليات مسح بعد	No scans yet
+التوقيت	Time
+الضيف	Guest
+النتيجة	Result
+العدد	Count
+الآي بي	IP
+ملاحظات	Notes
+كل العمليات	All scans
+محاولات مكررة	Repeat attempts
+بطاقات غير صالحة	Invalid cards
+البرنامج متوقف.	The program is off.
+الافتراضي	Default
+لا إحالات بعد	No referrals yet
+(بلا حساب)	(no account)
+لا يوجد شركاء	No partners
+المسوّقون (من أحالوا عملاء)	Marketers (who referred customers)
+العمولة الحالية {}% · خصم العميل {}% — تُعدّل من «الأسعار والميزات».{}	Current commission {}% · customer discount {}% — edited in “Pricing and features”.{}
+الكود	Code
+العملاء	Customers
+العمولة %	Commission %
+خصم العميل %	Customer discount %
+مفعّل	Enabled
+الأرباح (ر.س)	Earnings (SAR)
++ إضافة مسوّق بشروط خاصة	+ Add a marketer with special terms
+تصنيفات الشركاء	Partner categories
+تظهر في الصفحة الرئيسية وفلاتر الدليل وعند تسجيل الشركاء. أضف تصنيفات جديدة متى شئت.	Shown on the home page, directory filters and partner registration. Add new categories anytime.
+الأيقونة	Icon
+الشركاء	Partners
++ إضافة تصنيف	+ Add category
+الشركاء المعتمدون	Approved partners
+الشركاء الجدد يسجلون من	New partners register from
+ويبقون «بانتظار الاعتماد» حتى توافق عليهم. الأسعار والصور يديرها الشريك نفسه.	and stay “Awaiting approval” until you approve them. Partners manage their own prices and photos.
+المدينة	City
+مرفقات	Attachments
+الخصم	Discount
+العمولة	Commission
+الظهور	Visibility
++ إضافة شريك	+ Add partner
+اسم الشريك	Partner name
+جوال واتساب	WhatsApp number
+نص الخصم لعملاء المنصة	Discount text for platform customers
+عمولتك (مثال 10%)	Your commission (e.g. 10%)
+كلمة مرور دخول الشريك (اختياري)	Partner sign-in password (optional)
+تغيير كلمة المرور (اتركه فارغاً للإبقاء)	Change password (leave empty to keep)
+6 أحرف على الأقل	At least 6 characters
+autocomplete="off" placeholder="6 أحرف على الأقل"	At least 6 characters
+جارٍ تحميل المرفقات…	Loading attachments…
+اسم التصنيف	Category name
+أيقونة Font Awesome	Font Awesome icon
+التصنيف مفعّل	The category is enabled
+المرفقات المرفوعة (للمراجعة والحذف)	Uploaded attachments (review and delete)
+لا مرفقات	No attachments
+حذف هذا المرفق؟	Delete this attachment?
+إضافة تصنيف	Add category
+تعديل تصنيف	Edit category
+حذف التصنيف؟	Delete the category?
+تم اعتماد الشريك	Partner approved
+جوال حساب مسجّل	Mobile of a registered account
+كود الإحالة	Referral code
+العمولة % (فارغ = الافتراضي)	Commission % (empty = default)
+خصم العميل % (فارغ = الافتراضي)	Customer discount % (empty = default)
+المسوّق مفعّل	The marketer is enabled
+عند الإيقاف لا تُحتسب عمولة ولا خصم ولا تُقبل إحالات جديدة بكوده	When off, no commission or discount applies and no new referrals are accepted with the code
+إضافة مسوّق	Add marketer
+تعديل شروط:	Edit terms:
+إضافة شريك	Add partner
+تعديل شريك	Edit partner
+حذف الشريك؟	Delete the partner?
+تم تغيير الظهور	Visibility changed
+محمّلة	Loaded
+{} شريك · {} حساب	{} partners · {} accounts
+غير محمّلة	Not loaded
+إعادة تحميل	Reload
+تحميل البيانات التجريبية	Load demo data
+حذف البيانات التجريبية	Delete demo data
+بيانات تجريبية للاختبار	Demo data for testing
+تملأ كل أقسام التطبيق ببيانات وهمية لتجربتها: شركاء بصور وفيديو وصوت، مضيفون ومناسبات وضيوف، طلبات مدفوعة وحوالة بانتظار المراجعة، مسوّق بعمولات، وسجل مسح البوابات.	Fills every section of the app with fake data to try it: partners with photos, video and audio, hosts, occasions and guests, paid orders and a transfer awaiting review, a marketer with commissions, and a gate scan log.
+الدخول برمز التحقق (في وضع التطوير يظهر الرمز على الشاشة) · جوالات الشركاء تبدأ من 966599900001 (بوابة /vendor) · جوالات المضيفين 966599800001 إلى 966599800005 (/host/login) · كود المسوّق DEMO25. يظهر الشركاء التجريبيون للزوار إلى أن تحذف البيانات.	Sign in with a verification code (in development the code shows on screen) · partner mobiles start at 966599900001 (portal /vendor) · host mobiles 966599800001 to 966599800005 (/host/login) · marketer code DEMO25. Demo partners are visible to visitors until you delete the data.
+تم تحميل البيانات التجريبية	Demo data loaded
+حذف كل البيانات التجريبية؟	Delete all demo data?
+رأي عميل	Customer review
+شعار جهة	Organization logo
+لا توجد عناصر بعد.	No items yet.
++ إضافة	+ Add
+تظهر في الصفحة الرئيسية فقط بعد إضافتها. أضف آراء حقيقية وشعارات جهات وافقت على ذكرها.	Shown on the home page only after you add them. Add real reviews and logos of organizations that agreed to be mentioned.
+النص	Text
+ترتيب	Order
+ظاهر	Visible
+التقييم (1-5، للآراء)	Rating (1-5, for reviews)
+نص الرأي (للآراء)	Review text (for reviews)
+رابط الشعار https:// (للجهات — اتركه فارغاً لعرض الاسم نصاً)	Logo link https:// (for organizations — leave empty to show the name as text)
+ظاهر في الموقع	Visible on the site
+حذف العنصر؟	Delete the item?
+خدمة	Service
+مقال	Article
++ صفحة جديدة	+ New page
+العنوان	Title
+الرابط	Link
+المشاهدات	Views
+منشور	Published
+الرابط (slug)	Link (slug)
+أيقونة (fa-solid fa-qrcode)	Icon (fa-solid fa-qrcode)
+دقائق القراءة	Reading minutes
+نص الزر	Button text
+رابط الزر	Button link
+مقتطف (Meta description)	Excerpt (Meta description)
+المحتوى (HTML: h2 h3 p ul ol)	Content (HTML: h2 h3 p ul ol)
+أسئلة شائعة — سطر لكل سؤال: السؤال | الجواب	FAQ — one line per question: question | answer
+صفحة جديدة	New page
+تم الإنشاء	Created
+تعديل:	Edit:
+حذف الصفحة نهائياً؟	Delete the page permanently?
+استلمها	Received
+قرأها	Read
+فشل	Failed
+يدوي ✓	Manual ✓
+حذف الكرت	Delete card
+الحد الأقصى 3 ميجابايت	Maximum 3 MB
+تم رفع الكرت	Card uploaded
+فشل الرفع	Upload failed
+تم حذف الكرت	Card deleted
+رمز الوصول (Access token)	Access token
+من Meta: System User بصلاحية دائمة	From Meta: a System User with permanent access
+معرّف رقم الواتساب (Phone number ID)	WhatsApp phone number ID
+أرقام فقط، من WhatsApp ← API Setup	Digits only, from WhatsApp → API Setup
+اسم قالب الدعوة	Invitation template name
+القالب المعتمد في حساب واتساب	The approved template in the WhatsApp account
+اسم قالب رمز التحقق (Authentication)	Verification code template name (Authentication)
+لرسائل تسجيل الدخول برمز الجوال	For mobile code sign-in messages
+لغة القالب	Template language
+مثال: ar	e.g. ar
+اسم قالب الترحيب (اختياري)	Welcome template name (optional)
+إصدار Graph API	Graph API version
+مثال: v21.0	e.g. v21.0
+للتحقق من توقيع الويب هوك	To verify the webhook signature
+تختاره أنت وتُدخله نفسه في Meta	You choose it and enter the same in Meta
+من البيئة	From environment
+•••••• محفوظ — اتركه فارغاً للإبقاء	•••••• saved — leave empty to keep
+غير جاهز	Not ready
+تفعيل الإرسال الآلي	Enable automatic sending
+يظهر للعملاء زر «إرسال آلي» في الباقات التي تتضمن واتساب	Customers see an “Automatic send” button in packages that include WhatsApp
+لحفظ المفاتيح السرية من هذه اللوحة عيّن	To save secret keys from this panel set
+في البيئة، أو ضعها كمتغيرات بيئة.	in the environment, or provide them as environment variables.
+رقم للتجربة (966…)	Test number (966…)
+الإرسال الآلي عبر واتساب {}	Automatic WhatsApp sending {}
+الربط الأساسي	Basic connection
+إعدادات متقدمة	Advanced settings
+(تتبع حالة التسليم، قالب الترحيب)	(delivery status tracking, welcome template)
+زر رابط ديناميكي في قالب الدعوة	Dynamic link button in the invitation template
+نعم	Yes
+رابط الويب هوك	Webhook link
+الصقه في Meta ← WhatsApp ← Configuration مع نفس الـ Verify token، واشترك في الحقل messages	Paste it in Meta → WhatsApp → Configuration with the same Verify token, and subscribe to the messages field
+نسخ	Copy
+شكل القوالب المطلوب اعتمادها في حساب واتساب	Template formats to approve in the WhatsApp account
+قالب الدعوة (Utility أو Marketing، متغيرات مرقمة):	Invitation template (Utility or Marketing, numbered variables):
+مرحباً {{1}}، يسعدنا دعوتكم إلى {{2}} بتاريخ {{3}}. تفضلوا ببطاقتكم وأكدوا الحضور.	Hello {{1}}, we are delighted to invite you to {{2}} on {{3}}. Please open your card and confirm your attendance.
+زر رابط (اختياري): https://موقعك/g/{{1}}	Link button (optional): https://your-site/g/{{1}}
+قالب الترحيب (اختياري):	Welcome template (optional):
+مرحباً {{1}}، تم تفعيل مناسبتكم {{2}}. يمكنكم إدارة الضيوف من لوحة التحكم.	Hello {{1}}, your occasion {{2}} is activated. You can manage guests from the dashboard.
+إرسال تجريبي	Send a test
+تم نسخ الرابط	Link copied
+تم حفظ إعدادات الواتساب	WhatsApp settings saved
+أُرسلت الرسالة التجريبية	Test message sent
+إغلاق	Close
+خطأ	Error
+حسابي	My account
+تسجيل خروج	Sign out
+تسجيل الدخول	Sign in
+العربية	Arabic
+بوابة الدخول والماسح	Entry gate and scanner
+إرسال واتساب	WhatsApp sending
+الباركود والماسح	QR code and scanner
+الدعوات	Invitations
+واتساب فقط	WhatsApp only
+حفل زفاف	Wedding party
+خطوبة	Engagement
+مناسبة أخرى	Other occasion
+مؤتمر	Conference
+ملتقى / قمة	Forum / summit
+ورشة عمل / منتدى	Workshop / forum
+فعالية أخرى	Other event
+اسم المناسبة (مثال: زفاف فيصل ونورة)	Occasion name (e.g. Faisal & Noura's wedding)
+تاريخ المناسبة	Occasion date
+الوقت (مثال: ٨:٠٠ مساءً)	Time (e.g. 8:00 PM)
+القاعة / المكان	Hall / venue
+رابط خرائط قوقل	Google Maps link
+الزي المطلوب (اختياري)	Dress code (optional)
+نص الدعوة (اختياري)	Invitation text (optional)
+اسم الفعالية (مثال: ملتقى الابتكار ٢٠٢٦)	Event name (e.g. Innovation Forum 2026)
+تاريخ الفعالية	Event date
+وقت الفعالية (مثال: ٩:٠٠ ص – ٤:٠٠ م)	Event time (e.g. 9:00 AM – 4:00 PM)
+المكان / القاعة	Venue / hall
+المتحدثون والضيوف الرئيسيون (اختياري)	Speakers and keynote guests (optional)
+برنامج مختصر — افصل البنود بفاصلة منقوطة ؛ (اختياري)	Short agenda — separate items with a semicolon ; (optional)
+ملاحظة الدخول (مثال: الدخول بالباركود الشخصي)	Entry note (e.g. Entry with your personal QR code)
+رقم التواصل للاستفسار (اختياري)	Contact number for inquiries (optional)
+التصميم المختار:	Selected design:
+— تم نقل نوع المناسبة إلى النموذج.	— the occasion type was carried to the form.
+تغيير التصميم	Change design
+نوع الفعالية	Event type
+نوع المناسبة	Occasion type
+فعالية أو مؤتمر	Event or conference
+عدد المرافقين الأقصى لكل ضيف	Maximum companions per guest
+تأكيد الهوية (جوال أو بريد إلكتروني)	Verify your identity (mobile or email)
+متابعة للدفع	Continue to payment
+· {} دعوة ·	· {} invitations ·
+بيانات المناسبة	Occasion details
+تم تأكيد الهوية	Identity verified
+أكّد رقم جوالك أولاً	Verify your mobile number first
+الدفع الإلكتروني (مدى / بطاقات / Apple Pay)	Online payment (mada / cards / Apple Pay)
+رقم الحساب	Account number
+اسم المحوّل	Sender name
+رقم العملية / المرجع	Transaction / reference number
+التحويل البنكي	Bank transfer
+البنك	Bank
+الآيبان	IBAN
+تأكيد التحويل	Confirm transfer
+لا توجد طرق دفع مفعّلة حالياً. طلبك محفوظ، وسيتواصل معك فريقنا.	No payment methods are enabled right now. Your order is saved and our team will contact you.
+لوحة التحكم	Dashboard
+اختر طريقة الدفع	Choose a payment method
+المبلغ المستحق:	Amount due:
+أكمل الاسم ووسيلة التواصل والرسالة	Complete the name, contact and message
+وصلتنا رسالتك، شكراً لك. سنتواصل معك قريباً.	We received your message, thank you. We will contact you soon.
+الرئيسية	Home
+تم الدفع وتفعيل المناسبة ✅	Payment done and occasion activated ✅
+استلمنا بيانات التحويل، وسيتم تفعيل المناسبة فور مطابقتها واعتمادها.	We received the transfer details; the occasion is activated once matched and approved.
+لم تكتمل عملية الدفع. يمكنك إعادة المحاولة.	Payment was not completed. You can try again.
+قيد مراجعة التحويل	Transfer under review
+ادفع الآن	Pay now
+ضيوف	guests
+إدارة الضيوف	Manage guests
+تصميم الدعوة	Invitation design
+لا توجد مناسبات بعد.	No occasions yet.
+مرحباً {}	Welcome {}
++ مناسبة جديدة	+ New occasion
+برنامج الإحالة	Referral program
+شارك رابطك واكسب {}% من كل طلب مدفوع:	Share your link and earn {}% of every paid order:
+· المسجلون: {} · الأرباح: {} ر.س	· Registered: {} · Earnings: SAR {}
+يحتاج انتباهك	Needs your attention
+الإشعارات	Notifications
+جديد	New
+تعليم الكل كمقروء	Mark all as read
+ملخص الدعوات	Invitations summary
+المدعوون	Invitees
+فُتحت	Opened
+سيحضرون	Attending
+معتذرون	Declined
+بلا رد	No reply
+حضروا	Attended
+المناسبة بانتظار الدفع، لا يمكن إضافة ضيوف قبل التفعيل.	The occasion awaits payment; guests cannot be added before activation.
+الإرسال الآلي عبر واتساب الرسمي	Automatic sending via official WhatsApp
+إرسال الدعوات لمن لم تصلهم	Send invitations to those not yet reached
+بانتظار	Pending
+· دخل	· Entered
+إعادة	Resend
+اسم الضيف	Guest name
+← رجوع	← Back
+رابط ماسح البوابة (شاركه مع المشرفين):	Gate scanner link (share it with supervisors):
+يظهر للضيف في صفحة بطاقته · PNG/JPG/WEBP حتى 3 ميجابايت	Shown to the guest on their card page · PNG/JPG/WEBP up to 3 MB
+إضافة دفعة (سطر لكل ضيف: الاسم, الجوال, المرافقون)	Add a batch (one line per guest: name, mobile, companions)
+استيراد	Import
+أُرسلت {} · فشلت {} · المتبقي {}	Sent {} · failed {} · remaining {}
+طلباتي وتتبّعها	My orders and tracking
+المطلوب	Required
+قيد مراجعة فريق التصميم	Under review by the design team
+فريق التصميم يعدّل التصميم	The design team is editing the design
+بانتظار اعتماد العميل	Awaiting customer approval
+طُلبت تعديلات	Changes requested
+مرفوض	Rejected
+بدأت المراجعة الداخلية	Internal review started
+طلب فريق التصميم تعديلاً	The design team requested a change
+عاد للتعديل	Returned for changes
+أُرسل للعميل للاعتماد	Sent to the customer for approval
+اعتمده العميل	Approved by the customer
+طلب العميل تعديلات	The customer requested changes
+ملاحظة: إرسال	Note: sent
+تعيين مصمم	Designer assigned
+أُنشئت نسخة جديدة	A new version was created
+المصمم	Designer
+عبارة الافتتاح	Opening phrase
+رابط الموقع على الخريطة	Venue link on the map
+رسالة الترحيب	Welcome message
+الزي المطلوب	Dress code
+عبارة الختام	Closing phrase
+وقت الفعالية (من – إلى)	Event time (from – to)
+برنامج مختصر (افصل البنود بفاصلة منقوطة ؛)	Short agenda (separate items with a semicolon ;)
+ملاحظة الدخول	Entry note
+رقم التواصل للاستفسار	Inquiry contact number
+ذهبي	Gold
+زمردي	Emerald
+وردي	Rose
+كحلي	Navy
+عاجي	Ivory
+برقوقي	Plum
+عنابي	Maroon
+أخضر مريمي	Sage green
+فحمي	Charcoal
+أزرق	Blue
+تركوازي	Turquoise
+نحاسي	Copper
+رمادي	Grey
+المناسبة غير موجودة.	The occasion does not exist.
+رجوع	Back
+قوالب مخصصة للفعاليات والمؤتمرات.	Templates made for events and conferences.
+قوالب مخصصة للمناسبات الخاصة.	Templates made for private occasions.
+اختر تصميم دعوة «{}»	Choose the invitation design for “{}”
+{} اختر الأقرب لك، ثم عدّل النصوص وأرسلها للمراجعة والاعتماد.	{} Choose the closest to your taste, then edit the texts and send it for review and approval.
+✓ المعتمدة	✓ Approved
+النسخة {} — {}{}	Version {} — {}{}
+النسخة	Version
+الألوان	Colours
+إظهار البسملة	Show the Basmala
+حفظ ومعاينة	Save and preview
+اكتب التعديلات المطلوبة بالتفصيل	Write the required changes in detail
+قرارك على هذا التصميم	Your decision on this design
+راجع التصميم بعناية: بعد الاعتماد لا يمكن تعديله، وأي تغيير لاحق يحتاج نسخة جديدة واعتماداً جديداً.	Review the design carefully: after approval it cannot be edited, and any later change needs a new version and approval.
+أؤكد أنني راجعت الدعوة وأن البيانات صحيحة	I confirm I reviewed the invitation and the details are correct
+اعتماد التصميم	Approve design
+ملاحظاتك	Your notes
+طلب تعديلات	Request changes
+رفض التصميم	Reject design
+هذا هو التصميم المعتمد للإرسال.	This is the approved design for sending.
+نسخة معتمدة سابقة.	A previously approved version.
+اعتُمد في {}	Approved on {}
+إنشاء نسخة جديدة للتعديل	Create a new version to edit
+فتح النسخة الجديدة ({})	Open the new version ({})
+إنشاء نسخة جديدة	Create a new version
+فريق التصميم يعمل على تعديل التصميم قبل إرساله لك.	The design team is editing the design before sending it to you.
+تصميمك قيد المراجعة لدى فريق التصميم، وسنخبرك فور جاهزيته للاعتماد.	Your design is under review by the design team; we will tell you as soon as it is ready for approval.
+· مقفلة	· Locked
+← لوحة المناسبات	← Occasions dashboard
+النسخة {}{}	Version {}{}
+أُرسل التصميم للمراجعة	The design was sent for review
+اكتب ملاحظاتك أولاً	Write your notes first
+رفض هذا التصميم؟	Reject this design?
+تم اعتماد التصميم	Design approved
+تم إرسال ملاحظاتك	Your notes were sent
+سبب إلغاء الاعتماد؟	Reason for revoking approval?
+زفاف وخطوبة	Wedding and engagement
+تخرج	Graduation
+مولود	Newborn
+عام	General
+مؤتمرات وقمم	Conferences and summits
+حفلات رسمية	Formal events
+ورش ومنتديات	Workshops and forums
+إطلاق منتجات	Product launches
+معارض	Exhibitions
+الفعاليات والمؤتمرات	Events and conferences
+لا توجد تصاميم.	No designs.
+مرحباً، أرغب في طلب تصميم الدعوة رقم {}.	Hello, I would like to order invitation design no. {}.
+اطلب عبر واتساب	Order via WhatsApp
+← السابق	← Previous
+التالي →	Next →
+استخدم هذا التصميم	Use this design
+قيد التجهيز	Preparing
+جاهزة	Ready
+مجدولة	Scheduled
+في طابور الإرسال	In the sending queue
+جارٍ الإرسال	Sending
+إعادة المحاولة	Retrying
+تعذّر الوصول	Unreachable
+أُلغيت	Cancelled
+رسائل SMS	SMS messages
+البريد الإلكتروني	Email
+مشاركة يدوية (رابط لكل ضيف)	Manual sharing (a link per guest)
+معتمدة · النسخة {}	Approved · version {}
+تغيّرت بعد الاعتماد (آخر اعتماد: النسخة {})	Changed after approval (last approval: version {})
+غير معتمدة	Not approved
+لا يوجد ضيوف بعد.	No guests yet.
+صحّح بيانات الضيوف الناقصة أو احذفهم قبل الاعتماد.	Fix or delete guests with missing data before approval.
+لا يمكن الإرسال بعد:	Cannot send yet:
+حالة التسليم	Delivery status
+الردود والحضور	Replies and attendance
+التذكير والتحليلات	Reminders and analytics
+بحث بالاسم أو الجوال	Search by name or mobile
+اسم المجموعة	Group name
+الإرسال — «{}»	Sending — “{}”
+١) جهّز قائمة المدعوين واعتمدها · ٢) افحص التصميم المعتمد · ٣) فوّض الإرسال صراحةً	1) Prepare and approve the invitee list · 2) Check the approved design · 3) Explicitly authorize sending
+قائمة المدعوين	Invitee list
+شخص مع المرافقين	people including companions
+بيانات ناقصة	Missing data
+كل المجموعات	All groups
+بدون مجموعة	No group
++ ضيف	+ Guest
+المجموعات	Groups
+استيراد من ملف Excel / CSV	Import from Excel / CSV
+الأعمدة: الاسم، الجوال، المرافقون، المجموعة، البريد (يُتعرَّف عليها من العناوين). الحد 900 كيلوبايت و2000 صف.	Columns: name, mobile, companions, group, email (recognized from headers). Limit 900 KB and 2000 rows.
+{} محدد	{} selected
+نقل للمجموعة	Move to group
+تعيين المرافقين	Set companions
+المجموعة	Group
+الاعتماد: {}	Approval: {}
+اعتماد قائمة المدعوين	Approve invitee list
+تفويض الإرسال	Sending authorization
+تفويضات الإرسال السابقة	Previous sending authorizations
+· {} بلا وسيلة تواصل	· {} without a contact method
+· {} أُدرجوا مسبقاً	· {} already listed
+{} مستلم مؤهل{}{}	{} eligible recipients{}{}
+التصميم المعتمد: النسخة {} · القائمة المعتمدة: النسخة {} ({} ضيف)	Approved design: version {} · approved list: version {} ({} guests)
+قنوات الإرسال	Sending channels
+رسالة SMS احتياطية	Backup SMS
+تُرسل فقط لمن تفشل رسالة واتساب له (بدلاً من إرسالها للجميع)	Sent only to those whose WhatsApp message fails (instead of to everyone)
+الآن	Now
+جدولة	Schedule
+أفوّض إرسال هذه الدعوة بالتصميم المعتمد إلى المستلمين المعتمدين عبر القنوات المحددة	I authorize sending this invitation, with the approved design, to the approved recipients through the selected channels
+تفويض وإرسال الآن	Authorize and send now
+تفويض وجدولة	Authorize and schedule
+(SMS احتياطي)	(backup SMS)
+روابط المشاركة	Share links
+إلغاء التفويض	Cancel authorization
+قيد التجهيز…	Preparing…
+سبب الإلغاء: {}	Cancellation reason: {}
+تفويض #{}	Authorization #{}
+{} · {} · {}{} · تصميم {} · قائمة {}	{} · {} · {}{} · design {} · list {}
+محدد	selected
+حذف الضيوف المحددين؟	Delete the selected guests?
+المرافقون	Companions
+إضافة ضيف	Add guest
+إضافته رغم ذلك؟	Add it anyway?
+تعديل ضيف	Edit guest
+إعادة تسمية	Rename
+لا مجموعات.	No groups.
+مجموعة جديدة	New group
+الاسم الجديد	New name
+حذف المجموعة؟ يبقى ضيوفها بلا مجموعة.	Delete the group? Its guests remain without a group.
+غير صالح	Invalid
+يطابق «{}»	Matches “{}”
+صف ·	row ·
+{} جاهز	{} ready
+{} غير صالح	{} invalid
+{} مكرر	{} duplicate
+· المتاح في الباقة: {}	· Available in package: {}
+إضافة المكرر أيضاً	Add duplicates too
+استيراد الصفوف الصالحة	Import valid rows
+· فوق الحد	· over the limit
+أُضيف {} · غير صالح {} · مكرر {}{}	Added {} · invalid {} · duplicate {}{}
+تم اعتماد القائمة	List approved
+{} رسالة مؤهلة · التكلفة التقديرية: {} ريال	{} eligible messages · estimated cost: SAR {}
+تم التفويض — جارٍ تجهيز الدعوات	Authorized — preparing invitations
+ما الذي تريد تعديله قبل الإرسال؟	What would you like to change before sending?
+سُجّلت ملاحظاتك	Your notes were recorded
+سبب إلغاء التفويض؟	Reason for cancelling the authorization?
+محاولات	Attempts
+آخر تحديث	Last update
+(احتياطي)	(backup)
+قُرئت	Read
+«وصلت» تُسجَّل فقط بإثبات من مزوّد الرسائل. المشاركة اليدوية تُسجَّل «أُرسلت» ولا تُعد وصولاً مؤكداً.	“Arrived” is recorded only with proof from the message provider. Manual sharing is recorded as “Sent” and is not a confirmed arrival.
+سجل التسليم	Delivery log
+محاولات المزوّد	Provider attempts
+قُبلت	Accepted
+جارية	In progress
+لا محاولات.	No attempts.
+روابط المشاركة اليدوية	Manual share links
+انسخ رابط كل ضيف وأرسله بنفسك، ثم اضغط «تمت المشاركة». لا نستطيع التأكد من وصولها.	Copy each guest's link and send it yourself, then press “Shared”. We cannot confirm it arrived.
+تمت المشاركة	Shared
+نسخ الرابط	Copy link
+تم النسخ	Copied
+انسخ الرابط	Copy the link
+سُجّلت المشاركة	Sharing recorded
+لا يوجد تفويض إرسال ساري	No valid sending authorization
+انتهت مهلة الرد	The reply deadline has passed
+لا يوجد من يحتاج تذكيراً الآن	No one needs a reminder now
+>تذكير غير المجيبين (	>Remind non-responders (
+يُرسل عبر نفس القناة التي وصلت منها الدعوة وبنفس التفويض	Sent through the same channel the invitation arrived on, under the same authorization
+الحد الأقصى	Maximum
+تذكيرات لكل مدعو وبفاصل	reminders per invitee, at least
+ساعة على الأقل.	hours apart.
+التذكير التلقائي: قبل المهلة بـ	Automatic reminder: before the deadline by
+(أُرسل)	(sent)
+الوسيط لزمن الرد	Median reply time
+مدعو أُرسل له تذكير	invitees reminded
+ردّوا بعد التذكير	replied after the reminder
+أُرسلت أو سُلّمت	Sent or delivered
+القناة اليدوية لا تُحتسب «سُلّمت» لأن التسليم لا يمكن إثباته.	The manual channel is not counted as “delivered” because delivery cannot be proven.
+النشاط اليومي	Daily activity
+اليوم	Day
+ردود	Replies
+حضور	Attendance
+إرسال تذكير إلى	Send a reminder to
+من المدعوين الذين لم يردّوا؟	invitees who have not replied?
+جارٍ إرسال التذكير	Sending the reminder
+مدعو	invitee
+وصلت (بإثبات)	Arrived (with proof)
+فتحوا الدعوة	Opened the invitation
+شخص مؤكد مع المرافقين	confirmed people including companions
+دخلوا فعلياً	actually entered
+لم يحضروا	did not attend
+قواعد الرد والحضور	Reply and attendance rules
+آخر موعد للرد	Reply deadline
+إغلاق الحضور (بعده يُعدّ الغائب «لم يحضر»)	Close attendance (after it, absentees count as “did not attend”)
+تذكير تلقائي قبل المهلة بـ (ساعات، فارغ = بدون)	Automatic reminder before the deadline (hours, empty = none)
+السماح بالرد «ربما»	Allow “Maybe” replies
+تسجيل الخروج عند البوابة	Check-out at the gate
+السماح بإعادة الدخول	Allow re-entry
+الرد	Reply
+رد نيابةً	Reply on behalf
+إدخال يدوي	Manual entry
+الرد والحضور حالتان مستقلتان: يمكن إدخال من اعتذر، وقد لا يحضر من أكّد. «رد نيابةً» و«إدخال يدوي» يُسجَّلان باسمك مع السبب.	Reply and attendance are independent: someone who declined can be admitted, and someone who confirmed may not come. “Reply on behalf” and “Manual entry” are recorded in your name with the reason.
+حُفظت القواعد	Rules saved
+تسجيل رد «	Record reply “
+» نيابةً عنه	” on their behalf
+عدد المرافقين	Number of companions
+السبب (مثلاً: اتصل بي)	Reason (e.g. they called me)
+سُجّل الرد	Reply recorded
+إدخال «	Admit “
+» يدوياً	” manually
+عدد الداخلين	Number entering
+السبب (مثلاً: فقد هاتفه)	Reason (e.g. lost phone)
+سُجّل الدخول	Entry recorded
+غير متوفر	Not available
+(ثابت)	(fixed)
+لكل	per
+(إضافة)	(add-on)
+(لكل وحدة)	(per unit)
+— مستويات الخيار{}	— option levels{}
+ذروة	peak
+حجب	block
+عنوان العرض	Offer title
+باقات الدعوات (تسعيرة المنصة)	Invitation packages (platform pricing)
+أولوية الظهور (الأصغر أولاً)	Display priority (lower first)
+نوع التسعير	Pricing type
+حاسبة (أسعار محددة)	Calculator (fixed prices)
+بطلب عرض سعر	Quotation on request
+أقل كمية/عدد	Minimum quantity
+أقصى كمية/عدد	Maximum quantity
+مدة التجهيز (يوم)	Preparation time (days)
+العربون %	Deposit %
+سعر ابتدائي للعرض	Offer starting price
+إلى	to
+وحدة السعر	Price unit
+مستوى الجودة	Quality level
+وصف العرض	Offer description
+المدن المغطاة	Covered cities
+(مفصولة بفاصلة؛ فارغ = كل المدن)	(comma separated; empty = all cities)
+أسعار هذا العرض	Prices of this offer
+(اترك الحقل فارغاً لما لا تقدمه)	(leave empty what you do not provide)
+قواعد إضافية	Additional rules
+خصم ترويجي %	Promotional discount %
+حد أدنى للطلب (ر.س)	Minimum order (SAR)
+رسوم المدن/النقل	City / transport fees
+(سطر لكل مدينة: المدينة=الرسوم)	(a line per city: city=fee)
+شرائح الكمية	Quantity tiers
+(سطر: من الكمية=سعر الوحدة)	(a line: from quantity=unit price)
+المميزات	Features
+(سطر لكل ميزة؛ ابدأ بـ «-» للميزة غير المتوفرة)	(a line per feature; start with “-” for an unavailable one)
+التوافر والمواسم	Availability and seasons
+(سطر: حجب|من|إلى|ملاحظة — أو — ذروة|من|إلى|نسبة الزيادة%|ملاحظة؛ التاريخ بصيغة 2027-06-30)	(a line: block|from|to|note — or — peak|from|to|increase %|note; date as 2027-06-30)
+الشروط	Terms
+سياسة الإلغاء	Cancellation policy
+مشمول	Included
+تعذر تحميل العروض حالياً، حاول مرة أخرى.	Could not load offers right now, try again.
+الخدمة	Service
+الأقل سعراً لدى كل مقدّم	Lowest price per provider
+أي مدينة	Any city
+الأقل سعراً	Lowest price
+الأعلى جودة	Highest quality
+السعر لمواصفاتك	Price for your specifications
+ر.س	SAR
+خصم ({}%)	Discount ({}%)
+ضريبة القيمة المضافة ({}%)	VAT ({}%)
+غير متوفر لدى المقدّم: {}	Not offered by this provider: {}
+تفاصيل السعر	Price details
+مدة التجهيز: {} يوم	Preparation time: {} days
+عربون الحجز: {}%	Booking deposit: {}%
+الإلغاء:	Cancellation:
+شروط الحجز والإلغاء	Booking and cancellation terms
+أضف للسلة	Add to cart
+مقدمة من المنصة	Provided by the platform
+ارحبوا	arrhiboo
+عن المورد	About the supplier
+قارن	Compare
+لا توجد عروض معتمدة لهذه الخدمة حالياً.	No approved offers for this service right now.
+{} عرض · {} متاح بهذه المواصفات	{} offers · {} available with these specifications
+اختر عرضاً آخر على الأقل للمقارنة.	Choose at least one more offer to compare.
+الأقل	Lowest
+مدة التجهيز	Preparation time
+العربون	Deposit
+الإلغاء	Cancellation
+مقارنة العروض المختارة	Compare selected offers
+أُضيف إلى السلة	Added to cart
+بعد خصم الباقة {}%	After the {}% package discount
+إجمالي الباقة	Package total
+احجز الباقة	Book the package
+باقات جاهزة	Ready packages
+باقات تجمع عدة مقدّمي خدمة بخصم واحد	Packages combining several providers with one discount
+الباقة غير متاحة حالياً.	The package is currently unavailable.
+تصفح الخدمات	Browse services
+خصم الباقة ({}%)	Package discount ({}%)
+الضريبة	Tax
+تغيّر السعر من {} إلى	The price changed from {} to
+. يلزم موافقتك لإكمال الحجز.	. Your approval is needed to complete the booking.
+{} — أزله أو اختر عرضاً آخر.	{} — remove it or choose another offer.
+إزالة	Remove
+السلة فارغة.	The cart is empty.
+أوافق على الأسعار المحدّثة أعلاه	I accept the updated prices above
+مدينة المناسبة	Occasion city
+ملاحظات (اختياري)	Notes (optional)
+بيانات الحجز	Booking details
+ريال سعودي	Saudi riyal
+أوافق على شروط الحجز وسياسة الإلغاء للعروض المختارة	I accept the booking terms and cancellation policy of the selected offers
+تأكيد الحجز	Confirm booking
+تُثبَّت الأسعار والشروط لحظة التأكيد ولا تتأثر بأي تعديل لاحق.	Prices and terms are locked at confirmation and are not affected by later changes.
+تعذر إتمام الحجز	Could not complete the booking
+رقم المتابعة:	Tracking number:
+تتبّع طلبك	Track your order
+{}: سيتواصل معك فريقنا	{}: our team will contact you
+تم تسجيل الحجز رقم {}	Booking no. {} recorded
+الإجمالي {} — ثُبّتت الأسعار والمواصفات. تواصل مع كل مقدّم خدمة لتأكيد الموعد والعربون:	Total {} — prices and specifications are locked. Contact each provider to confirm the date and deposit:
+بدء	Start
+المتطلبات	Requirements
+التسعير	Pricing
+تأكيدك	Your confirmation
+التأكيد	Confirmation
+التنفيذ	Execution
+التقييم	Rating
+الإغلاق	Closing
+مطلوب منك:	Required from you:
+الخطوة التالية:	Next step:
+تأكيد عرض السعر	Confirm the quotation
+لدي مشكلة في الطلب	I have a problem with the order
+كيف كانت تجربتك؟	How was your experience?
+المتبقي	Remaining
+سيُسترجع لك	Will be refunded to you
+ضيوف: {} · وصلتهم الدعوة: {} · قبلوا: {} · حضروا: {}	Guests: {} · received: {} · accepted: {} · attended: {}
+رسالة لفريق الخدمة بخصوص هذا الطلب	Message to the service team about this order
+إرسال	Send
+الخدمات	Services
+الجهة المنفّذة	Executing party
+المبالغ	Amounts
+سجل الطلب	Order log
+تم تأكيد الطلب	Order confirmed
+سبب الإلغاء	Cancellation reason
+تم إلغاء الطلب	Order cancelled
+اشرح المشكلة	Describe the problem
+تم فتح نزاع وسيتواصل معك فريقنا	A dispute was opened and our team will contact you
+ملاحظة (اختياري)	Note (optional)
+شكراً لتقييمك	Thanks for your rating
+تم القبول	Accepted
+ما التعديل المطلوب؟	What change do you need?
+أُرسل طلب التعديل	Change request sent
+أُرسلت رسالتك	Your message was sent
+أدخل بريداً إلكترونياً صحيحاً (مثال: name@example.com)	Enter a valid email (e.g. name@example.com)
+أدخل رقم جوالك (مثال: 05xxxxxxxx) أو بريدك الإلكتروني	Enter your mobile (e.g. 05xxxxxxxx) or your email
+إعادة الإرسال بعد {} ث	Resend in {}s
+إعادة إرسال الرمز	Resend code
+05xxxxxxxx أو name@example.com	05xxxxxxxx or name@example.com
+رقم الجوال أو البريد الإلكتروني	Mobile number or email
+إرسال رمز التحقق	Send verification code
+سيصلك رمز من 6 أرقام على واتساب إن أدخلت رقم جوال، أو على بريدك الإلكتروني. بالمتابعة توافق على	You will receive a 6-digit code on WhatsApp if you entered a mobile number, or by email. By continuing you accept the
+و	and
+الخصوصية	Privacy
+أو	or
+حسابك جديد — أكمل بياناتك لإنشاء الحساب.	Your account is new — complete your details to create it.
+أكمل بياناتك	Complete your details
+إلى بريدك الإلكتروني	to your email
+على واتساب إلى	on WhatsApp to
+تغيير البريد	Change email
+تغيير الرقم	Change number
+إن لم تجده، تفقّد البريد غير الهام (Spam).	If you do not see it, check your spam folder.
+وضع التطوير — رمزك:	Development mode — your code:
+أرسلنا رمز التحقق {}	We sent the verification code {}
+رمز التحقق	Verification code
+تأكيد ودخول	Confirm and sign in
+أُرسل رمز جديد	A new code was sent
+أدخل رمز التحقق المكوّن من 6 أرقام الذي وصلك	Enter the 6-digit code you received
+أكمل بياناتك:	Complete your details:
+إكمال التسجيل	Complete registration
+بريدك	Your email
+رقمك	Your number
+اسم النشاط / المتجر	Business / store name
+اختر التصنيف	Choose a category
+{} جديد — أكمل بياناتك لإنشاء الحساب.	{} is new — complete your details to create the account.
+أضف بريدك الإلكتروني	Add your email
+لتتمكن من الدخول به أيضاً.	So you can also sign in with it.
+أضف رقم جوالك	Add your mobile number
+لتتمكن من الدخول به أيضاً واستلام تحديثات الطلبات على واتساب.	So you can also sign in with it and receive order updates on WhatsApp.
+{} سنرسل رمز تحقق إليه.	{} We will send it a verification code.
+إرسال الرمز	Send code
+الرمز المكوّن من 6 أرقام	6-digit code
+أرسلنا رمزاً إلى	We sent a code to
+تأكيد	Confirm
+تغيير	Change
+تم الربط ✓	Linked ✓
+لم تُحدَّد	Not set
+✅ سأحضر	✅ I will attend
+🙏 أعتذر	🙏 I apologize
+حالتك:	Your status:
+آخر موعد للرد: {}	Reply deadline: {}
+عدد المرافقين الذين سيحضرون	Number of companions attending
+🤔 ربما	🤔 Maybe
+انتهت مهلة الرد على الدعوة.	The invitation reply deadline has passed.
+يتشرف {} بدعوتكم لحضور	{} is honoured to invite you to
+الموقع على الخريطة	Location on the map
+يحق لكم اصطحاب {} مرافق	You may bring {} companions
+دعوة لفرد واحد	Invitation for one person
+تم استخدام البطاقة	The card has been used
+اكتب تهنئتك…	Write your greeting…
+أو الصق رمز/رابط البطاقة	Or paste the card code/link
+عدد	Count
+تحقق	Check
+داخل القاعة:	Inside the hall:
+من {}	of {}
+دخل {} · المتبقي {}	Entered {} · remaining {}
+رابط الماسح غير صالح أو المناسبة غير مفعّلة.	The scanner link is invalid or the occasion is not active.
+المتصفح لا يدعم المسح بالكاميرا، استخدم الإدخال اليدوي.	The browser does not support camera scanning; use manual entry.
+تعذر تشغيل الكاميرا (يتطلب HTTPS وإذن الكاميرا).	Could not start the camera (requires HTTPS and camera permission).
+إضافات اختيارية	Optional extras
+ملخص التكلفة	Cost summary
+الإجمالي التقديري	Estimated total
+اطلب الحجز بهذه التفاصيل	Request a booking with these details
+التكلفة تقديرية وتؤكَّد مباشرة مع مقدّم الخدمة.	The cost is an estimate confirmed directly with the provider.
+السلام عليكم، أرغب بحجز خدمة «{}» عبر ارحبوا بالتفاصيل التالية:	Hello, I would like to book “{}” via arrhiboo with the following details:
+الإجمالي التقديري: {} ر.س	Estimated total: SAR {}
+بوابة الشركاء	Partner portal
+اعرض خدماتك لآلاف العملاء	Show your services to thousands of customers
+أدخل رقم جوالك أو بريدك الإلكتروني لنرسل لك رمز التحقق. إن كان نشاطك جديداً سنسجّله بعد التحقق، ويُعتمد من الإدارة قبل ظهوره في الدليل.	Enter your mobile number or email to receive the verification code. If your business is new we register it after verification, and management approves it before it appears in the directory.
+تعذر قراءة الصورة	Could not read the image
+تعذر تصغير الصورة بما يكفي	Could not shrink the image enough
+تعذر قراءة الملف	Could not read the file
+مدة الفيديو أطول من {} ثانية، قصّه أولاً	The video is longer than {} seconds; trim it first
+هذا المتصفح لا يدعم ضغط الفيديو — استخدم Chrome أو ارفع ملفاً مضغوطاً أصغر من	This browser cannot compress video — use Chrome or upload a compressed file smaller than
+ميجابايت	MB
+الفيديو كبير حتى بعد الضغط، اختر مقطعاً أقصر	The video is too large even after compression; choose a shorter clip
+مدة الملف الصوتي أطول من {} دقائق	The audio file is longer than {} minutes
+هذا المتصفح لا يدعم ضغط الصوت — ارفع ملفاً مضغوطاً (MP3) أصغر من	This browser cannot compress audio — upload a compressed (MP3) file smaller than
+الملف كبير حتى بعد الضغط	The file is too large even after compression
+فارغ = لا يظهر	Empty = hidden
+(سعر ثابت)	(fixed price)
+إضافة اختيارية	Optional extra
+— يختار العميل واحداً{}	— the customer chooses one{}
+الصور	Images
+تُحوَّل تلقائياً إلى WebP لتقليل الحجم	Automatically converted to WebP to reduce size
+مقاطع الفيديو	Videos
+تُضغط تلقائياً (حتى {} ثانية)	Compressed automatically (up to {} seconds)
+الملفات الصوتية	Audio files
+تُضغط تلقائياً (حتى {} دقائق) — مثل نماذج الزفات	Compressed automatically (up to {} minutes) — such as zaffa samples
+{} م.ب	{} MB
+السعر ر.س	Price SAR
+ماذا تشمل؟	What does it include?
+بانتظار اعتماد الإدارة	Awaiting management approval
+جهّز ملفك بالصور والأسعار، وسيظهر في الدليل بعد الاعتماد.	Prepare your profile with photos and prices; it appears in the directory after approval.
+معتمد ومنشور	Approved and published
+معاينة صفحتي	Preview my page
+عرض صفحتي	View my page
+اسم النشاط	Business name
+مناطق الخدمة (مثال: الرياض وجدة)	Service areas (e.g. Riyadh and Jeddah)
+حساب انستغرام (اختياري)	Instagram account (optional)
+وصف الخدمة وما يميزك	Service description and what sets you apart
+اكتب نبذة عن عملك، سنوات الخبرة، أسلوبك…	Write about your work, experience and style…
+السعر يبدأ من (ر.س)	Price starts from (SAR)
+إلى (ر.س) — اختياري	To (SAR) — optional
+وحدة السعر (مثال: للحفل، للقطعة، للساعة)	Price unit (e.g. per party, per piece, per hour)
+مدة التجهيز من تاريخ الحجز (بالأيام)	Preparation time from booking date (days)
+نسبة العربون % — اختياري	Deposit % — optional
+ملاحظات السعر (ما يشمله وما لا يشمله)	Price notes (what is and is not included)
+مثال: السعر لا يشمل النقل خارج المدينة	e.g. The price does not include transport outside the city
++ إضافة باقة	+ Add package
+الشروط وسياسة الإلغاء والتعديل	Terms, cancellation and changes policy
+مثال: لا يُسترد العربون بعد بدء التنفيذ	e.g. The deposit is non-refundable once work starts
+بيانات الخدمة	Service details
+التسعير والتجهيز	Pricing and preparation
+أسعار الحاسبة الذكية	Smart calculator prices
+تظهر في صفحتك حاسبة يختار فيها العميل ما يناسبه ويرى التكلفة التقديرية فوراً، ثم يراسلك بالتفاصيل عبر واتساب. أدخل سعرك لكل بند بالريال، والبند الفارغ لا يظهر للعميل.	Your page shows a calculator where customers choose and see the estimate instantly, then message you on WhatsApp. Enter your price for each item in SAR; empty items are hidden.
+(حتى 6)	(up to 6)
+حفظ البيانات	Save details
+الأعمال والمرفقات	Work and attachments
+الصورة الأولى هي غلاف بطاقتك في الدليل. أبقِ الصفحة ظاهرة أثناء ضغط الفيديو أو الصوت.	The first image is your card cover in the directory. Keep the page visible while video or audio compresses.
+تم حفظ البيانات	Details saved
+حذف هذا الملف؟	Delete this file?
+المتاح {} فقط — سيُرفع أول {}	Only {} available — the first {} will be uploaded
+جارٍ التجهيز…	Preparing…
+جارٍ الضغط… {}%	Compressing… {}%
+جارٍ الرفع ({} ك.ب)…	Uploading ({} KB)…
+تأكيد الاستلام	Confirm receipt
+متأخر	Late
+لا توجد طلبات مسندة حالياً.	No assigned orders right now.
+الطلبات المسندة إليك ({})	Orders assigned to you ({})
+تظهر هنا البنود بعد تأكيد الطلب واستلام الدفعة المطلوبة من العميل. حدّث حالة كل بند ليتابعها العميل والإدارة.	Items appear here after the order is confirmed and the required payment received. Update each item's status so the customer and management can follow it.
+الخطوة التالية	Next step
+سبب عدم التوفر (يصل للإدارة والعميل)	Reason for unavailability (sent to management and customer)
+ملاحظة للعميل (اختياري)	Note to the customer (optional)
+موقوف من الإدارة	Suspended by management
+تفعيل التوافر	Enable availability
+حجوزات عروضي	Bookings of my offers
+المبلغ المثبّت	Locked amount
+عروضي وأسعاري	My offers and prices
+لكل خدمة تقدّمها عرضٌ مستقل بأسعاره ومميزاته وتوافره، ويظهر للعملاء مقارناً بعروض الآخرين. العروض الجديدة تُراجع من الإدارة قبل ظهورها.	Each service you provide has its own offer with prices, features and availability, shown to customers compared with others. New offers are reviewed by management before appearing.
++ عرض جديد في خدمة أخرى أو بمستوى مختلف	+ New offer in another service or at a different level
+حُفظت — نسخة تسعير جديدة	Saved — new pricing version
+حذف العرض؟	Delete the offer?
+عرض جديد	New offer
+متابعة	Continue
+عرض جديد —	New offer —
+أُرسل للاعتماد	Sent for approval
+حتى 50 ضيفاً مجاناً مع بطاقات باركود وماسح البوابة والإرسال من واتسابك	Up to 50 guests free with QR cards, gate scanner and sending from your WhatsApp
+اكتب رقم جوالك في ملاحظات الحوالة، ثم أدخل اسم المحوّل ورقم العملية لتأكيد طلبك.	Write your mobile number in the transfer notes, then enter the sender name and transaction number to confirm your order.
+مرحباً {name}،	Hello {name},
+يسعدنا دعوتكم لـ {event} بتاريخ {date}.	We are delighted to invite you to {event} on {date}.
+بطاقتكم وتأكيد الحضور:	Your card and RSVP:
+أهلاً {name}، تم تفعيل مناسبتكم. لوحة التحكم: {link}	Hello {name}, your occasion is activated. Dashboard: {link}
+قيمة غير صالحة: {}	Invalid value: {}
+إرسال الدعوات عبر الواتساب	Sending invitations on WhatsApp
+تأكيد الحضور (RSVP)	Attendance confirmation (RSVP)
+الباركود الذكي والماسح	Smart QR code and scanner
+أدخل اسم المناسبة وتاريخها	Enter the occasion name and date
+الباقة المجانية غير متاحة حالياً	The free package is currently unavailable
+الباقة المجانية متاحة لمناسبة واحدة لكل حساب	The free package is for one occasion per account
+تعذر إتمام عملية الدفع، حاول لاحقاً	Could not complete the payment, try later
+التحويل البنكي غير متاح	Bank transfer is not available
+أدخل اسم المحوّل ورقم العملية	Enter the sender name and transaction number
+لهذا الضيف دعوة قيد الإرسال — ألغِ تفويض الإرسال أولاً	This guest has an invitation being sent — cancel the sending authorization first
+الإرسال الآلي غير متاح لهذه المناسبة	Automatic sending is not available for this occasion
+ارفع صورة PNG أو JPG أو WEBP	Upload a PNG, JPG or WEBP image
+حجم الصورة يجب ألا يتجاوز 3 ميجابايت	The image must not exceed 3 MB
+للمناسبة اعتمادات وتفويضات إرسال محفوظة كسجل ولا يمكن حذفها	The occasion has approvals and sending authorizations kept as records and cannot be deleted
+حُذف الطلب من الإدارة	The order was deleted by management
+النسبة يجب أن تكون بين 0 و 100	The percentage must be between 0 and 100
+الكود: 3-20 حرفاً إنجليزياً أو أرقاماً	Code: 3-20 English letters or digits
+الكود مستخدم مسبقاً	The code is already used
+لا يوجد حساب بهذا الجوال. يجب أن يسجّل أولاً.	No account with this mobile. They must register first.
+الربط غير مكتمل أو غير مفعّل	The connection is incomplete or not enabled
+أدخل رقماً صحيحاً بالصيغة الدولية	Enter a valid number in international format
+ضيف تجريبي	Test guest
+مناسبة تجريبية	Test occasion
+الرابط (slug) مستخدم مسبقاً	The link (slug) is already used
+رابط الشعار يجب أن يبدأ بـ https://	The logo link must start with https://
+نص الرأي مطلوب	The review text is required
+خطأ في الخادم	Server error
+اسم النشاط مطلوب	Business name is required
+تصنيف غير صحيح	Invalid category
+رقم الجوال غير صحيح	Invalid mobile number
+الجوال مستخدم لحساب آخر	The mobile is used by another account
+الملف أكبر من الحد المسموح	The file exceeds the allowed size
+نوع غير معروف	Unknown type
+الصورة يجب أن تكون WebP أو JPG	The image must be WebP or JPG
+الفيديو يجب أن يكون MP4 أو WebM	The video must be MP4 or WebM
+الملف الصوتي يجب أن يكون MP3 أو M4A أو OGG أو WebM	The audio file must be MP3, M4A, OGG or WebM
+الحجم الأقصى {} ميجابايت بعد الضغط	Maximum {} MB after compression
+صور	images
+مقاطع فيديو	videos
+ملفات صوتية	audio files
+اسم التصنيف مطلوب	Category name is required
+يوجد شركاء في هذا التصنيف — أوقفه بدل الحذف	There are partners in this category — disable it instead of deleting
+الاسم والتصنيف مطلوبان	Name and category are required
+كلمة مرور الشريك 6 أحرف على الأقل	Partner password must be at least 6 characters
+للشريك حجوزات سابقة — أوقفه بدل الحذف	The partner has previous bookings — disable instead of deleting
+عروض الشريك ضمن باقات — أزلها من الباقات أولاً	The partner's offers are in packages — remove them first
+دعوة زفاف فيصل ونورة	Faisal & Noura's wedding invitation
+يتشرف فيصل ونورة بدعوتكم لحضور حفل زفافهما	Faisal and Noura are honoured to invite you to their wedding
+فيصل & نورة	Faisal & Noura
+الجمعة 25 سبتمبر · قاعة الفلل – الرياض	Friday 25 September · Al-Filal Hall – Riyadh
+تفضلوا ببطاقة الدخول الخاصة بكم وأكدوا الحضور.	Please open your entry card and confirm your attendance.
+تأكيد الحضور واستلام بطاقة الدخول	Confirm attendance and receive the entry card
+سلمى خالد	Salma Khaled
+تتشرف عائلة العتيبي بدعوتكم لحضور حفل تخرّج ابنتهم	The Al-Otaibi family is honoured to invite you to their daughter's graduation party
+ريما العتيبي	Reema Al-Otaibi
+بكالوريوس الطب · الخميس 12 نوفمبر · قاعة الجامعة – الرياض	Bachelor of Medicine · Thursday 12 November · University Hall – Riyadh
+يسعدنا حضوركم ومشاركتنا فرحة التخرّج.	We are delighted by your presence and sharing our graduation joy.
+استقبال المولود يوسف	Welcoming baby Yousef
+أم عبدالله	Umm Abdullah
+يسعد أسرة القحطاني دعوتكم للاحتفاء بقدوم مولودهم	The Al-Qahtani family is pleased to invite you to celebrate their new baby
+يوسف	Yousef
+السبت 7 نوفمبر · حديقة الورد – جدة	Saturday 7 November · Rose Garden – Jeddah
+الحمد لله على سلامة الأم ووصول المولود، بانتظاركم.	Praise God for the mother's safety and the baby's arrival; we await you.
+احتفال اليوم الوطني	National Day celebration
+عبدالعزيز	Abdulaziz
+ندعوكم للاحتفال معنا باليوم الوطني السعودي الـ 96	We invite you to celebrate the 96th Saudi National Day with us
+وطن العزّ والفخر	A nation of glory and pride
+الأربعاء 23 سبتمبر · استراحة النخيل – الرياض	Wednesday 23 September · Al-Nakheel Resthouse – Riyadh
+أهلاً بكم، سنسعد بحضوركم لنحتفل معاً.	Welcome, we will be happy to celebrate together.
+متصل الآن	online
+مرحباً بك يا	Welcome,
+نماذج دعوات لمناسبات مختلفة	Sample invitations for different occasions
+من	from
+التجهيز خلال {} يوم	Ready within {} days
+قارن عروض مقدّمي الخدمة	Compare providers' offers
+حدّد مواصفاتك مرة واحدة، وستُحسب أسعار كل مقدّم خدمة بالمواصفات نفسها، مع توضيح الفروقات والمتاح وغير المتاح.	Set your specifications once and every provider's price is calculated on the same basis, showing differences and what is and is not available.
+جاري تحميل العروض…	Loading offers…
+ماذا تقدم المنصة؟	What does the platform offer?
+منظومة متكاملة لدعوات مناسبتك	A complete system for your occasion invitations
+من تصميم البطاقة إلى إرسالها ومتابعة الحضور وتنظيم الدخول، كل ما تحتاجه في منصة واحدة.	From designing the card to sending it, following attendance and organizing entry — everything in one platform.
+راحة بال تامة	Complete peace of mind
+لماذا تختار {} عبر ارحبوا؟	Why choose {} via arrhiboo?
+بسيطة وواضحة	Simple and clear
+كيف تتم الخدمة؟	How does the service work?
+مصممو الدعوات من شركائنا	Invitation designers among our partners
+شركاؤنا في {}	Our partners in {}
+لا يوجد شركاء في هذا التصنيف حالياً، وسيُضاف الشركاء قريباً.	No partners in this category yet; they will be added soon.
+شركاؤنا المعتمدون	Our approved partners
+الأعمال والأسعار ومدد التجهيز، وبخصومات لعملاء المنصة.	Work, prices and preparation times, with discounts for platform customers.
+هل تقدّم خدمة «{}»؟	Do you provide “{}”?
+سجّل نشاطك كشريك، وارفع صورك وأسعارك، وسيصل إليك العملاء مباشرة عبر الواتساب.	Register your business as a partner, upload photos and prices, and customers reach you directly on WhatsApp.
+انضم كشريك	Join as a partner
+دليل الخدمات	Service directory
+لا يوجد شركاء في هذا التصنيف حالياً.	No partners in this category yet.
+اختر التصنيف وتصفح الأعمال والأسعار ومدد التجهيز، واحسب تكلفة كل خدمة قبل الحجز.	Choose a category, browse work, prices and preparation times, and calculate each service's cost before booking.
+هل تقدم خدمة للأفراح؟	Do you provide a wedding service?
+سجّل كشريك وارفع أعمالك	Register as a partner and upload your work
+دليل مزودي خدمات حفلات الزواج: زفات، تجهيز حفلات، كروت، دعوات إلكترونية، ورود، شوكولاتة، فساتين.	Directory of wedding service providers: zaffas, party setup, cards, e-invitations, flowers, chocolate, dresses.
+السلام عليكم، تواصلت معكم عبر ارحبوا بخصوص:	Hello, I contacted you via arrhiboo about:
+معاينة: هذه الصفحة غير ظاهرة للعامة بعد (بانتظار اعتماد الإدارة أو موقوفة).	Preview: this page is not public yet (awaiting approval or suspended).
+صورة {}	Image {}
+عن الخدمة	About the service
+الشروط وسياسة الحجز	Booking terms and policy
+من {}{} ر.س{}	From {}{} SAR{}
+ملاحظات السعر	Price notes
+مدة التجهيز من تاريخ الحجز	Preparation time from booking date
+عربون الحجز	Booking deposit
+منطقة الخدمة	Service area
+حاسبة ذكية	Smart calculator
+اختر ما يناسبك وستظهر التكلفة التقديرية فوراً حسب أسعار {}.	Choose what suits you and the estimate appears instantly at {}'s prices.
+العودة إلى دليل الخدمات	Back to the service directory
+تواصل عبر واتساب	Contact on WhatsApp
+الأسعار تقديرية وتؤكَّد مباشرة مع مقدّم الخدمة.	Prices are estimates confirmed directly with the provider.
+السلة والحجز	Cart and booking
+السلة	Cart
+مراجعة العروض وتأكيد الحجز	Review offers and confirm booking
+تُعاد مراجعة الأسعار والتوافر قبل التأكيد، وتُثبَّت الأسعار لحظة الحجز.	Prices and availability are rechecked before confirmation and locked at booking.
+جاري التحميل…	Loading…
+خدماتنا	Our services
+الدليل الإرشادي	Guide
+لوحة مناسبتي	My dashboard
+جهّز دعوتك	Prepare your invitation
+{} - الدعوات الرقمية الفاخرة	{} - Luxury digital invitations
+تبديل الوضع الليلي والنهاري	Toggle dark and light mode
+English / العربية	English / Arabic
+اتصل بنا	Contact us
+منصة متكاملة لحفلات الأفراح والمناسبات الرسمية والاجتماعية	A complete platform for weddings and formal and social occasions
+الاسترجاع	Refunds
+دعوات زواج ومناسبات إلكترونية بالواتساب والباركود وتأكيد الحضور	Electronic wedding and occasion invitations with WhatsApp, QR codes and RSVP
+التفاصيل ←	Details →
+التالي	Next
+السابق	Previous
+آراء عملائنا	What our customers say
+جهات تشرفنا بخدمتها	Organizations we are proud to serve
+جاهز ترسل دعوتك؟	Ready to send your invitation?
+حاسبة الباقة الذكية	Smart package calculator
+حدد عدد الضيوف (يبدأ من {} دعوة) واختر الميزات، وستظهر التكلفة النهائية فوراً.	Set the guest count (from {} invitations) and choose features to see the final cost instantly.
+عدد الدعوات	Number of invitations
+بدون باركود	No QR code
+الأكثر طلباً ★	Most popular ★
+ماسح وتوزيع	Scanner and distribution
+عدد المرافقين لكل مدعو	Companions per invitee
+ملخص الباقة	Package summary
+تأكيد الطلب والدفع	Confirm order and pay
+مدى · Visa · Apple Pay · تحويل بنكي	mada · Visa · Apple Pay · bank transfer
+أرسل دعوتك الآن	Send your invitation now
+استعرض الخدمة ←	View the service →
+خدمات متكاملة	Complete services
+كل ما تحتاجه لمناسبتك في مكان واحد	Everything your occasion needs in one place
+لكل خدمة صفحتها الخاصة بالشركاء المعتمدين والأسعار وحاسبة تكلفة ذكية.	Each service has its own page with approved partners, prices and a smart cost calculator.
+أبرز مزودي الخدمات	Featured service providers
+صور وأسعار ومدد تجهيز واضحة، وبخصومات لعملاء المنصة.	Photos, prices and clear preparation times, with discounts for platform customers.
+تصفح دليل الخدمات	Browse the service directory
+هل تقدّم خدمة للأفراح؟	Do you provide a wedding service?
+الفعاليات والمؤتمرات والمناسبات الخاصة	Events, conferences and private occasions
+مناسبتكم من	Your occasion from
+الألف	A
+الياء	Z
+من الدعوة إلى مغادرة الضيف،	from the invitation to the last guest leaving,
+بلمسة راقية	with a refined touch
+اختر نوع فعاليتك، ونوفّر لك الأدوات التي تحتاجها لإدارة ضيوفك من الدعوة حتى الحضور بسهولة.	Choose your event type, and we provide the tools you need to manage guests from invitation to attendance with ease.
+إدارة متكاملة لدعوات الحضور والمتابعة.	Complete management of invitations and attendance.
+استكشف الخدمة	Explore the service
+أفراح زواج، تخرج، مواليد، وتجمعات عائلية بتنظيم راقٍ.	Weddings, graduations, newborns and family gatherings, elegantly organized.
+تشرف بدعوتكم لحضور	You are invited to
+السبت، 12 ديسمبر 2026	Saturday, 12 December 2026
+8:00 مساءً	8:00 PM
+قاعة لؤلؤة - الرياض	Pearl Hall - Riyadh
+تصفّح الخدمات	Browse services
+أفراح، تخرج، مواليد، ومناسبات العائلة — دعوات واتساب، تأكيد الحضور، باركود الدخول ومتابعة الردود.	Weddings, graduations, newborns and family occasions — WhatsApp invitations, RSVP, entry QR codes and reply tracking.
+اعرف أكثر ←	Learn more →
+قوائم مدعوين، ماسح بوابة بلا تطبيق، إدارة المرافقين وتقارير الحضور لحظة بلحظة.	Invitee lists, an app-free gate scanner, companion management and live attendance reports.
+كيف تعمل المنصة؟	How does the platform work?
+خدمة المنصة	Platform service
+دعوات إلكترونية بالواتساب والباركود	Electronic invitations by WhatsApp and QR code
+أرسلوا الدعوات باسم كل مدعو، وتابعوا تأكيدات الحضور لحظة بلحظة، ونظّموا دخول الضيوف عند البوابة بباركود فريد وآمن لكل ضيف.	Send invitations in each invitee's name, follow confirmations live, and organize gate entry with a unique, secure QR code per guest.
+لماذا يختارنا أصحاب المناسبات الراقية؟	Why do hosts of refined occasions choose us?
+لا يظهر أي شريك في الدليل قبل مراجعة فريقنا لبياناته وأعماله واعتماده.	No partner appears in the directory before our team reviews and approves their details and work.
+أسعار شفافة	Transparent prices
+حاسبة ذكية لكل خدمة تُظهر التكلفة التقديرية فوراً قبل التواصل مع أي شريك.	A smart calculator for each service shows the estimate instantly before contacting any partner.
+تواصل مباشر	Direct contact
+تواصل مع الشريك عبر واتساب بتفاصيل طلبك جاهزة، دون وسطاء.	Contact the partner on WhatsApp with your request details ready, without intermediaries.
+أحدث موضوعات الدليل الإرشادي	Latest from the guide
+إرشادات وأفكار عملية تعينك على تنظيم حفل زفافك ومناسبتك بثقة.	Practical tips and ideas to help you organize your wedding and occasion with confidence.
+تصاميم الدعوات	Invitation designs
+اختر التصميم الأقرب لمناسبتك، ثم عدّل النصوص واعتمده وأرسله.	Choose the design closest to your occasion, edit the texts, approve it and send.
+معرض تصاميم الدعوات الإلكترونية للأفراح والمناسبات	Gallery of e-invitation designs for weddings and occasions
+إتمام الطلب	Complete order
+دخول المضيف	Host sign-in
+أدخل رقم جوالك أو بريدك الإلكتروني لنرسل لك رمز التحقق. إن لم يكن لديك حساب سننشئه لك مباشرة.	Enter your mobile number or email to receive the verification code. If you have no account we create it right away.
++ {} مرافق	+ {} companions
+فرد	Individual
+طباعة	Print
+بطاقة الدعوة	Invitation card
+ماسح البوابة	Gate scanner
+دخول الإدارة	Admin sign-in
+أدخل رقم جوالك أو بريدك الإلكتروني المسجّل كمدير لنرسل لك رمز التحقق.	Enter the mobile number or email registered as an admin to receive the verification code.
+حلول متكاملة	Complete solutions
+مقالات وإرشادات	Articles and guides
+كل ما تحتاجه لإرسال دعواتك وتنظيم مناسبتك في مكان واحد.	Everything you need to send invitations and organize your occasion in one place.
+إرشادات عملية لتخطيط حفل الزفاف وتنظيم الضيوف وصياغة الدعوات.	Practical guidance on wedding planning, organizing guests and wording invitations.
+أسئلة شائعة	Frequently asked questions
+{} · {} دقائق قراءة	{} · {} min read
+الدفع الآمن	Secure payment
+المبلغ:	Amount:
+متابعة الطلب	Order tracking
+أين وصل طلبك؟	Where is your order?
+أدخل رقم الطلب (مثل ARB-2026-000123) ورقم الجوال الذي سجّلت به.	Enter the order number (e.g. ARB-2026-000123) and the mobile number you registered with.
+رقم الطلب	Order number
+رقم الجوال	Mobile number
+تتبّع	Track
+نسعد بسماعك	We are happy to hear from you
+للاستفسارات والمقترحات، اترك رسالتك وسنعود إليك.	For inquiries and suggestions, leave a message and we will get back to you.
+نوع الرسالة	Message type
+تواصل معنا للاستفسارات والمقترحات	Contact us with inquiries and suggestions
+الصفحة غير موجودة	Page not found
+Access token (System User, دائم)	Access token (System User, permanent)
+App secret (للتحقق من توقيع الويب هوك)	App secret (to verify the webhook signature)
+Verify token (تختاره أنت، ويُدخل في Meta)	Verify token (you choose it and enter it in Meta)
+اسم قالب دعوة الضيف	Guest invitation template name
+اسم قالب ترحيب صاحب المناسبة (اختياري)	Host welcome template name (optional)
+اسم قالب تحديثات الطلبات (متغير واحد: نص التحديث)	Order updates template name (one variable: the update text)
+رمز لغة القالب (مثال ar)	Template language code (e.g. ar)
+القالب فيه زر رابط ديناميكي؟ (1 = نعم)	Does the template have a dynamic link button? (1 = yes)
+إصدار Graph API (مثال v21.0)	Graph API version (e.g. v21.0)
+الإرسال الآلي غير مفعّل	Automatic sending is not enabled
+إعدادات ربط واتساب غير مكتملة	WhatsApp connection settings are incomplete
+إصدار API غير صالح	Invalid API version
+Phone number ID يجب أن يحتوي أرقاماً فقط	Phone number ID must contain digits only

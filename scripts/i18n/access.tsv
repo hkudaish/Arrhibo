@@ -1,0 +1,212 @@
+المستخدم غير موجود	User not found
+الجوال والبريد يخصّان مستخدمَين مختلفين	The phone and e-mail belong to two different users
+لا يمكنك تعديل هذا الحساب: مستواه مساوٍ لمستواك أو أعلى	You cannot change this account: it is at your level or above
+دور غير معروف	Unknown role
+لا يمكنك تغيير دور حسابك الحالي أو تعطيله	You cannot change the role of your own account or disable it
+لا يمكنك منح دور بمستوى مساوٍ لمستواك أو أعلى منه	You cannot give a role at your level or above
+لا يمكنك منح صلاحيات لا تملكها	You cannot grant permissions you do not hold
+يجب أن يبقى مدير نظام واحد على الأقل	At least one system administrator must remain
+يجب أن يبقى جوال أو بريد للدخول	A phone or an e-mail is required for signing in
+الجوال أو البريد مستخدم لحساب آخر	The phone or e-mail is used by another account
+أُنشئ لك حساب في لوحة إدارة arrhiboo بدور «{}». ادخل من صفحة /admin بجوالك أو بريدك المسجّل.	An arrhiboo admin account was created for you with the role “{}”. Sign in at /admin with your registered phone or e-mail.
+تغيّرت صلاحيات حسابك. دورك الآن «{}».	Your permissions changed. Your role is now “{}”.
+عُطّل حسابك في لوحة الإدارة.	Your admin panel account was disabled.
+لا يمكنك حذف هذا الحساب: مستواه مساوٍ لمستواك أو أعلى	You cannot delete this account: it is at your level or above
+اكتب اسم الدور	Enter the role name
+مستوى الدور يجب أن يكون بين 1 و{}	The role level must be between 1 and {}
+الدور غير موجود	Role not found
+لا يمكنك تعديل هذا الدور	You cannot change this role
+لا يمكن حذف هذا الدور	This role cannot be deleted
+يوجد مستخدمون بهذا الدور، غيّر أدوارهم أولاً	Some users hold this role; change their roles first
+اختر مناسبة واحدة على الأقل	Select at least one event
+المستخدم المختار ليس منسق مناسبات نشطاً	The selected user is not an active event coordinator
+أُسندت المناسبة إلى المنسق {}	The event was assigned to coordinator {}
+أُلغي إسناد المنسق	The coordinator assignment was removed
+لم تعد منسقاً للمناسبة {}.	You are no longer the coordinator of event {}.
+أُسندت إليك المناسبة {}.	Event {} was assigned to you.
+أُسندت إليك {} مناسبات: {}	{} events were assigned to you: {}
+نظرة عامة والأرقام الإجمالية	Overview and totals
+المؤشرات والتنبيهات وصحة النظام	Indicators, alerts and system health
+المناسبات والعمليات	Events and operations
+عرض المناسبات المسندة إليه	View the events assigned to them
+عرض جميع المناسبات	View all events
+متابعة التنفيذ: المراحل والمواعيد والمهام والملاحظات	Follow execution: stages, dates, tasks and notes
+إنشاء طلب جديد	Create a new order
+إسناد المنسقين والموردين والمسؤولين	Assign coordinators, suppliers and owners
+إلغاء الطلبات والبنود	Cancel orders and items
+الدفعات وإضافة البنود المسعّرة وتجاوز شرط الدفع	Payments, priced items and payment override
+قواعد إشعارات العمليات	Operations notification rules
+عرض طلبات الدعوات والحجوزات وسجل البوابات	View invitation orders, bookings and gate log
+تعديل الطلبات واعتمادها وحذفها	Edit, approve and delete orders
+الدخول كعميل للمساندة	Sign in as a customer for support
+عرض الخدمات والعروض والباقات	View services, offers and packages
+إدارة الخدمات والعروض والباقات ونماذج البطاقات	Manage services, offers, packages and card models
+الموردون	Vendors
+عرض الموردين ومستنداتهم	View vendors and their documents
+إضافة الموردين وتعديلهم وإيقافهم	Add, edit and suspend vendors
+مراجعة طلبات التسجيل واعتمادها أو رفضها	Review, approve or reject registrations
+العمل على طابور التصاميم	Work on the design queue
+القوالب وتعيين المصممين وإلغاء الاعتماد	Templates, designer assignment and approval revocation
+تفويضات الإرسال ومزوّدوه	Sending authorizations and providers
+التسويق والمحتوى	Marketing and content
+المسوّقون والإحالة	Affiliates and referrals
+المقالات والآراء والشعارات	Articles, reviews and logos
+رسائل «اتصل بنا»	Contact messages
+الإعدادات التقنية	Technical settings
+إعدادات النظام والأسعار والبيانات التجريبية	System settings, pricing and demo data
+بوابات الدفع	Payment gateways
+إعدادات واتساب	WhatsApp settings
+المستخدمون	Users
+عرض المستخدمين والأدوار	View users and roles
+إضافة المستخدمين الأدنى مستوى وتعديلهم وتعطيلهم	Add, edit and disable lower-level users
+إنشاء الأدوار وتحديد صلاحياتها	Create roles and set their permissions
+السجل الرقابي	Audit log
+بحاجة إلى استكمال البيانات	More information needed
+معتمد ونشط	Approved and active
+موقوف مؤقتًا	Temporarily suspended
+غير نشط	Inactive
+تعديل الملف والمرفقات	Edit profile and media
+إدارة العروض والأسعار	Manage offers and prices
+إدارة نماذج البطاقات	Manage card models
+استقبال الطلبات وتنفيذها	Receive and fulfil orders
+حالة حسابك في بوابة الشركاء: {}{}	Your partner account status: {}{}
+لا يمكن التعديل وحسابك «{}»	Changes are not possible while your account is “{}”
+هذه الصلاحية غير مفعّلة لحسابك	This permission is not enabled for your account
+يتاح هذا بعد اعتماد حسابك. حالة الحساب الآن: {}	Available after your account is approved. Current status: {}
+هذه الخدمة ليست ضمن خدماتك المعتمدة، اطلب إضافتها من الإدارة	This service is not among your approved services; ask the administration to add it
+اختر خدمة واحدة على الأقل	Select at least one service
+لا يمكن التعديل على هذا الحساب	This account cannot be changed
+طلب المورد «{}» تعديل خدماته، راجعها في صفحة الموردين.	Vendor “{}” asked to change services; review them on the vendors page.
+ارفع ملف PDF أو صورة (JPG أو PNG أو WebP)	Upload a PDF or an image (JPG, PNG or WebP)
+الحجم الأقصى {} ميجابايت	Maximum size {} MB
+مستند	Document
+الحد الأقصى {} مستندات	Maximum {} documents
+لا يمكن حذف مستند بعد إرسال الطلب	A document cannot be deleted after the request is sent
+الطلب مُرسل بالفعل	The request was already sent
+الخدمات المطلوبة	requested services
+مستند واحد على الأقل (سجل تجاري أو وثيقة عمل حر أو هوية)	at least one document (commercial register, freelance certificate or ID)
+أكمل أولاً:	Complete first:
+طلب تسجيل مورد بانتظار المراجعة: {}	Vendor registration waiting for review: {}
+استلمنا طلب تسجيلك، وسنبلغك بنتيجة المراجعة.	We received your registration and will tell you the review result.
+لا يمكن الانتقال من «{}» إلى «{}»	Cannot move from “{}” to “{}”
+اكتب السبب أو المطلوب، سيصل إلى المورد	Enter the reason or what is needed; the vendor will receive it
+ليست لديك صلاحية هذا الإجراء	You do not have permission for this action
+أُسند إليك الطلب {}.	Order {} was assigned to you.
+مهمة جديدة مسندة إليك في الطلب {}: {}	New task assigned to you on order {}: {}
+رسالة جديدة من العميل في المناسبة {}.	New customer message on event {}.
+مدير النظام	System Administrator
+جميع الصلاحيات الإدارية والتشغيلية والتقنية	All administrative, operational and technical permissions
+مشرف النظام	System Supervisor
+جميع الصلاحيات عدا إدارة حسابات مديري النظام ومشرفي النظام	All permissions except managing administrator and supervisor accounts
+منسق المناسبات	Event Coordinator
+متابعة المناسبات والمهام المسندة إليه فقط	Follows only the events and tasks assigned to them
+طابور التصاميم فقط	Design queue only
++ مستخدم جديد	+ New user
+صلاحيات مخصصة	Custom permissions
+معطّل	Disabled
+تعطيل	Disable
++ دور جديد	+ New role
+ثابت	Fixed
+يدخل المستخدم برمز تحقق يصل إلى جواله أو بريده المسجّل هنا. لا يمكن لأحد تعديل حساب بمستواه أو أعلى منه (عدا مدير النظام)، ولا منح صلاحيات لا يملكها.	Users sign in with a code sent to the phone or e-mail registered here. Nobody can change an account at their level or above (except the system administrator) or grant permissions they do not hold.
+مناسبات مسندة	Assigned events
+الأدوار والصلاحيات	Roles and permissions
+كلما ارتفع المستوى زادت المرتبة الإدارية. يمكنك إنشاء أدوار بمستوى أقل من مستواك.	A higher level means a higher rank. You can create roles below your own level.
+المستوى	Level
+عدد الصلاحيات	Permissions
+تعديل مستخدم	Edit user
+مستخدم جديد	New user
+الحساب مفعّل	Account enabled
+تخصيص الصلاحيات لهذا المستخدم	Customize permissions for this user
+تعديل دور	Edit role
+دور جديد	New role
+اسم الدور	Role name
+المستوى (1 - {})	Level (1 - {})
+وصف مختصر	Short description
+حذف هذا المستخدم؟	Delete this user?
+حذف هذا الدور؟	Delete this role?
+اعتماد وتفعيل	Approve and activate
+تمت المراجعة، إلى الاعتماد	Reviewed, send to approval
+طلب استكمال البيانات	Request more information
+إعادة إلى المراجعة	Return to review
++ إضافة مورد	+ Add vendor
+من يسجّل من	Whoever registers at
+يبدأ «مسودة»، ثم يرسل طلبه للمراجعة. لا يمارس أي نشاط تجاري قبل الاعتماد.	starts as a draft, then sends the request for review. No commercial activity before approval.
+كل الحالات ({})	All statuses ({})
+مراجعة وقرار	Review and decide
+لا يوجد موردون	No vendors
+المستندات	Documents
+أُرسل	Sent
+لا مستندات.	No documents.
+ملاحظة للمورد (إلزامية عند الرفض أو طلب الاستكمال أو الإيقاف)	Note to the vendor (required for rejection, information requests and suspension)
+نطاق العمل:	Scope of work:
+الخدمات المطلوبة:	Requested services:
+إضافة مورد	Add vendor
+تعديل مورد	Edit vendor
+اسم المورد	Vendor name
+نطاق العمل (المدن أو المناطق)	Scope of work (cities or regions)
+كلمة مرور (اختياري)	Password (optional)
+الخدمات المعتمدة له	Approved services
+(بلا اختيار = دون تقييد)	(none selected = unrestricted)
+صلاحياته في بوابة الشركاء	Partner portal permissions
+المرفقات المرفوعة	Uploaded media
+حذف المورد؟	Delete this vendor?
+إضافة مستخدم	User added
+حذف مستخدم	User deleted
+إضافة دور	Role added
+حذف دور	Role deleted
+إسناد منسق	Coordinator assigned
+قرار على مورد	Vendor decision
+طلب تسجيل مورد	Vendor registration
+إضافة / إجراء	Create / action
+محاولة مرفوضة	Refused attempt
+بحث باسم المنفّذ أو العملية	Search by person or action
+كل إضافة أو تعديل أو اعتماد أو تغيير صلاحيات، ومن نفّذه ومتى. لا يمكن تعديل السجل أو حذفه.	Every addition, change, approval and permission change, with who did it and when. The log cannot be edited or deleted.
+عرض	View
+لا سجلات مطابقة.	No matching records.
+العملية	Action
+العنصر	Item
+لا إشعارات.	No notifications.
+أضف منسقاً من «المستخدمون والأدوار» لإسناد المناسبات.	Add a coordinator under “Users and roles” to assign events.
+كل المنسقين	All coordinators
+بلا منسق	No coordinator
+إسناد المحدد إلى منسق…	Assign selected to…
+تظهر لك المناسبات والمهام المسندة إليك فقط.	You see only the events and tasks assigned to you.
+تحديد	Select
+المنسق	Coordinator
+حدّد المناسبات واختر المنسق	Select events and choose a coordinator
+منسق المناسبة	Event coordinator
+— بلا منسق —	— No coordinator —
+منسق المناسبة:	Event coordinator:
+أنا	Me
+المستخدمون والأدوار	Users and roles
+لا توجد صلاحيات مفعّلة لحسابك. تواصل مع مدير النظام.	Your account has no permissions enabled. Contact the system administrator.
+تفاصيل الدفعات تظهر لمن لديه صلاحية المالية.	Payment details are shown to accounts with the finance permission.
+أكمل بياناتك، واختر خدماتك، وارفع مستنداتك، ثم أرسل الطلب للمراجعة.	Complete your details, choose your services, upload your documents, then send the request for review.
+استلمنا طلبك، وهو بانتظار المراجعة.	We received your request; it is waiting for review.
+يلزم استكمال بعض البيانات ثم إعادة الإرسال.	Some information is needed; complete it and send again.
+تمت مراجعة طلبك، وهو بانتظار الاعتماد النهائي.	Your request was reviewed and is waiting for final approval.
+حسابك معتمد ومنشور.	Your account is approved and published.
+لم يُقبل طلب التسجيل.	The registration was not accepted.
+حسابك موقوف مؤقتاً، ولا يظهر للعملاء.	Your account is temporarily suspended and hidden from customers.
+حسابك غير نشط.	Your account is inactive.
+ملاحظة الإدارة:	Note from the administration:
+المعتمد لك الآن: {}	Currently approved for you: {}
+حفظ الخدمات	Save services
+{} ك.ب	{} KB
+لم ترفع مستندات بعد.	No documents uploaded yet.
++ رفع مستند	+ Upload document
+إرسال طلب التسجيل للمراجعة	Send registration for review
+حالة الحساب:	Account status:
+الخدمات التي أرغب بتقديمها	Services I want to offer
+(سجل تجاري أو وثيقة عمل حر أو هوية — PDF أو صورة، حتى 3 م.ب)	(commercial register, freelance certificate or ID — PDF or image, up to 3 MB)
+تم رفع المستند	Document uploaded
+أُرسل طلبك للمراجعة	Your request was sent for review
+البريد الإلكتروني غير صحيح	Invalid e-mail address
+البريد مستخدم لحساب مورد آخر	The e-mail is used by another vendor account
+أُضيف نشاطك «{}» إلى منصة arrhiboo. ادخل من صفحة /vendor بجوالك أو بريدك المسجّل.	Your business “{}” was added to arrhiboo. Sign in at /vendor with your registered phone or e-mail.
+مورد مضاف يدوياً بانتظار الاعتماد: {}	Manually added vendor waiting for approval: {}
+تغيير حالة المورد يتطلب صلاحية الاعتماد	Changing a vendor status requires the approval permission
+المورد لم يُعتمد بعد	The vendor is not approved yet
+هذه الصلاحية لمدير النظام فقط	This permission is for system administrators only
+إعدادات واتساب لمدير النظام فقط	WhatsApp settings are for system administrators only
+(لمدير النظام فقط)	(system administrator only)

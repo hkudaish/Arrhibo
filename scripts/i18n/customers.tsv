@@ -1,0 +1,73 @@
+العملاء	Customers
+عرض العملاء المسجلين وبياناتهم	View registered customers and their details
+إرسال الرسائل الترويجية للعملاء	Send promotional messages to customers
+عميلنا الكريم	Valued customer
+تصلك هذه الرسالة لأنك مسجّل في arrhiboo. لإيقاف الرسائل الترويجية: {}	You receive this because you are registered with arrhiboo. To stop promotional messages: {}
+تصلك هذه الرسالة لأنك مسجّل في arrhiboo.	You receive this because you are registered with arrhiboo.
+إيقاف الرسائل الترويجية	Stop promotional messages
+ألغى الاشتراك أو حُذف	Unsubscribed or removed
+ألغى العميل اشتراكه بنفسه، ولا يمكن إعادته من اللوحة	The customer unsubscribed themselves; this cannot be reversed from the panel
+اكتب عنوان الرسالة ونصها	Write the subject and the message
+البريد غير مهيأ على الخادم (RESEND_API_KEY وEMAIL_FROM)	E-mail is not set up on the server (RESEND_API_KEY and EMAIL_FROM)
+لا يوجد بريد في حسابك لإرسال النسخة التجريبية إليه	Your account has no e-mail address to send the test copy to
+[تجربة]	[Test]
+تعذر الإرسال:	Sending failed:
+اختر من تصلهم الرسالة	Choose who receives the message
+لا يوجد عملاء لديهم بريد ومشتركون ضمن هذا الاختيار	No subscribed customers with an e-mail address in this selection
+أُرسلت هذه الرسالة نفسها قبل قليل	This same message was just sent
+الصفحة الرئيسية	Home page
+رابط غير صالح	Invalid link
+تعذر التعرف على هذا الرابط.	This link was not recognised.
+لن تصلك عروضنا بعد التأكيد. رسائل طلباتك ورموز الدخول لا تتأثر.	After you confirm you will no longer receive our offers. Messages about your orders and sign-in codes are not affected.
+تأكيد الإيقاف	Confirm
+تم إيقاف الرسائل الترويجية	Promotional messages stopped
+لن تصلك رسائل ترويجية بعد الآن.	You will not receive promotional messages any more.
++ إضافة مشرف أو مستخدم	+ Add a supervisor or user
+تعديل الدور والصلاحيات	Edit role and permissions
+مستخدم جديد (مشرف أو منسق أو غيره)	New user (supervisor, coordinator or other)
+تمت خدمته	Served
+طلبه قيد التنفيذ	Request in progress
+لم تتم خدمته	Not served
+كل العملاء	All customers
+من تمت خدمتهم	Served customers
+من طلباتهم قيد التنفيذ	Customers with a request in progress
+من لم تتم خدمتهم	Customers not served
+العملاء المحددون في الجدول	Customers selected in the table
+تاريخ التسجيل	Registered on
+المناسبات	Events
+المدفوع	Paid
+الرسائل الترويجية	Promotional messages
+متوقفة	Stopped
+مشترك	Subscribed
+رسالة ترويجية	Promotional message
+تُرسل بالبريد إلى المسجّلين ببريد ولم يوقفوا الرسائل، وفي أسفل كل رسالة رابط لإيقافها. أرسل العروض فقط لمن يتوقع استلامها منك.	Sent by e-mail to registered customers with an address who have not unsubscribed; each message ends with an unsubscribe link. Send offers only to people who expect them from you.
+من تصلهم الرسالة	Recipients
+عنوان الرسالة	Subject
+نص الرسالة	Message
+(اكتب {الاسم} ليظهر اسم العميل)	(write {الاسم} to insert the customer's name)
+إرسال بالبريد	Send by e-mail
+إرسال نسخة تجريبية إلى بريدي	Send a test copy to my e-mail
+روابط واتساب (إرسال يدوي)	WhatsApp links (send by hand)
+بحث بالاسم أو الجوال أو البريد	Search by name, phone or e-mail
+العملاء المسجلون	Registered customers
+كل من سجّل في المنصة، سواء تمت خدمته أم لم تتم.	Everyone registered on the platform, served or not.
+تنزيل القائمة (CSV)	Download list (CSV)
+تحديد الكل	Select all
+التسجيل	Registered
+لا يوجد عملاء مطابقون.	No matching customers.
+بالبريد: {}	By e-mail: {}
+لديهم جوال (واتساب يدوي): {}	With a phone (manual WhatsApp): {}
+البريد غير مهيأ على الخادم، ويبقى الإرسال اليدوي عبر واتساب متاحاً.	E-mail is not set up on the server; manual WhatsApp sending is still available.
+تحديث	Refresh
+الفئة	Group
+المستلمون	Recipients
+تعذرت	Failed
+تُخطّيت	Skipped
+لم تُرسل رسائل بعد.	No messages sent yet.
+الرسائل السابقة	Previous messages
+اكتب نص الرسالة أولاً	Write the message first
+اضغط على كل اسم لفتح واتساب والنص جاهز، ثم أرسل منه.	Tap each name to open WhatsApp with the text ready, then send it from there.
+لا يوجد عملاء لديهم جوال ضمن هذا الاختيار.	No customers with a phone number in this selection.
+أُرسلت النسخة التجريبية	Test copy sent
+إرسال «{}» إلى {} عميل؟	Send “{}” to {} customers?
+بدأ الإرسال إلى {} عميل	Sending to {} customers started

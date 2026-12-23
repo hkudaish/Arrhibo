@@ -1,0 +1,49 @@
+الحد الأدنى {} بطاقة	Minimum {} cards
+الحد الأقصى 100000 بطاقة	Maximum 100000 cards
+{} ({} بطاقة × {} ر.س)	{} ({} cards × SAR {})
+سجّل دخول الشريك	Sign in as a partner
+اكتب اسم النموذج	Enter the model name
+أضف سعراً واحداً على الأقل (الكمية وسعر البطاقة)	Add at least one price (quantity and price per card)
+اختر الخدمة	Choose the service
+اختر مقدّم الخدمة	Choose the provider
+الحد الأقصى {} نموذج لكل مقدّم	Maximum {} models per provider
+للنموذج حجوزات سابقة — أوقفه بدل الحذف	The model has bookings — disable it instead of deleting
+من {} بطاقة	From {} cards
+نماذج البطاقات	Card models
+ارفع صور نماذج البطاقات المطبوعة أو الإلكترونية مع الاسم والوصف وسعر البطاقة حسب الكمية، ليستعرضها العميل ويختار منها.{}	Upload images of printed or electronic card models with name, description and price per card by quantity, so customers can browse and choose. {}
+ارفع صور نماذج البطاقات المطبوعة أو الإلكترونية مع الاسم والوصف وسعر البطاقة حسب الكمية، ليستعرضها العميل ويختار منها.	Upload images of printed or electronic card models with name, description and price per card by quantity, so customers can browse and choose.
+تظهر للعملاء بعد اعتماد الإدارة.	They appear to customers after admin approval.
++ نموذج جديد	+ New model
+بلا صورة — لن يظهر للعملاء	No image — hidden from customers
+إلكترونية	Electronic
+مطبوعة	Printed
+موقوف	Disabled
+رفض	Reject
+لا توجد نماذج بعد.	No models yet.
+من كمية	From quantity
+سعر البطاقة (ر.س)	Price per card (SAR)
+تعديل النموذج	Edit model
+نموذج جديد	New model
+اسم النموذج	Model name
+نوع البطاقة	Card type
+الخامة، المقاس، طريقة التنفيذ…	Material, size, finishing…
+صورة النموذج	Model image
+(اتركها فارغة للإبقاء على الصورة الحالية)	(leave empty to keep the current image)
+السعر حسب الكمية	Price by quantity
+— أول كمية هي الحد الأدنى للطلب	— the first quantity is the minimum order
++ شريحة كمية	+ Quantity tier
+حفظ النموذج	Save model
+اختر صورة النموذج	Choose the model image
+تم الاعتماد	Approved
+حذف النموذج؟	Delete the model?
+فشل الرفع	Upload failed
+تكبير الصورة	Enlarge image
+الإجمالي شامل الضريبة	Total including VAT
+اختر هذا النموذج	Choose this model
+استعرض النماذج واختر بطاقتك	Browse the models and choose your card
+اضغط على الصورة لتكبيرها، وحدّد الكمية لترى السعر، ثم أضف النموذج إلى السلة.	Tap an image to enlarge it, set the quantity to see the price, then add the model to the cart.
+إتمام الطلب من السلة	Complete the order from the cart
+لم يعد النموذج متاحاً	The model is no longer available
+أحد النماذج لم يعد متاحاً	One of the models is no longer available
+أدخل سعر البطاقة أولاً (زر «تعديل») ثم اعتمد النموذج	Set the card price first (the Edit button), then approve the model
+لم يُحدَّد السعر بعد	Price not set yet

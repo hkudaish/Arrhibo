@@ -1,0 +1,13 @@
+CREATE TABLE settings(key TEXT PRIMARY KEY, value TEXT);
+CREATE TABLE gateway_config(key TEXT PRIMARY KEY, value TEXT);
+CREATE TABLE users(id SERIAL PRIMARY KEY, name TEXT, phone TEXT UNIQUE, pass TEXT, ref_code TEXT UNIQUE, referred_by INTEGER, created_at TIMESTAMPTZ DEFAULT now());
+CREATE TABLE sessions(token TEXT PRIMARY KEY, user_id INTEGER, is_admin INTEGER DEFAULT 0, created_at TIMESTAMPTZ DEFAULT now());
+CREATE TABLE events(id SERIAL PRIMARY KEY, user_id INTEGER REFERENCES users(id), title TEXT, host_names TEXT, date TEXT, venue TEXT, map_url TEXT, message TEXT, plan TEXT DEFAULT 'free', quota INTEGER DEFAULT 50, max_companions INTEGER DEFAULT 1, paid INTEGER DEFAULT 1, gate_token TEXT UNIQUE, created_at TIMESTAMPTZ DEFAULT now());
+CREATE TABLE guests(id SERIAL PRIMARY KEY, event_id INTEGER REFERENCES events(id) ON DELETE CASCADE, name TEXT, phone TEXT, companions INTEGER DEFAULT 0, token TEXT UNIQUE, rsvp TEXT DEFAULT 'pending', wish TEXT, sent INTEGER DEFAULT 0, entered INTEGER DEFAULT 0, entered_at TIMESTAMPTZ, created_at TIMESTAMPTZ DEFAULT now());
+CREATE INDEX guests_event ON guests(event_id);
+CREATE TABLE orders(id SERIAL PRIMARY KEY, user_id INTEGER REFERENCES users(id), event_id INTEGER REFERENCES events(id), plan TEXT, invites INTEGER, amount DOUBLE PRECISION, status TEXT DEFAULT 'pending', created_at TIMESTAMPTZ DEFAULT now());
+CREATE TABLE vendors(id SERIAL PRIMARY KEY, name TEXT, category TEXT, category_label TEXT, phone TEXT, city TEXT, discount_text TEXT, commission_rate TEXT, is_active INTEGER DEFAULT 1);
+CREATE TABLE articles(id SERIAL PRIMARY KEY, type TEXT, slug TEXT UNIQUE, title TEXT, category TEXT, icon TEXT, excerpt TEXT, content TEXT, faqs TEXT, cta_text TEXT, cta_url TEXT, reading_time INTEGER, views INTEGER DEFAULT 0, published INTEGER DEFAULT 1);
+CREATE TABLE commissions(id SERIAL PRIMARY KEY, user_id INTEGER, order_id INTEGER, amount DOUBLE PRECISION, created_at TIMESTAMPTZ DEFAULT now());
+CREATE TABLE payments(id SERIAL PRIMARY KEY, order_id INTEGER, provider TEXT, ref TEXT, status TEXT DEFAULT 'initiated', raw TEXT, created_at TIMESTAMPTZ DEFAULT now());
+CREATE INDEX payments_ref ON payments(provider, ref);

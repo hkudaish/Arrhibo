@@ -1,0 +1,79 @@
+الوسائط	Media
+عرض وسائط الخدمات والموردين	View service and partner media
+رفع الوسائط ومراجعتها واعتمادها وإخفاؤها وحذفها	Upload, review, approve, hide and delete media
+مقاطع صوتية	audio clips
+اكتب سبب الرفض، سيصل إلى المورد	Write the reason for rejection; it will be sent to the partner
+أخفت الإدارة	The platform has hidden
+رفضت الإدارة	The platform has rejected
+{} أحد ملفات الوسائط لديك{}	{} one of your media files{}
+وسائط جديدة بانتظار المراجعة من: {}	New media awaiting review from: {}
+الحجم الأقصى للملف الواحد {} ميجابايت	The maximum size of one file is {} MB
+صيغة الملف غير مسموحة. المسموح:	This file format is not allowed. Allowed:
+المصغّر كبير	The thumbnail is too large
+المصغّر يجب أن يكون صورة	The thumbnail must be an image
+الرئيسية تكون صورة	Only an image can be the main one
+فتح وسائط المورد	Open partner media
+صورة النموذج {}	Model picture {}
+المقاطع الصوتية	Audio clips
+مخفي من الإدارة	Hidden by the platform
+صفحة المورد	Partner page
+نموذج بطاقة	Card model
+الصورة أكبر من الحد المسموح ({}) حتى بعد الضغط	The image is over the limit ({}) even after compression
+مدة المقطع أطول من {} ثانية، قصّه أولاً	The clip is longer than {} seconds; trim it first
+الملف أكبر من الحد المسموح ({} ميجابايت) ولا يمكن ضغطه في هذا المتصفح	The file is over the limit ({} MB) and this browser cannot compress it
+الملف أكبر من الحد المسموح ({} ميجابايت) حتى بعد الضغط	The file is over the limit ({} MB) even after compression
+صيغة الملف غير مسموحة. المسموح: {}	This file format is not allowed. Allowed: {}
+الملف كبير جداً (أكثر من 100 ميجابايت)	The file is too large (over 100 MB)
+تعذر الاتصال بالخادم	Could not reach the server
+المتاح {} فقط — أقصى عدد {} {}	Only {} more allowed — maximum {} {}
+بلغت الحد الأقصى: {} {}	Limit reached: {} {}
+جارٍ الرفع… {}%	Uploading… {}%
+تم الرفع، وستظهر للعملاء بعد اعتماد الإدارة	Uploaded. Customers will see it once the platform approves it
+تم الرفع	Uploaded
+معاينة قبل الحفظ والنشر	Preview before saving and publishing
+رفع ونشر	Upload and publish
+إلغاء الكل	Cancel all
+بديل لملف موجود	Replaces an existing file
+عنوان الملف (اختياري)	File title (optional)
+{} ← {} بعد الضغط	{} → {} after compression
+اجعلها الصورة الرئيسية	Make it the main image
+إخفاء	Hide
+تقديم	Move earlier
+تأخير	Move later
+تعديل العنوان	Edit title
+استبدال الملف	Replace file
+— حتى {} ثانية	— up to {} seconds
+أو اسحب الملفات هنا	or drop files here
+حتى {} {}، {} ميجابايت للملف. الصيغ:	Up to {} {}, {} MB per file. Formats:
+ما ترفعه أو تعدّله يظهر للعملاء بعد اعتماد الإدارة.	What you upload or change appears to customers after the platform approves it.
+اسحب الملفات لإعادة ترتيبها، وحدّد الصورة الرئيسية بالنجمة.	Drag files to reorder them, and use the star to choose the main image.
+أصبحت الصورة الرئيسية	Main image set
+عنوان الملف	File title
+سبب الرفض (يصل إلى المورد)	Reason for rejection (sent to the partner)
+ملاحظة للمورد (اختياري)	Note to the partner (optional)
+الوسائط — {}	Media — {}
+مخفي	Hidden
+مرتبط بـ	Linked to
+مراجعة الوسائط	Media review
+اعتمد ما يرفعه الموردون أو أخفِه أو احذفه. اضغط على المصغّر للمعاينة.	Approve, hide or delete what partners upload. Click a thumbnail to preview it.
+لا توجد وسائط هنا.	No media here.
+أقصى مدة (ثانية)	Maximum length (seconds)
+أقصى عدد لكل منتج أو خدمة	Maximum number per product or service
+أقصى حجم للملف (ميجابايت)	Maximum file size (MB)
+الصيغ المسموحة: {}	Allowed formats: {}
+التخزين الحالي: تخزين كائني (Object Storage).	Current storage: object storage.
+التخزين الحالي: قاعدة البيانات.	Current storage: database.
+حدود رفع الملفات	Upload limits
+تسري على الرفع الجديد فقط، ولا تحذف الملفات الموجودة.	They apply to new uploads only and delete nothing.
+مراجعة وسائط الموردين قبل نشرها	Review partner media before publishing
+عند إيقافها يظهر ما يرفعه المورد المعتمد مباشرة.	When off, what an approved partner uploads appears straight away.
+حفظ الحدود	Save limits
+صورة	Image
+مقطع فيديو	Video
+مقطع صوتي	Audio clip
+معاينة الوسائط	Media preview
+تصغير	Zoom out
+تكبير	Zoom in
+ملء الشاشة	Full screen
+الصورة الرئيسية هي غلاف بطاقتك في الدليل. أبقِ الصفحة ظاهرة أثناء ضغط الفيديو أو الصوت.	The main image is the cover of your card in the directory. Keep the page visible while video or audio is being compressed.
+صور ومقاطع من الخدمة	Photos and clips of this service

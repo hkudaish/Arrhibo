@@ -1,0 +1,40 @@
+name: tests and security
+# Every push and pull request: the dependency audit and the attack tests (about 2 minutes of quota).
+# Every Monday, or started by hand from the Actions tab: all suites (about 75 minutes of quota).
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 5 * * 1'      # weekly: new advisories appear without any code change
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    # the suites run far slower on hosted runners than on a developer machine, so each gets its own job and limit
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: ${{ fromJSON((github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && '["security","core","access","customers","fees","settlements","refunds","finance","governance","partners","prices","media","orders","invitations","distribution","automation","dispatch","engagement"]' || '["security"]') }}
+    name: ${{ matrix.suite }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: node scripts/test-${{ matrix.suite }}.js
+  dependencies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm audit --audit-level=high

@@ -1,0 +1,76 @@
+/* ============================================================================
+   Centralized design system. EVERY colour, font, shadow and surface used by the site comes from the
+   tokens below; app.css only consumes them (var(--x)). Nothing else defines palette values.
+
+   Axes (both set on <html>):
+     data-theme     = light (default) | dark          user preference, toggle in the nav
+     data-occasion  = (none) | private | event        chosen occasion type, persisted in localStorage
+   Resolved palette = platform base  (+ occasion override), in light or dark.
+
+   To add an occasion theme: add one block per mode below ("[data-occasion=<name>]") and one button
+   (data-occ="<name>") in the switcher. To retune a theme: edit only its block.
+   ============================================================================ */
+
+/* ---------- 1. platform identity (navy / indigo + gold), light ---------- */
+:root{
+  --bg:#F8F6F1;--surface:#fff;--surface2:#F1EEE6;--tint:#E9E6F2;--soft:#ECE9F5;
+  --ink:#1A1B2E;--muted:#55566B;--line:#DDD9E8;
+  --brand:#2B2F63;--on-brand:#fff;--nav:#1B1E3E;--on-nav:#fff;--mock:#1B1E3E;
+  --gold:#C9A24F;--on-gold:#1B1F24;--gold-ink:#7A5C1E;
+  --ok-bg:#DDF4E3;--ok-fg:#14532D;--no-bg:#FDE2E2;--no-fg:#991B1B;--warn-bg:#FDF0C8;--warn-fg:#7C3F06;--err:#B91C1C;--okc:#15803D;
+  --shadow:0 6px 22px #1b1e3e1c;--focus:#E08A00;
+  --body:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif;--display:'Noto Naskh Arabic','IBM Plex Sans Arabic',serif;
+  --wm-color:var(--brand);--wm-opacity:.035;
+  color-scheme:light;
+}
+/* ---------- platform identity, dark ---------- */
+:root[data-theme=dark]{
+  --bg:#101126;--surface:#181A38;--surface2:#1E2146;--tint:#262A58;--soft:#2A2E60;
+  --ink:#F1EDE3;--muted:#B1B2C6;--line:#31356A;
+  --brand:#4A52B0;--on-brand:#fff;--nav:#0C0D22;--on-nav:#F4F1E9;--mock:#181A38;
+  --gold:#E2BC5F;--on-gold:#16130A;--gold-ink:#EAC878;
+  --ok-bg:#16382A;--ok-fg:#8EE0AC;--no-bg:#432020;--no-fg:#FCA5A5;--warn-bg:#443513;--warn-fg:#F6D77F;--err:#F87171;--okc:#6EE7A0;
+  --shadow:0 6px 22px #00000066;--focus:#7DB6FF;
+  --wm-color:var(--gold);--wm-opacity:.04;
+  color-scheme:dark;
+}
+
+/* ---------- 2. occasion: PRIVATE & SOCIAL (luxury burgundy, calligraphic headings) ---------- */
+:root[data-occasion=private]:not([data-theme=dark]){
+  --bg:#FFF9FA;--surface2:#FBF1F4;--tint:#F6E4EA;--soft:#F8EBEF;
+  --ink:#2A1119;--muted:#6A4B56;--line:#EBD3DA;
+  --brand:#7B2148;--nav:#4E1330;--mock:#4E1330;--gold-ink:#86581A;
+  --shadow:0 6px 22px #4e133018;
+  --display:'Amiri','Noto Naskh Arabic',serif;
+}
+:root[data-occasion=private][data-theme=dark]{
+  --bg:#1C0C14;--surface:#2A1019;--surface2:#321621;--tint:#40202E;--soft:#4A2636;
+  --ink:#F7EDEF;--muted:#C9AAB4;--line:#4F2C3B;
+  --brand:#A83A6A;--nav:#16070E;--mock:#2A1019;
+  --display:'Amiri','Noto Naskh Arabic',serif;
+}
+
+/* ---------- 3. occasion: EVENTS & CONFERENCES (corporate dark gray, modern sans headings) ---------- */
+:root[data-occasion=event]:not([data-theme=dark]){
+  --bg:#F4F5F7;--surface2:#ECEEF1;--tint:#E3E6EA;--soft:#E8EBEF;
+  --ink:#171A1F;--muted:#4F5560;--line:#D3D8DE;
+  --brand:#363B45;--nav:#23272E;--mock:#23272E;--gold:#B79F68;--gold-ink:#6E5A2C;
+  --shadow:0 6px 22px #23272e1c;
+  --display:'Cairo','IBM Plex Sans Arabic',sans-serif;
+}
+:root[data-occasion=event][data-theme=dark]{
+  --bg:#0F1114;--surface:#171A1F;--surface2:#1D2127;--tint:#272C34;--soft:#2D323B;
+  --ink:#EEF0F3;--muted:#A5ACB7;--line:#30363F;
+  --brand:#5A6270;--nav:#0A0B0E;--mock:#171A1F;--gold:#CDB57C;--gold-ink:#D8C28E;
+  --display:'Cairo','IBM Plex Sans Arabic',sans-serif;
+}
+
+/* ---------- 4. brand watermark: the logo tile, tinted by --wm-color, staggered geometric grid ---------- */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--wm-color);opacity:var(--wm-opacity);
+  -webkit-mask-image:url(/brand/wm-tile.png);mask-image:url(/brand/wm-tile.png);-webkit-mask-size:200px 200px;mask-size:200px 200px}
+@media print{body::before{display:none}}
+
+/* ---------- 5. smooth switching: colours ease when the occasion/theme changes; pages cross-fade ---------- */
+html.themed *,html.themed *::before,html.themed *::after{transition:background-color .5s ease,color .5s ease,border-color .5s ease,box-shadow .5s ease,opacity .5s ease!important}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}
