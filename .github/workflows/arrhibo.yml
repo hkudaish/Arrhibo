@@ -31,7 +31,7 @@ jobs:
         run: |
           mkdir -p validation/logs
           node scripts/test-${{ matrix.suite }}.js 2>&1 | tee validation/logs/test-${{ matrix.suite }}.log
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: arrhibo-${{ matrix.suite }}
