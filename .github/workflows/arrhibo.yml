@@ -9,6 +9,17 @@ jobs:
   acceptance:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [arrhibo, access, core, automation, customers, dispatch, distribution, engagement, fees, finance, governance, invitations, media, offers-isolated, partners, orders, prices, refunds, settlements, security]
+    env:
+      NODE_ENV: test
+      ARRHIBO_EMBEDDED_DB: '1'
+      DISPATCH_SANDBOX: ''
+      APP_SECRET: arrhibo-isolated-ci-validation
+      OTP_IP_HOUR: '1000'
+      OTP_RESEND_SEC: '1'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -16,13 +27,24 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci --no-audit --no-fund
-      - run: npm test
-      - run: npm run build:fn
-      - run: npm audit --audit-level=high
+      - name: Run isolated suite
+        run: |
+          mkdir -p validation/logs
+          node scripts/test-${{ matrix.suite }}.js 2>&1 | tee validation/logs/test-${{ matrix.suite }}.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: arrhibo-validation
-          path: |
-            validation/test-results.json
-            validation/logs/
+          name: arrhibo-${{ matrix.suite }}
+          path: validation/logs/
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build:fn
+      - run: npm audit --audit-level=high
