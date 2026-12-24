@@ -275,7 +275,7 @@ module.exports = function createService({ db, core, wa, baseUrl }) {
   }
 
   // ======================================================================== opening cases
-  const yearRef = id => `ARB-${new Date().getFullYear()}-${String(id).padStart(6, '0')}`;
+  const yearRef = id => `${process.env.ARRHIBO_DEMO_INSTANCE === '1' ? 'DEMO-' : ''}ARB-${new Date().getFullYear()}-${String(id).padStart(6, '0')}`;
   async function open(h, s) {
     if (s.idemKey) { const ex = await h.one('SELECT id,ref FROM cases WHERE idem_key=?', s.idemKey); if (ex) return { ...ex, created: false }; }
     const row = await h.one(`INSERT INTO cases(kind,source,user_id,customer_name,customer_phone,order_id,booking_id,event_id,cart_token,idem_key,total,required_now,meta)

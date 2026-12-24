@@ -47,3 +47,7 @@ The local target defaults to http://localhost:3003; override ARRHIBO_COMPARE_URL
 ## GitHub publication
 
 This repository publishes a clean Arrhibo source snapshot. Local environment files, databases, caches, generated function bundles and validation receipts/screenshots are excluded. GitHub Actions recreates the API test results and uploads them as workflow artifacts. The local validation reports document sandbox testing; publishing source does not establish production readiness.
+
+## Administrator Demo Mode
+
+`npm run dev` also starts the isolated admin sandbox on loopback port 3004. Sign in as a system administrator to switch between customer, vendor and sandbox admin, optionally bypass payment, or return to real administration. See [Demo Mode usage and deployment](docs/DEMO-MODE.md). Run `npm run test:demo` and `npm run validate:demo:browser` for isolation and end-to-end acceptance. Production requires a separate, empty demo database and a private sandbox service; it never clones customer data.

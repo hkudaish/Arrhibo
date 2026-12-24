@@ -32,7 +32,7 @@ function create({ fail }) {
   async function nextNumber(h, kind) {
     const yr = new Date().getUTCFullYear();
     const r = await h.one('INSERT INTO invoice_counters(kind,yr,last) VALUES(?,?,1) ON CONFLICT(kind,yr) DO UPDATE SET last=invoice_counters.last+1 RETURNING last', kind, yr);
-    return `${PREFIX[kind]}-${yr}-${String(r.last).padStart(6, '0')}`;
+    return `${process.env.ARRHIBO_DEMO_INSTANCE === '1' ? 'DEMO-' : ''}${PREFIX[kind]}-${yr}-${String(r.last).padStart(6, '0')}`;
   }
   async function sellerOf(h) {
     const e = await entity(h); if (!e.name) fail('ENTITY_REQUIRED', 'سجّل بيانات المنشأة (الاسم النظامي على الأقل) قبل إصدار الفواتير', 409);

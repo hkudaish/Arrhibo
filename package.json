@@ -14,7 +14,10 @@
     "test:security": "node scripts/test-security.js",
     "validate:browser": "node scripts/validate-browser.js",
     "reference:import": "node scripts/import-reference.js",
-    "reference:compare": "node scripts/compare-reference.js"
+    "reference:compare": "node scripts/compare-reference.js",
+    "dev:demo": "node scripts/demo-runner.js",
+    "test:demo": "node scripts/test-demo.js",
+    "validate:demo:browser": "node scripts/test-demo.js --browser"
   },
   "keywords": [],
   "author": "",

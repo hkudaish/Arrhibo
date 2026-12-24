@@ -341,6 +341,7 @@ module.exports = function mount(app, { db, needAdmin, settings, price, normPhone
     const OMS = req.app.locals.orders;   // lifecycle: one case per booking, one sub-workflow per service and supplier
     const caseInfo = OMS && await OMS.bridge.bookingCreated({ bookingId: bid, userId: req.user ? req.user.id : null, name, phone, cartToken: String(b.cartToken || '').replace(/[^\w-]/g, '').slice(0, 64) || null, packageTitle: pkg ? pkg.title : null,
       items: work.map(w => ({ kind: 'service', title: `${w.o.service_name} — ${w.o.title}`, provider_id: w.o.provider_id, offer_id: w.o.id, amount: w.amount, deposit_pct: w.o.deposit_pct || 0, scheduled_for: (w.inputs && ISO.test(w.inputs.date || '') ? w.inputs.date : date) || null })) });
+    if (req.demo?.bypass && caseInfo && total > 0) await db.tx(tx => OMS.svc.recordPayment(tx, { caseId: caseInfo.id, amount: total, method: 'demo', ref: 'DEMO-BYPASS', idemKey: 'demo-booking:' + bid, actor: { role: 'system' }, note: 'محاكاة فقط — لا تحصيل مالي فعلي' }));
     res.json({ id: bid, ref: caseInfo ? caseInfo.ref : null, total, whatsapp: [...targets.values()].map(t => ({ provider: t.name, url: waLink(t.phone, `السلام عليكم، حجز رقم ${bid} عبر ارحبوا باسم ${name} (${phone}):\n${t.lines.join('\n')}${date ? '\nتاريخ المناسبة: ' + date : ''}${city ? '\nالمدينة: ' + city : ''}`) })) });
   }));
 

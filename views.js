@@ -25,9 +25,9 @@ function layout(title, body, { data, script, bare, user, desc } = {}) {
 <title>${esc(title)} | ${BRAND}</title><meta name="description" content="${esc(desc || 'دعوات زواج ومناسبات إلكترونية بالواتساب والباركود وتأكيد الحضور')}">
 <script>${BOOT[0]}</script><link rel="preconnect" href="https://fonts.googleapis.com"><script>${BOOT[1]}</script><script>${BOOT[2]}</script>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@500;600;700&family=Amiri:wght@400;700&family=Cairo:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/mobile.css"></head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/mobile.css"><link rel="stylesheet" href="/demo-mode.css"><script src="/demo-storage.js" data-demo="${process.env.ARRHIBO_DEMO_INSTANCE === '1' ? '1' : '0'}"></script></head>
 <body>${nav}<main>${body}</main>${foot}${bare ? '' : waFloat()}
-<script id="data" type="application/json">${json(data || {})}</script><script src="/app.js"></script>${[].concat(script || []).map(x => `<script src="/${x}.js"></script>`).join('')}</body></html>`;
+<script id="data" type="application/json">${json(data || {})}</script><script src="/app.js"></script><script src="/demo-mode.js"></script>${[].concat(script || []).map(x => `<script src="/${x}.js"></script>`).join('')}</body></html>`;
 }
 
 const money = n => Number(n).toLocaleString('en', { maximumFractionDigits: 2 });

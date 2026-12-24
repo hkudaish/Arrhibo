@@ -24,7 +24,7 @@ window.api = async (url, method = 'GET', body, retried) => {
   const j = await r.json().catch(() => ({}));
   // a sensitive staff action asks for the authenticator code once, then repeats itself
   if (r.status === 403 && j.code === 'MFA_REQUIRED' && !retried && url.startsWith('/api/admin/') && !url.startsWith('/api/admin/mfa/')) {
-    const code = prompt('أدخل رمز تطبيق المصادقة (6 أرقام) أو رمز استرداد'); if (code) { const v = /^\s*\d{6}\s*$/.test(code) ? { code } : { recovery: code }; await window.api('/api/admin/mfa/verify', 'POST', v); return window.api(url, method, body, true); }
+    const code = prompt('أدخل رمز تطبيق المصادقة (6 أرقام) أو رمز استرداد'); if (code) { const v = /^\s*\d{6}\s*$/.test(code) ? { code } : { recovery: code }; await window.api(url.startsWith('/api/demo/') ? '/api/demo/mfa' : '/api/admin/mfa/verify', 'POST', v); return window.api(url, method, body, true); }
   }
   if (!r.ok) throw Object.assign(new Error(j.error || 'خطأ'), { status: r.status, code: j.code }); return j;
 };
@@ -85,7 +85,7 @@ window.authNav = async () => {
 authNav();
 document.addEventListener('click', async e => {
   if (!e.target.closest('[data-logout]')) return;
-  try { await api('/api/auth/logout', 'POST', { role: 'all' }); } finally { location.href = '/'; }
+  try { await api(document.querySelector('script[data-demo="1"]') ? '/api/demo/exit' : '/api/auth/logout', 'POST', { role: 'all' }); } finally { location.href = '/'; }
 });
 // Language switch (Arabic <-> English). Bare pages (invitation pass, scanner, print) get a floating button.
 (() => {

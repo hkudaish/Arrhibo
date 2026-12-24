@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [arrhibo, access, core, automation, customers, dispatch, distribution, engagement, fees, finance, governance, invitations, media, offers-isolated, partners, orders, prices, refunds, settlements, security]
+        suite: [demo, arrhibo, access, core, automation, customers, dispatch, distribution, engagement, fees, finance, governance, invitations, media, offers-isolated, partners, orders, prices, refunds, settlements, security]
     env:
       NODE_ENV: test
       ARRHIBO_EMBEDDED_DB: '1'

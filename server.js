@@ -1,4 +1,5 @@
 'use strict';
+if (process.env.ARRHIBO_DEMO_INSTANCE === '1' && !globalThis[Symbol.for('arrhibo.demo.isolated-runtime')]) throw new Error('Demo instances must be started through the isolated runner');
 const express = require('express');
 const cookieParser = require('cookie-parser');
 const QRCode = require('qrcode');
@@ -95,10 +96,11 @@ if (typeof __dirname !== 'undefined') app.use(express.static(path.join(__dirname
 app.use((req, res, next) => securityEvents.limiter(req, res, next));
 app.use('/api', (req, res, next) => auth.csrf(req, res, next));
 app.use(security.turnstile());
-app.use(async (req, res, next) => { await init(); await auth.load(req, res); req.flags = publicSettings(await settings()); next(); });
+app.use(async (req, res, next) => { await init(); if (process.env.ARRHIBO_DEMO_INSTANCE !== '1') await auth.load(req, res); req.flags = publicSettings(await settings()); next(); });
 // Staff roles, notifications, audit log and the vendor approval lifecycle (modules/access).
 const accessDb = require('./db'), audit = require('./modules/access/audit')({ db: accessDb }), notify = require('./modules/access/notify')({ db: accessDb, mail: require('./modules/dispatch/providers/resend')() });
 const vendorFlow = require('./modules/access/vendor-flow')({ db: accessDb, notify, audit, express });
+app.use((req, res, next) => demoMiddleware(req, res, next));
 app.use(audit.middleware);
 const securityEvent = security.monitor({ audit, notify });
 const securityEvents = { limiter: security.rateLimit({ onLimit: (req, name) => securityEvent(req, 'rate_limited', { limit: name }) }) };
@@ -106,6 +108,10 @@ app.use('/api/vendor', vendorFlow.gate);
 
 const gateway = require('./payments')(db);
 const wa = require('./whatsapp')(db);
+if (process.env.ARRHIBO_DEMO_INSTANCE === '1') {
+  const sandboxId = async () => 'DEMO-' + crypto.randomUUID();
+  Object.assign(wa, { load: async () => {}, config: () => ({ provider: 'sandbox', template_invite: 'demo', template_case: 'demo' }), enabled: () => true, ready: () => true, caseReady: () => true, otpReady: () => false, sendInvite: sandboxId, sendCase: sandboxId, sendWelcome: sandboxId, sendOtp: async () => { throw new Error('Demo OTP disabled'); } });
+}
 let VD; // vendor directory (mounted below, after the admin helpers exist)
 // Sign-in for hosts, vendors and admins: one phone-code flow, one session (see auth.js).
 const auth = require('./auth')({ db, wa, normPhone, settings, baseUrl, createHost, onSecurity: securityEvent,
@@ -113,6 +119,7 @@ const auth = require('./auth')({ db, wa, normPhone, settings, baseUrl, createHos
   createVendor: async ({ name, cat, phone, email, city }) => { const id = await ins("INSERT INTO vendors(name,category,category_label,phone,email,city,pass,status) VALUES(?,?,?,?,?,?,?,'draft')", name, cat.slug, cat.label, phone || null, email || null, city, hash(rnd(24))); await app.locals.offers.syncAll(true);
     await run("UPDATE vendors SET requested_services=(SELECT '['||id||']' FROM services WHERE slug=?) WHERE id=?", cat.slug, id); return id; } });
 const { needUser, needAdmin } = auth;
+const demoMiddleware = require(process.env.ARRHIBO_DEMO_INSTANCE === '1' ? './modules/demo/runtime' : './modules/demo/gateway')({ db, auth });
 
 // ---------- public API
 const freePackage = async (s, user) => {
@@ -199,7 +206,8 @@ app.post('/api/orders/:id/pay', needUser, guard(async (req, res) => {
   if (o.status === 'paid') return res.json({ ok: true, paid: true });
   await run("UPDATE orders SET payment_method='card' WHERE id=?", o.id);
   await app.locals.orders.bridge.paymentRetry(o.id);
-  if (process.env.PAYMENT_MODE === 'demo' && process.env.NODE_ENV !== 'production') { await settle(o); return res.json({ ok: true, paid: true }); }
+  if (process.env.ARRHIBO_DEMO_INSTANCE === '1' && !req.demo?.bypass) return res.status(402).json({ error: 'الدفع الفعلي محظور في المحاكاة. فعّل تجاوز الدفع من شريط مدير النظام لإكمال الطلب.' });
+  if (req.demo?.bypass || (process.env.PAYMENT_MODE === 'demo' && process.env.NODE_ENV !== 'production')) { await settle(o); return res.json({ ok: true, paid: true }); }
   await gateway.load();
   const base = baseUrl(req);
   const s = await gateway.start(o, { customer: req.user, returnUrl: `${base}/pay/return/${o.id}`, callbackUrl: `${base}/webhooks/payments` });
@@ -208,7 +216,7 @@ app.post('/api/orders/:id/pay', needUser, guard(async (req, res) => {
 // What the customer can use to pay: card gateway (if configured) and/or manual bank transfer.
 app.get('/api/payment-options', needUser, async (req, res) => {
   await gateway.load(); const S = await settings();
-  res.json({ card: !!gateway.ready() || (process.env.PAYMENT_MODE === 'demo' && process.env.NODE_ENV !== 'production'),
+  res.json({ card: process.env.ARRHIBO_DEMO_INSTANCE === '1' || !!gateway.ready() || (process.env.PAYMENT_MODE === 'demo' && process.env.NODE_ENV !== 'production'),
     bank: S.bankEnabled ? { bankName: S.bankName, accountName: S.bankAccountName, iban: S.bankIban, accountNumber: S.bankAccountNumber, instructions: S.bankInstructions } : null });
 });
 app.get('/api/orders/:id', needUser, async (req, res) => { const o = await one('SELECT id,amount,status,plan FROM orders WHERE id=? AND user_id=?', req.params.id, req.user.id); o ? res.json(o) : res.sendStatus(404); });
